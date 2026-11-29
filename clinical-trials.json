@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T05:43:47.014175+00:00",
+  "generatedAt": "2026-11-29T04:26:25.532139+00:00",
   "source": "ClinicalTrials.gov API v2",
   "status": "ok",
   "assets": [
@@ -497,7 +497,7 @@
       "asset": "pembrolizumab",
       "disease": "항암",
       "modality": "면역관문 치료",
-      "verifiedTrialCountInSearchWindow": 14,
+      "verifiedTrialCountInSearchWindow": 17,
       "trials": [
         {
           "nctId": "NCT04657991",
@@ -621,35 +621,35 @@
           "url": "https://clinicaltrials.gov/study/NCT05356741"
         },
         {
-          "nctId": "NCT07793942",
-          "title": "A Clinical Trial of MK-2010 Alone and With Other Treatments in Participants With Advanced Solid Tumors (MK-2010-002)",
+          "nctId": "NCT06422143",
+          "title": "Pembrolizumab With or Without Maintenance Sacituzumab Tirumotecan (Sac-TMT; MK-2870) in Metastatic Squamous Non-small Cell Lung Cancer (NSCLC) [MK-2870-023]",
           "status": "RECRUITING",
           "statusKr": "모집 중",
           "phases": [
-            "PHASE2"
+            "PHASE3"
           ],
           "conditions": [
-            "Malignant Neoplam",
-            "Advanced Solid Tumors"
+            "Non-small Cell Lung Cancer",
+            "NSCLC"
           ],
           "sponsor": "Merck Sharp & Dohme LLC",
           "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
           "start": {
-            "date": "2026-10-21",
+            "date": "2024-06-10",
             "type": "ACTUAL"
           },
           "primaryCompletion": {
-            "date": "2028-09-26",
+            "date": "2029-01-12",
             "type": "ESTIMATED"
           },
           "completion": {
-            "date": "2030-07-28",
+            "date": "2031-08-15",
             "type": "ESTIMATED"
           },
           "lastUpdatePost": null,
-          "primaryMeasure": "Number of Participants with Adverse Events (AEs)",
+          "primaryMeasure": "Overall survival (OS)",
           "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT07793942"
+          "url": "https://clinicaltrials.gov/study/NCT06422143"
         }
       ],
       "status": "registered_trials_found",
@@ -662,36 +662,6 @@
       "modality": "항체약물접합체",
       "verifiedTrialCountInSearchWindow": 63,
       "trials": [
-        {
-          "nctId": "NCT04454437",
-          "title": "Study of Sacituzumab Govitecan in Chinese Patients With Metastatic Triple-negative Breast Cancer Who Received at Least Two Prior Treatments",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "statusKr": "진행 중·모집 종료",
-          "phases": [
-            "PHASE2"
-          ],
-          "conditions": [
-            "Metastatic Triple-negative Breast Cancer"
-          ],
-          "sponsor": "Gilead Sciences",
-          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
-          "start": {
-            "date": "2020-10-23",
-            "type": "ACTUAL"
-          },
-          "primaryCompletion": {
-            "date": "2021-08-06",
-            "type": "ACTUAL"
-          },
-          "completion": {
-            "date": "2027-12",
-            "type": "ESTIMATED"
-          },
-          "lastUpdatePost": null,
-          "primaryMeasure": "Objective Response Rate (ORR) According to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v 1.1) By Independent Review Committee (IRC)",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT04454437"
-        },
         {
           "nctId": "NCT04448886",
           "title": "Sacituzumab Govitecan +/- Pembrolizumab In HR+ / HER2 - MBC",
@@ -814,6 +784,37 @@
           "primaryMeasure": "Progression-Free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors (RECIST Version 1.1) Assessed by Investigator - Avelumab + Sacituzumab Govitecan Versus Av",
           "hasResultsPosted": true,
           "url": "https://clinicaltrials.gov/study/NCT05327530"
+        },
+        {
+          "nctId": "NCT04863885",
+          "title": "Combination of Ipi/Nivo Plus Sacituzumab Govitecan in Metastatic Cisplatin Ineligible Urothelial Carcinoma Patients",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "statusKr": "진행 중·모집 종료",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "conditions": [
+            "Metastatic Urothelial Carcinoma"
+          ],
+          "sponsor": "H. Lee Moffitt Cancer Center and Research Institute",
+          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
+          "start": {
+            "date": "2021-04-30",
+            "type": "ACTUAL"
+          },
+          "primaryCompletion": {
+            "date": "2025-09-12",
+            "type": "ACTUAL"
+          },
+          "completion": {
+            "date": "2027-10",
+            "type": "ESTIMATED"
+          },
+          "lastUpdatePost": null,
+          "primaryMeasure": "Phase 1: Maximum Tolerated Dose",
+          "hasResultsPosted": false,
+          "url": "https://clinicaltrials.gov/study/NCT04863885"
         }
       ],
       "status": "registered_trials_found",
@@ -1959,9 +1960,28 @@
   ],
   "errors": [],
   "verifiedTrialCards": 59,
-  "comparisonTo": "2026-11-26T05:50:51.190097+00:00",
-  "changeCount": 0,
-  "changes": [],
+  "comparisonTo": "2026-11-27T05:43:47.014175+00:00",
+  "changeCount": 2,
+  "changes": [
+    {
+      "ticker": "MRK",
+      "asset": "pembrolizumab",
+      "nctId": "NCT06422143",
+      "url": "https://clinicaltrials.gov/study/NCT06422143",
+      "sourceLastUpdate": null,
+      "type": "표본에서 새로 포착",
+      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
+    },
+    {
+      "ticker": "GILD",
+      "asset": "sacituzumab govitecan",
+      "nctId": "NCT04863885",
+      "url": "https://clinicaltrials.gov/study/NCT04863885",
+      "sourceLastUpdate": null,
+      "type": "표본에서 새로 포착",
+      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
+    }
+  ],
   "weeklyInterpretation": [
     {
       "type": "앞으로 확인할 임상 일정",
