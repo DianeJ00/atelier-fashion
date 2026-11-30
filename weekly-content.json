@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T04:26:37.578481+00:00",
-  "periodStart": "2026-11-19",
-  "periodEnd": "2026-11-29",
+  "generatedAt": "2026-11-30T04:57:01.811337+00:00",
+  "periodStart": "2026-11-20",
+  "periodEnd": "2026-11-30",
   "summaryPolicy": "원문 공개 부분을 대조한 편집 요약 우선. 제목/주가 기사 의견만으로 업황 확정 금지. 검증한 RSS는 원제목 대신 요약·검증 지표로 표시.",
   "items": [],
   "reviewedExtra": [],
@@ -10,8 +10,71 @@
   "autoItems": [],
   "pending": [
     {
+      "id": "rss-5b5b58205986c24",
+      "title": "Exelixis (EXEL) Stock May Trade At A Discount As Earnings Hold Up - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR3YtbFlFUDJuYjVmdGtrTEIxV1Q1dmRqMm0xb1Fmb3YyWUFmS1I5RmVVaF94a3dDZVBOeENZMVBkbUlJRDZQaDNQR3pXcXpGa0pVUVY5OHpha0lSU0YzemhMOVpJSHVIZ09YcFNLaUhWMGJOVVI0SDZ2NW45dzFsYXpZdWoxeU9pcEIyQzI2VW82cF9UUmlVYXc3MkdmeC1VRmpDOFJzeWY4NVBWZnR2Ny1IbkhOa2w0UmJSZVdZVlJuY19MU0F6V21yUW5SRkh3MFh6ZzhwLXh0Ni1Gbkww0gHfAUFVX3lxTE1Hdi1sWUVQMm5iNWZ0a2tMQjFXVDV2ZGoybTFvUWZvdjJZQWZLUjlGZVVoX3hrd0NlUE54Q1kxUGRtSUlENlBoM1BHeldxekZrSlVRVjk4emFrSVJTRjN6aEw5WklIdUhnT1hwU0tpSFYwYk5VUjRINnY1bjl3MWxhell1ajF5T2lwQjJDMjZVbzZwX1RSaVVhdzcyR2Z4LVVGakM4UnN5Zjg1UFZmdHY3LUhuSE5rbDRSYlJlV1lWUm5jX0xTQXpXbXJRblJGSHcwWHpnOHAteHQ2LUZuTDA?oc=5",
+      "date": "2026-11-29",
+      "source": "Simply Wall St",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-bea483426e83c11",
+      "title": "1 of 1 Exclusive Maison Shéron Trunk",
+      "url": "https://www.youtube.com/watch?v=re1UwJxMgcQ",
+      "date": "2026-11-29",
+      "source": "Fashion Roadman",
+      "status": "분석 대기",
+      "reason": "영상 자막·내용 미확보"
+    },
+    {
+      "id": "rss-238a83cf4fd31c1",
+      "title": "Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTFQREZOeXI2YWlfSWZtUGdkY2dkSUNrUnM1QVdjVm5SMmp6b2I4dkU1RktiN3NhTUZ5MmtLWURLVVpQNEpRX09CdHZpd3N1d0hRR2V5UnZIU0YwbW5BZW5maTNqQVoxNlRoRDhIYjR6LVhRaW1Xa3JXbDN3ZUpBUGFNQUZkLUhVVGgwTFVCcHNVVzVVYkQxQ0gtMWVISDFsbV8yTkR6OXA2aWVJYkJFSHNPQmNQaEk?oc=5",
+      "date": "2026-11-29",
+      "source": "NASA (.gov)",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-18477db7b69e8ba",
+      "title": "e.l.f. Beauty’s Change the Board Game Expands Access to Board Leadership Opportunities - e.l.f. Beauty",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDV2ZTZJSlFJSWhOQnZRWVBkTlVwd1Iyb1U5UlZrSUhnWVNFWkxRb1luNDJTcVh4X29sUUVQRmdfWklyOVFoNTc4UV9zWUtyXzFzcFBsTWpKaEVTd2RxSTcwNC0wS25tdVF5VlN2OGFhRmhNa3FOSEQwU2thNFVCSV9kNjlBdHRmS2ozTkJndy0yd2ZhSDNyQ3l5X2I5Y05rX2xaOEZ5cFZ1WUp1Z0lfV015b1h3UFJKc3RaWQ?oc=5",
+      "date": "2026-11-29",
+      "source": "e.l.f. Beauty",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-1aa112284612ed4",
+      "title": "Could CRISPR Therapeutics Turn $10,000 Into $100,000? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1RLcjZpUEFMMzM5VFR1SkxMbi1YRU9PeUx4S2Vnd1dJTlZEejlub3dKMTlEWnAydjdHUUQ3T1ZFT0FEcmZSbzdkNGxHNzVGTmgwekk3dkJ1d0kwcktWQjRjM29vQU1GSi1QU3h6OU54OG51dVljZm1YVm54QkZ1clljQXBtNThWUDg5Mm9aYzNPQ2hLc3g1Q2JGZHF5aFAzS0djMjJhOHZlckJzbS1pWlg5OUx2NjNpT1d0Q2p1czg2dzl3d1FnU1BHX0laQWdKVTZj?oc=5",
+      "date": "2026-11-29",
+      "source": "The Globe and Mail",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-399f49b0761ffae",
+      "title": "Could CRISPR Therapeutics Turn $10,000 Into $100,000? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNG90R3YwT0VxV2p2TmYtNEhTZnprUGtSUVV2eHpGd1VkQTEzOExIUEdodi1TeE5mQWlsZ1NybFZrWnVuQThMNG5jNHRBak5jUjR0aUtwNmFHMHFwOEcxU2Q4OUR3cFNOMVdkMU1RWlgzbGRGZ1B0THA4SG9tN0x1REJoSTZ0R3dhT2JkcmwwM0REMDlMYVVNT2QzX3NKX0RX?oc=5",
+      "date": "2026-11-29",
+      "source": "The Motley Fool",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-b7b1c460f9b597e",
+      "title": "Learn Why The Bull Case For Chipotle Stock Could Change Following Mixed Earnings - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQU5YMEFoSU90Q1dsazQzbVFlTTBVVW9oTjV2V1RZZjBRWHNoMmpUdkp4OWJDMWRwVGtrSWlLaWFxQ1pxOHR6VGNwcXZyT3dVRWxERTVmMFN6bUl5ZlN3X05iUnVkOGhablBtVHVseDZ0SGFTcUg3ZGhPMGdQV1JabWRaeExDenVWR1JUd1hQY295ZFNGME5jWTV0dHhtRUlBc2ZIeEQ2YklELXR0QkM3cElYa0tGQVNKMng1cW10RTJyQ0Y5ajNvYjZRT1ZtTUZVRVNqckFrV2ttWmtsdUxOVElSS2NfUdIB5gFBVV95cUxQQU5YMEFoSU90Q1dsazQzbVFlTTBVVW9oTjV2V1RZZjBRWHNoMmpUdkp4OWJDMWRwVGtrSWlLaWFxQ1pxOHR6VGNwcXZyT3dVRWxERTVmMFN6bUl5ZlN3X05iUnVkOGhablBtVHVseDZ0SGFTcUg3ZGhPMGdQV1JabWRaeExDenVWR1JUd1hQY295ZFNGME5jWTV0dHhtRUlBc2ZIeEQ2YklELXR0QkM3cElYa0tGQVNKMng1cW10RTJyQ0Y5ajNvYjZRT1ZtTUZVRVNqckFrV2ttWmtsdUxOVElSS2NfUQ?oc=5",
+      "date": "2026-11-28",
+      "source": "Simply Wall St",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
       "id": "rss-28fd25f1f784dc7",
-      "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station - Spaceflight Now",
+      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station - Spaceflight Now",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3E0M2VPai1lUnZhZnNkV180UWdpLXYyam1HREo0TnZCWHBLMTNXSmVhRk4yZWVKNGZvaWdmOUVLMkYzQ3BzaEZ4MXZIbTVzcVpqUTBlcjBfSVkwalRnaF9TdGNPaFcxQUloOXpUT3A5ZW5TX1ltYnI0RTNtZ0JqMHJIOVMtN3ZlekpWajVqVGFob0pnTnU2U3BmS1FGOU8xMHZBTFFzdnJEcWd3Q2RUdFJzSEpReEdrd1ZsdHJyR2tjeThHRjBnblp3WUpLMkhmc2htZ2ptZi1EWC1L?oc=5",
       "date": "2026-11-28",
       "source": "Spaceflight Now",
@@ -19,11 +82,20 @@
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-a8d3450c497f2a1",
-      "title": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUV2QlNhODk5TzJKbXA3MTc3NmlZVUxCVkFJd180M1FYeGxqdFJ3emRFVEtlUlFlTDlyR25VUmw3N19pOFNYaUtZVmczOHRjWC00by0wMy1ZbjhncjZNQzFaY19XeElyUGx4WXotN3FVeTNka3VMaFdGaThraUc0SmZFX2lhT1c1V2xQRElSUTZROHRKbnM3R2tRZHhoSkp5aWRlbm9fbjYtbERTUFVQZFRQaWFEUGo4MzRhaA?oc=5",
+      "id": "rss-0f15edae8af6e55",
+      "title": "Moderna begins Phase 1 clinical trial of Ebola vaccine against strain behind DRC outbreak - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUHZVVU52ZV9BME5XeURYMmFnb0ZvWldaTFVwMWw5STBBRmx2MVVBVnpKZHk3WndvbUR5SEEtSkNMaE5naHE0c2pFaVMtdTU4NFo3N2ItR0FHUENZWE51M0RGT1R1QjNvSXBvbWRRWjhXdlBnRzJxZERFMFAyc1FmYlQ5WWxUOHdwNzhULTh4RG42TXpSMklHand2X196QdIBowFBVV95cUxPVXgzVUE1ZndSbTNFTTdHTXJvZkM0QnVHa2xMV1FJUzRsTkwtb0gyeXlyMjM2blVSXzVSaXNNb0x4RUZZWHBmM1ZxaTlFa0JZU0JLbVpJUTVMZ0lnd2NacnpDaDVJeGptTjNJZ3lTb3pzRjdscWw3UkpobHRXLTl0T1ZWaFgxb05HZHlvUDByamxmMEJfeGIzVVMyUzJ6RDkxalpN?oc=5",
       "date": "2026-11-28",
-      "source": "The Motley Fool",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-016229507a5e568",
+      "title": "Wait, These 23 Cute Levi’s Black Friday Finds Will Be Your New Wardrobe Favorites - Who What Wear",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTVBUnJYRWI2OVd4c2pEbEhKRzNoQTc5X0lMV2V1TGdVbGo4Q1RQQXlLZTZ5ekVNcEkxNks3aWdkaUR6Qm1ONEtveEFiaXI4QURwTXRWellpOGtRWXhUR3MtM2RuR2U3aVBFSDVxM3FMRlZzWWtxME5SamFCNmZFazItWVhYVE9XUWc?oc=5",
+      "date": "2026-11-28",
+      "source": "Who What Wear",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
@@ -37,83 +109,11 @@
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-132dc5564df56bd",
-      "title": "Coco Rocha On Why Models Need To Have A Personality",
-      "url": "https://www.youtube.com/watch?v=zH9sv6tIxIM",
+      "id": "rss-d10211154d51c56",
+      "title": "This $12.79 Costco Staple Lasts Me All Month Long - Southern Living",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03MEtXNzdKOE1WNDhwdlEwNklWMjQ1N2I0QlFZX1R1SS16MlhRc1JfMGtRNllaRklhcDU5cWRueWNkWWRNSDgzSlpuVVZSUlVOZGE2empDd21wNkljX0FjbUZsNHI0c1U?oc=5",
       "date": "2026-11-28",
-      "source": "Fashion Roadman",
-      "status": "분석 대기",
-      "reason": "영상 자막·내용 미확보"
-    },
-    {
-      "id": "rss-983c7777d4b5319",
-      "title": "The BFC Is Creating Free Studios For Designers",
-      "url": "https://www.youtube.com/watch?v=2SrbDcuqdlc",
-      "date": "2026-11-28",
-      "source": "Fashion Roadman",
-      "status": "분석 대기",
-      "reason": "영상 자막·내용 미확보"
-    },
-    {
-      "id": "rss-a766470cd5e7702",
-      "title": "How Investors May Respond To Viking Therapeutics (VKTX) Obesity Trial Data - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYmtqVDljeWpRcldWZm1NSFlRYW9uWmdpQUVVRjFuOXFQeTZrUnNyYkJ4QzRHYldUaDFhUDV1bGVNdWVVRXlDblRXQXJaS1VZbFFpek85SWQ0ZDN4dWZGZUxmNExwUFYxQ3M2ckxmWFoxaG12UzR4WS1CMjdjZ01Cd3NzRjk5d01tVUxYb2FBVFJVZG5LbkdOYnVHZkpHVHBxRnFoVTVSM015c0U1UnRqODdlajZJa0paSGxvaWdrLWtZU0V2U0t5cHc3ZGxsUFZrblgxeV9RcXF4eUx0djNjUFVqMlJEa3hF0gHuAUFVX3lxTE52MWM1ejBKdTJFeXg1NzFhT000MVBTX3NyMmgyMjRhVGI1ejViYkdMLXhJdVBiSUZMZm91NjJuVGk3ZUdrdDdhNy1rV0l3Y1pWLTFwUlNRbmgwSkh2aWtQOTFjaWNUTHF3NmlzYVp0MHo4bWNRc2lvYVFHbk85c1V6eFVtR0hkbG5aQzF5NWdtbnVqdG9fdV9WSWtYSmpfOGJBMUhYVnlBaFBPRmZvRVZIcnI3M3BpTmlkZFVkZmMtTWJMdGRYRkRGU1V2MjZBdWdkUGYwVWJwbTlPR1poS1lYNG8yY19jV0l4M082NVE?oc=5",
-      "date": "2026-11-28",
-      "source": "Simply Wall St",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-77e9be311f3bb0b",
-      "title": "Victoria Beckham Pre-Fall 2027 Collection - Vogue",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjbnRTNktWS0dnRVBsYjFNMGNyOWg5MjcyUi03Wk9nNXJpZ3BYTFFOU1FLTlJBaTNtb1d1d1VTSGQ2MnhhT1NqNnVTcEpiNWdBcFRLWWJhV1dLWm1URGVPaEpjQmVzMnMwYzRraTN0MHI3bG9P?oc=5",
-      "date": "2026-11-28",
-      "source": "Vogue",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-817bc9e986d1741",
-      "title": "Pfizer steps into in vivo CAR T space with $2.6B licensing deal - Drug Discovery News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEJYTUNYd1ZXNjFQaXVrcEg4NlI0aU43V1NMaXVTekJOUzVwejhqbDBHUnN3VXd0V19xc3o3dWx4UDVMTnNTTG9HUUk4cldvYnJLQmQzdTVISjJKSXlhVVRKZ01qN2UyWWlNSW1UbWtBM0tIeS1QM0FqakZxT2szUE1laEdXTEZMTEdZSi1GdC1PMXBLamkzN2R2VkdsbkVCZmR1U2w3UkhxdjBKSHVENC1tYm5xNFNz?oc=5",
-      "date": "2026-11-28",
-      "source": "Drug Discovery News",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-1f1a602644fe849",
-      "title": "e.l.f. Beauty vs. Wendy's: Which Consumer Goods Stock Is a Better Buy for 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVFk5WXZvdjNoYTJTNi1PckxMSXpfRGR3QkFiR1h5YmR0LWx3anZkSFU4cGNCQmpHbTB6eUZJMDlINWluX181NXpwOC1zMEFWbW5sdXU3d1ZNQVA2Q3FfcWpNbzZRTldVSG1VM3l2d0RsbHlkc0tOWklCQmdxZV84TGZPalpIaFhadDVQZ3NaUkdERTFOLU5WNk1fekNBVmVaYm00blB1R2dHTXZualEya25SVnBTcWZtUjJQcUUydllDams?oc=5",
-      "date": "2026-11-27",
-      "source": "The Motley Fool",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-17c5e79fc531073",
-      "title": "Exelixis Inc (NASDAQ:EXEL) Share Price, Forecast & Analysis - Stocks Down Under",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtRDNDM2taTU1hTVY2S2g3QlM0b3BrZ2N5YzZoeVQ3SFdFdUs3ZjhtWUZrM2Z6VG5Ca2RmV3N0eGowTjVLSEFoSVFtdUlPSWhlRzVJ?oc=5",
-      "date": "2026-11-27",
-      "source": "Stocks Down Under",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-496d6ff3d2a7e7b",
-      "title": "From La Bola Negra to Collect & Praise : What to Watch on Netflix - Netflix",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRjNyMC1mbVlWYVQ5clZsVnk5ZzRobXFIZlFSdUMyUW1ULVMwcWxMMFpwWmxTTlRHOTdOeU5SbjFlZENyQVpKc1lacFI5ejQtRHJfb1MyM0xqcHJfT3c5NGdPcDRBRmdEZTluSnhrMUk4VDdKR0lvUEU3N3FFQzA3eFFremtaMlk?oc=5",
-      "date": "2026-11-27",
-      "source": "Netflix",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-adcdffa17082dd6",
-      "title": "Viking Therapeutics Inc (VKTX) Stock Price, Trades & News - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPSXVzWUdZaUNHeDFUeExtaHpaVHJJX2JmVGFCV1ZOU1ZUUDAxdDIyS2xEcmJnNGlhYWF0a1dITmktWkF4TF9HOFNFQTNiSU1uWkpvM04zd3pXRmxrTi1yaXhvdDFTZjJ2X2NHREk2OA?oc=5",
-      "date": "2026-11-27",
-      "source": "GuruFocus",
+      "source": "Southern Living",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     }
