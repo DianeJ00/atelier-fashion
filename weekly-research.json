@@ -1,22 +1,54 @@
 {
-  "generatedAt": "2026-12-01T06:26:52.353150Z",
+  "generatedAt": "2026-12-01T12:50:19.811924Z",
   "periodStart": "2026-11-23",
   "periodEnd": "2026-12-01",
   "reviewStatus": "unverified_headlines_only",
   "note": "기사·영상 제목을 자동 발견·분류. 트렌드 확정, 소비자 의견 분석, 재무 실적 검증 아님.",
   "items": [
     {
-      "id": "rss-cd8da35c523bbf6",
-      "title": "Kelly Osbourne Brings Glittering Platforms And Semi-Sheer Style to 2026 Fashion Awards - WWD",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaDRpSHNqZFhqY2k4X2tzZEw5VzNnOE1aXzFOOVVJaXZzVW00Ym1URWwtczdYbU5mZ3U0a2hBMXQ1R1BzdncxOGh6N05HTnBUOTBSaVBKcE5scUJLVFJJUnZBVUc4OWMweWt5WFVqcFotb1djT0Q2Qjdna2UwQjRNbTgxSXlCTllOYjY2WEtxRXp2Vjh5eU5Vdm9Ob05nR2pkWEdNckZZc20?oc=5",
-      "date": "2026-12-01T03:04:06Z",
+      "id": "rss-dde6b36a0a97c6b",
+      "title": "[단독] 삼양식품, 명동에 불닭 플래그십 스토어 낸다···글로벌 팬덤 공략 - 시사저널e",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WcXVldnEwSFpISURlV3dtcHNOREN5WHllaDQxLXZ3WmNVX0phWlhEd21RUFJBMmxyVHVXa0J6c2FacHJ1dXktWlVKRTIwY0NXTDFpTk9BX1FhV1FZY2tCYlBQaWR1eFJYaTdjd2lkd0tfVG5SanfSAXZBVV95cUxOVnF1ZXZxMEhaSElEZVd3bXBzTkRDeVh5ZWg0MS12d1pjVV9KYVpYRHdtUVBSQTJsclR1V2tCenNhWnBydXV5LVpVSkUyMGNDV0wxaU5PQV9RYVdRWWNrQmJQUGlkdXhSWGk3Y3dpZHdLX1RuUmp3?oc=5",
+      "date": "2026-12-01T08:59:40Z",
       "platform": "Google News",
-      "ticker": "TREND",
+      "ticker": "003230",
       "brand": "",
-      "creator": "WWD",
+      "creator": "시사저널e",
       "source": "Google News RSS (원문 확인 전)",
       "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "issuerId": "KR:003230",
+      "discoveryMethod": "dated_rss_title_issuer_match"
+    },
+    {
+      "id": "rss-396d9f93ab6a1d9",
+      "title": "Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio - Fierce Biotech",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT3ZPNFRTUUZ4VWZNR0hROE5OblBQTHowSEJEMTZISlp2MjBUSW5kM3F3a1h0NVJzR1lsdWJpUXl4NmlKZC1uOFdKNkdLNEFDVFNsRlN1YkhVekc0dkNXZk04ekQxYlB1Uzl5V01tcVByWnNCd255NzFhSUlxWWNJbWdDNXdlTFQzT3ZoQ3A0Vjd3cFgtQjdVNW1pNGROWEg2STc5enlyLTgwQXM?oc=5",
+      "date": "2026-12-01T07:57:03Z",
+      "platform": "Google News",
+      "ticker": "BIIB",
+      "brand": "",
+      "creator": "Fierce Biotech",
+      "source": "Google News RSS (원문 확인 전)",
+      "topic": "기타 뉴스·콘텐츠",
+      "reviewStatus": "needs_review",
+      "issuerId": "US:BIIB",
+      "discoveryMethod": "dated_rss_title_issuer_match"
+    },
+    {
+      "id": "rss-d25b90adde23ec1",
+      "title": "'70년대생 온다'…KB금융발 세대교체 신호탄 - 비즈워치",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRWEg5cWp0MWZIR0tWaDZtblNCemo3RFRfQkVoZGo3U2lJRTREREhFTVM0R0F3RDBNbzRQekJVRzBKbkdodmk2czdLNUhyTWJ2VlNkZ0RBMFdlNjZsV1JEa2ZuUzZoVnNpdVBV?oc=5",
+      "date": "2026-12-01T04:41:03Z",
+      "platform": "Google News",
+      "ticker": "105560",
+      "brand": "",
+      "creator": "비즈워치",
+      "source": "Google News RSS (원문 확인 전)",
+      "topic": "기타 뉴스·콘텐츠",
+      "reviewStatus": "needs_review",
+      "issuerId": "KR:105560",
+      "discoveryMethod": "dated_rss_title_issuer_match"
     },
     {
       "id": "rss-a298aa23e471f85",
@@ -31,7 +63,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:SRPT",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-58e27a35d359f66",
@@ -61,22 +94,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:005830",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-c2eb83d26ec9cd8",
-      "title": "삼양식품, 식물성 간편식 브랜드 '칙키피' 출시 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oNlgzQ1dnN1NNZUVvX3NNZDFuRzZvdzlPQjFfTEwtTUZOelBJYjRDWFFRNmtpOFhORjFhd09keXl6QVdDRDc2ZmhrVzNoT2dKQk9taHlsUUZjVFhqQ25UUdIBYEFVX3lxTE1oNlgzQ1dnN1NNZUVvX3NNZDFuRzZvdzlPQjFfTEwtTUZOelBJYjRDWFFRNmtpOFhORjFhd09keXl6QVdDRDc2ZmhrVzNoT2dKQk9taHlsUUZjVFhqQ25UUQ?oc=5",
-      "date": "2026-12-01T00:00:36Z",
-      "platform": "Google News",
-      "ticker": "003230",
-      "brand": "",
-      "creator": "연합뉴스",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "KR:003230",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-2bb1b949fc0eea1",
@@ -94,21 +113,6 @@
       "discoveryMethod": "dated_rss_title_issuer_match"
     },
     {
-      "id": "rss-7def6502cd52288",
-      "title": "[인물+] 웰니스 다시 두드리는 삼양식품…전병우 전무 존재감 '주목' - ER 이코노믹리뷰",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oWG0xY0RMLU5Pdnpkcy02RzhMU285U01lYTBiN2Z3U1pPbWxhVUlLbjM4cHpENGVIVW1ON1p5aTF2eVQzUWwyZTN2ZTYyMGt3OERZT0o5TEVQYmlVQkFwaE5ZTlY2Z2lpZ2pEOQ?oc=5",
-      "date": "2026-11-30T23:55:18Z",
-      "platform": "Google News",
-      "ticker": "003230",
-      "brand": "",
-      "creator": "ER 이코노믹리뷰",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "KR:003230",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
       "id": "rss-196c34fd68e336c",
       "title": "AbbVie: A Drug Portfolio Priced Like A Bond (NYSE:ABBV) - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQmpWOElkWkNqOGNxMXQzRHc1czBnN2d1TGlFNWZiWmp3dDJDSWoxUTdGdjN3QTRNbFM5bmRrcnozUWtGWWtaV2ppNnNreDk5MU03X05EVDRnazZ2SUJqZ0NrS2Y3bFBjQzNYMjM0OWJhdTZIX3N2TFRVa2VqTGNHc2N4Qk1OMG1wcmZn?oc=5",
@@ -121,7 +125,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:ABBV",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-4d0c6132f42c1ff",
@@ -136,7 +141,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:TJX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-3f296a6288bd60d",
@@ -151,7 +157,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:NFLX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-c2326969fa77896",
@@ -166,7 +173,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:BKNG",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-a7d49ddc171d248",
@@ -181,7 +189,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:NBIX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-b144fa3301ddeec",
@@ -199,19 +208,6 @@
       "discoveryMethod": "dated_rss_title_issuer_match"
     },
     {
-      "id": "rss-576735b6e7d414c",
-      "title": "VF Corp. shares drop as investors appear unconvinced by turnaround progress - Quiver Quantitative",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEtjdlZkSXpqcXVtM21TRU42b3NTaUJsNGxvWUM4TDc4YlUyeGg4alZVUnp6dzMtMGIyYnNjUlJmWnhXVkVOenA5R0lHM0dfa2llX0JKWFdEc2RwOWtyZzBhaHlHOTR3dTVGaWpOYkF3a0xhUElrdlB3ZndvdmdXOVRGMl8yS0VJX3NhbU9GMVVLbWVRY0gycVVhVXJIdlRSNGp0NmtJcl9tbU4x?oc=5",
-      "date": "2026-11-30T21:21:00Z",
-      "platform": "Google News",
-      "ticker": "VFC",
-      "brand": "",
-      "creator": "Quiver Quantitative",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
       "id": "rss-dd17ed88c367274",
       "title": "Cava Mezze Named Best Local Chain in Maryland - The National Herald",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHplVFNzQUJuOHRMRFpuZ2FuWWxGbjlISnpmNW5GZlJieDZRYjNJWVV6OEMyaWZIZjNFUW5RTmo0WnRFRl9YRkdGODF4U3h5TkFoYm4tWExsN1RfbjZEdWVuaWE2b1FzWGNBaTVpaEotdVZPZmZnbTVDVjNFY2VQemxEdk53b00?oc=5",
@@ -224,7 +220,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:CAVA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-258e3b73f71c454",
@@ -239,7 +236,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:EXEL",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-5ee5c5c7521b193",
@@ -254,35 +252,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:278470",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-40eb760f9cce431",
-      "title": "How American Eagle (NYSE:AEO) Is Navigating Changing Retail Demand? - Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1N5bDZkVlVBNEQyeFZaakxXRlFVckQ0bTRVWHNrS2V2LU5tSDdSTm1ZNDBPSzFvSXlhRnFLMG40QmlBUk5oZ1V0YU9QaENNajFKendYdHN0dkxmR255VGpfdHpITDhvdzBfelhFeUdiSUxWQnZ1emQyYU9RRlNsb2Q2ZlZTX3pteHg4cDBfbVNYdXpySEx4djJBQ2dqZVYyUWZQYW9jRGQ?oc=5",
-      "date": "2026-11-30T19:49:00Z",
-      "platform": "Google News",
-      "ticker": "AEO",
-      "brand": "",
-      "creator": "Kalkine Media",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-b893a8c1dfa89bd",
-      "title": "Beyond Insider Trading: Why Clinical Trial Prediction Markets Demand a New Governance Framework - PharmExec.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVk81aFRQblRMS0xxS3NCTUZ5Z1pUZndEdnB5SG1fWEJYb0U4d2Jxb1l0UXpYWW8wU19HaGhiTVRUdEk2MzRIaHBPVHR4SDFJRmxTeG4wZHFLZW5mb2ZSVktlaU9ZVHVwTjVTZHBqV3ktZ0Q3MTdqeG5jc2g5QXFfUnpSdERZc3hGREJfalNWalZvRV92dlE?oc=5",
-      "date": "2026-11-30T18:40:57Z",
-      "platform": "Google News",
-      "ticker": "INDUSTRY",
-      "brand": "",
-      "creator": "PharmExec.com",
-      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "sector": "바이오·제약",
-      "discoveryMethod": "sector_rss_title"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-9da35dbf4128e9c",
@@ -297,35 +268,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:EL",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-117171f05ba5fe0",
-      "title": "Victoria's Secret and Signet Jewelers shares are soaring, what you need to know - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWkNLb2wwTV9NVnhlOWpDZ2UzMG1CVG1RQ3R4UGVCV0xyUHV6UkZMTGxlYXR6dG4wM1NlZkFsTjdhYjBWMEJmTFZkazVKbUl1Y1pFTEFEenNjRV8zUXp5Wi1oR09uVElwVDhzVnU3dUw5ZUdnNEVEcnBIZWpHR3AtNHk2M2pfUUR4VGdsa2VkUWF2dFExaUVEUEd3RUpWWWQ5LVZvYmpUTHl0UDN5Q1o1OEYzUmtCdG01R3JDOXFELWlZMU5JN0c1RWJrWjhxYXFRVWp5R2R3?oc=5",
-      "date": "2026-11-30T18:10:36Z",
-      "platform": "Google News",
-      "ticker": "VSXY",
-      "brand": "",
-      "creator": "TradingView",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-9882e0046ed3c51",
-      "title": "Louis Vuitton Gets a New Boss as Parent LVMH Aims to Beat Fashion Sales Slump - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX09wLWRxRGxjNGdoY3hYSVVyV1ZEa25wMEtaM2REM25uMW5MaV9UUzBRMzRHS3Nnd0VCR2RZLWJGRDBFYi1kc3BKRHp1VjN4Rmt1bmZUSmhaU1VkUGtkekZpaHlIMG5COWgyeUs4SXlXYm1tcTVMN1NDS0V6OUFBYXhSeHBOdjNkaDNzYlItN3VEYVBWeDVweVpnMW5ObEJiR2VpVGtQUmttdw?oc=5",
-      "date": "2026-11-30T18:05:00Z",
-      "platform": "Google News",
-      "ticker": "INDUSTRY",
-      "brand": "",
-      "creator": "WSJ",
-      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
-      "topic": "기업 실적",
-      "reviewStatus": "needs_review",
-      "sector": "패션",
-      "discoveryMethod": "sector_rss_title"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-9f91029734cd8be",
@@ -356,21 +300,6 @@
       "reviewStatus": "needs_review"
     },
     {
-      "id": "rss-6703cf31ef6a637",
-      "title": "Walmart eyes relocation of Waterbury store to 180,000-sq.-ft. supercenter - Hartford Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTItOGJNMFlyUjFDdXJYdFBWMnVlOHVsSG15dlJHOFVsSnpxVGoxLTM2dE9pczl6Q01weXk4bUtzb0tnQ2Z3QlRudFNaSXg4ZTAyb3VyWmsyTkhxV1BSckVQT0FwZDQ5VUhYaEgySzFEV0RIUXFrbFpwRlM3TTJHVW1iWXZwN09BNTVCMXN6THk3YmxqUmVQQUF1a2ZYUU0xSE0ycFNIdXhnd2lU?oc=5",
-      "date": "2026-11-30T17:00:47Z",
-      "platform": "Google News",
-      "ticker": "WMT",
-      "brand": "",
-      "creator": "Hartford Business Journal",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:WMT",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
       "id": "rss-f4aabc20a2f6fc5",
       "title": "Walt Disney Stock: Is DIS Outperforming the Communication Services Sector? - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXNfbE55Zkx1eUFOVDBLUWxrd3ZDaWRTRG8xUmpGV0xjWXdjU2J6NG9DQ0MtQ01WWEF3WXVyYS0wd1NTREt2OVpqTjE0TG5TMEtBcjRPYWF6cFl6YnR3MjRMQnRSaUdOdHdJMGxHaXBzVXBOckN4Tk1PWmstTUlLdjJKbjlYLVVqS3NtczVweFZjemlZY2JHU2ItRTEyMmhsTVE?oc=5",
@@ -383,7 +312,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:DIS",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-06e7dd39b67e0bf",
@@ -398,7 +328,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:EL",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-420c7456ad50c3a",
@@ -416,37 +347,9 @@
       "discoveryMethod": "sector_rss_title"
     },
     {
-      "id": "rss-580d834d1697c4a",
-      "title": "After 40 Years, Stuart Weitzman Is Embracing Its New Era - WWD",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdGFPZjZoYlAza2c3WEp6LXdlSmFLMmZDQjBWaktjckI0aEsyNzVHa3BYVzBGZVNkVFhtS1hiTzFVdV94a2NCbGwzVFNwMjZwYlpPOUpwT2xHdWx1U3hlNkgzamU4Wjd3MER4YXJBdU9IWmVOUTMyMDRYeWpTZGs0ZDRiaGVzS01lcnNoMDlHd3A1bEI1dUxWdHZtQlNPcTQ3c3hXYkFzd3VIaHdMZUNnVG1tQmd3Zw?oc=5",
-      "date": "2026-11-30T16:10:13Z",
-      "platform": "Google News",
-      "ticker": "CAL",
-      "brand": "",
-      "creator": "WWD",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-94da75adf8dcf5e",
-      "title": "Biogen and METiS' lipid nanoparticle deal; Mixed results for Novartis in skin disease - Endpoints News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanBhVDJnZ3lrQjhWZ000dFBPTHRvLVNqRDhCYzZ0YVMycVRXTGxKT2NQVHFDQWxBOFdYNFNTYmRZbEhwM1pIREZPdlk2cnE0enFkcl9VWlVRMC1vcUhvNFNSQkx6cGd6MHVjMHVtZmFEek5aODd5alVQRHV4RElXUGZ5WDJGTEVSdl93bS1kSVhOdEhEcmtJ?oc=5",
-      "date": "2026-11-30T16:07:00Z",
-      "platform": "Google News",
-      "ticker": "BIIB",
-      "brand": "",
-      "creator": "Endpoints News",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:BIIB",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-56fdc814e214e4d",
+      "id": "rss-41b9eeb6d9f8196",
       "title": "Get up to 65% off during Abercrombie & Fitch’s Black Friday sale with this stackable promo code - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWt6RVlTMFdzb3FTWWMwUmVnRUdteWhkd19zeVhLVTQya2tJdG5jd040bktUSi10SUE3ei1LT19GdUt2V2JwRjdzdmpBOGRzdDlKSWZSekR1MmVlZm9fSWNMLTdURU9hM2pmOXVMT0l6bWdxZWpESXpwR0tTX0FWSV9NTFo2blpNYXBURVF1cXBHZkRvUVZLT1lVZUJhUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3N1amJ3UncyN2gyOUI3UTZuX1NsN1hBLU1SLWY0Si1FbGxkUzgtR2JBaHBZMS1id1N4cmY0UUtRT2h3Z2pxNkRqRXB5cnd6M0hGei1OeFFaUERwVF9sYnllSXZZeVVlaU5DR2VVa25lTldlMDdkc3Q2MTk4RGVlVUFkcUxKaVllQ2UtMzZLbF9aT1REc21QZlFVQXloZw?oc=5",
       "date": "2026-11-30T15:39:50Z",
       "platform": "Google News",
       "ticker": "ANF",
@@ -469,7 +372,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:VKTX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-4718f584509ad5f",
@@ -484,20 +388,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:JNJ",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-94fbebb09ddba51",
-      "title": "The TikTok-Viral Abercrombie & Fitch Sloane Pants Are on Sale Now - Teen Vogue",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGlqek00SDZ4OHJ2dUdvYzF4dm5sMzVDZFZXNERaZHdGRHhkTlpGYzluVERqaUFwN0JlRGZwZlZMNnJvTmlOWkJwbktLZ2lSZFAwOWZvQUZnTjZPYVpTU1Y5ek5Wa2NTaHNFNWlIejN3VXE3eVZPYmVjcTNqbXE5ZWlBRTN5bTlOc3VXQzNtRDdGZw?oc=5",
-      "date": "2026-11-30T14:43:38Z",
-      "platform": "Google News",
-      "ticker": "ANF",
-      "brand": "",
-      "creator": "Teen Vogue",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-e7c95344dd6c5c1",
@@ -525,7 +417,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:JNJ",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-5ddaa068bedf3d3",
@@ -540,7 +433,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:NBIX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-998d4b0a9b226b3",
@@ -555,22 +449,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:EXEL",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-af3fbe0eb3d7fbc",
-      "title": "Vertex Pharmaceuticals Up 22% in 6 Months: How to Play the Stock? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3VWTGxCOU9la2dsSHZJVzk1WTlDNzhuc25YdGRSRFpFLTBnaVhtdjZnaVJzRFBiQTRlWFBGSmpKdUJkNi1hUThXdHo3alk1cmVVZG81cjBNLTRtVjBqdU5ULXhSV0hRREl5TE03eWFwdlJyUWdYVEN1cnhFVklQWEpQWUptNnktWFNRbTljXzdKenFYSGkzaTJQU0lvNld3dXVJNTFRcXpvRmszQWhlUWR0VXlEdVVNSUE?oc=5",
-      "date": "2026-11-30T13:45:00Z",
-      "platform": "Google News",
-      "ticker": "VRTX",
-      "brand": "",
-      "creator": "TradingView",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:VRTX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-710e4c0c298b6e9",
@@ -600,20 +480,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:JNJ",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-515a5cd77cf98e3",
-      "title": "People Moves, November 2026: Hugo Boss, The White Company, Balenciaga and more... - TheIndustry.fashion",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DUEJzVy1EQ2M5MVZrTHRPdkplSl9BVEtWdXdwcG5GaEp1dGZDT2xXZkNaWHVITGJXTzA2d2t3ajBHRkh6MS1ReTR2Y2prYzJ2R3RHLWE0OENiOUdKN1YxcGJSV2Q2el93M1hIZnJoWXFqVm5vcEE?oc=5",
-      "date": "2026-11-30T12:32:10Z",
-      "platform": "Google News",
-      "ticker": "CPRI",
-      "brand": "",
-      "creator": "TheIndustry.fashion",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-60d29a6ad1f7727",
@@ -628,7 +496,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:UBER",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-32cd387a268138a",
@@ -643,35 +512,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:ABBV",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-cb5d5f3deb3538f",
-      "title": "Metis TechBio Enters Drug Discovery Collaboration With Biogen - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkl4OW1POC04QkpfZVRCem10UUYwQ2hyRFBOWlVEQ3gzQWxhTkw2eWppZW1aVHFtNjBKQ3YtWHBpeHJjd3poTG9xUlJWN0ZJZkxiV2pvaHE2RWNxOUlaamFQc1pIalJYZEl4UkVrSWRHY1Yycjg0cDhnTThzQjM2QUgwRlAxZnlhVDY2ZlphZUNIcHkzM3JHcEpWdGo3WktXY285VC1SQXlmb1dXSnp1RUxCdFE?oc=5",
-      "date": "2026-11-30T11:53:23Z",
-      "platform": "Google News",
-      "ticker": "BIIB",
-      "brand": "",
-      "creator": "marketscreener.com",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "브랜드·제품",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:BIIB",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-da3fb31034ba519",
-      "title": "Why Did Tapestry (NYSE:TPR) Slip as Money Rotated Toward Tech on Black Friday? - kalkine.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2VwVzM3R2UxMEhyc2t6R1BuNS1yNUlVOW1nVEtOb3NiM3l0UEdzcG9UN1E0VGpDLVJiWmZWZE41VHhQVnJlN3RHU2dVMllhb3VKSnkwU0ttekxDekd1czRfMUJMalZEUEViOVZvNXdneXdxTlpIZ1otWHJDUFpEcDVpZkVZVF9CS25kSzZoLXVuNzlmc0YzMVNpNzlidU95YW5ZdXhyTjNwYzRa?oc=5",
-      "date": "2026-11-30T11:48:00Z",
-      "platform": "Google News",
-      "ticker": "TPR",
-      "brand": "",
-      "creator": "kalkine.com",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-bdd40ad3973b734",
@@ -686,7 +528,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:PFE",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-8a1cce4759799b4",
@@ -701,7 +544,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:BKNG",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-962cd9d46ace9fb",
@@ -716,7 +560,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:LLY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-303812c333e3edc",
@@ -731,6 +576,22 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:LLY",
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
+    },
+    {
+      "id": "rss-e18f51ab8e6ad6e",
+      "title": "KB금융, 차기 국민은행장에 서기원 부행장 - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YZTVwSmNHTVF4YTVPM3pzWTVSc1J5YkJDd05ydFJkN0dNMjFTNExTWDk3bW92S1JzRWNHSjZiTms4dnFTTVRmOExxRUUyY3BoR2ROYjBsaHh6eV8tYTVFQmRnZUEwZDc0MWdnYWR5dTHSAXRBVV95cUxQMHU4NFVpUXY5UWdRTGJxTjJHSUtXZzktN3ZtUkdtMWY5c2FIMEpwbHBZQmM1d1hhRTQ2RTRxT3ppSEt0NlMtZGN3TGhORldIZjBjLXBCeno1Mjg1TkRzaVdSSlFHT1hORExaWERWajdreGdZWA?oc=5",
+      "date": "2026-11-30T08:08:07Z",
+      "platform": "Google News",
+      "ticker": "105560",
+      "brand": "",
+      "creator": "연합인포맥스",
+      "source": "Google News RSS (원문 확인 전)",
+      "topic": "기타 뉴스·콘텐츠",
+      "reviewStatus": "needs_review",
+      "issuerId": "KR:105560",
       "discoveryMethod": "dated_rss_title_issuer_match"
     },
     {
@@ -761,25 +622,13 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:INCY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-ce791a80e8a6a11",
       "title": "Luxury’s Race to Win ‘Skin Longevity’ - The Business of Fashion",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEhqOFQwZk9LMFZIaF95Yk9UZmEyY1RxT2V5TXlxNW9fb0JJZ2ZHNDVjdHd6Z29uZUVVeW5tWnM3Qm8wZ3VIbHRqczEzbXRLT2xoVXlEMDhSWnVKSTJUMURTY3ZhLVVzazNmQ3FlVVhmaHIwX3REaWVFVGlXUTBpZkRjMWZpYTZLWEgtZzdR?oc=5",
-      "date": "2026-11-30T05:30:00Z",
-      "platform": "Google News",
-      "ticker": "TREND",
-      "brand": "",
-      "creator": "The Business of Fashion",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-29e3018f4965070",
-      "title": "Sign Up for the BoF Professional Masterclass | The State of Fashion 2027 - The Business of Fashion",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEgweEN2MW8yNzRBSFRVLXY5cTNoUWlQTXpoaDJEZmVYdVByX2JYbUNpX3lOU2pLd3dKZlkxa3Jqajhzd05oZWY2YlNlbXlVaUk5bWJiNUNrYkdrUTAzemV6SW9RRlQwQjM0YzBIRllpQ2pHbnc3RFV5Qko1OGF6ZkkySUZFbXdfZk5hVmVoeWN1LTNJSXRhOUxNcS1LTUwyTVpvVmVXQVRaLVV0YjRaWUdEWEI3YjhUTjA0?oc=5",
       "date": "2026-11-30T05:30:00Z",
       "platform": "Google News",
       "ticker": "TREND",
@@ -802,7 +651,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:278470",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-0c7645ded1b87f6",
@@ -817,7 +667,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:ULTA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-f08ee82f9f9e7be",
@@ -832,7 +683,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:278470",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-b0d02e7d5d74f99",
@@ -847,7 +699,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:DIS",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-848a72adb8f8283",
@@ -877,20 +730,8 @@
       "topic": "기업 실적",
       "reviewStatus": "needs_review",
       "issuerId": "US:EXEL",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-2b6feeea6428edf",
-      "title": "Market Sell-Off: 3 Bargain Stocks I'd Buy Before 2027 - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSXpNMklDU0FSUU9aVFd5SC1kUGxjLWxYTDJRNjljNENTYlNxUnNkVlRFWURiYTllVU94ZGJrRGlleUxfQWl3aGJPclQwNVY0R3dfQmVWREJlSldpdW1INjdtSE95TnRBRUlHaFNxc3lacms5ZWxUdXdPT2N4WlhWLUdBamFiYlRHT1U4ZkRMV0IybUs0OTR6bUp5NXlhNnUzbkJ2V1VMZ3QxSUhfSUFuM1otcExVc1l3aGpFWHZjVWQ0eFdmTzBBdDViUWZfTkU?oc=5",
-      "date": "2026-11-29T17:53:01Z",
-      "platform": "Google News",
-      "ticker": "TPR",
-      "brand": "",
-      "creator": "The Globe and Mail",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-bea483426e83c11",
@@ -921,19 +762,17 @@
       "discoveryMethod": "sector_rss_title"
     },
     {
-      "id": "rss-ff0a1789c9d4c77",
-      "title": "Space Coast launch schedule: - Orlando Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93cE42cVBieE1XUzM0S2x6NUhwTmV5UWVDR1U1cDZRalVTc1BJNWFuY3kxSjFZTEc2X1ljNkZvemV4SE1INE5ld0Z2b0tZbHhEaW13YkJpcVhaS2hBbWlMbHdsSzVMSlFYTlh4MEE3TXFMVXUyMGZRTFEwZw?oc=5",
+      "id": "rss-b41b4c660134631",
+      "title": "Victoria's Secret (NYSE:VSXY) - Stock Analysis - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qTXpzNkx6bi0yUDVxeXVhZDk3NE9pak1xdzU0TTRjbVp0bjRzX0UtbkpueHJ5VzJVSXJKbHJuMjkyZUQxUU5WOEFsdHM2eWNPWkdkREtmOHF4S3ZpRkVDRVUtbDVZQ1V4X3BzU2VPZzFCcFU?oc=5",
       "date": "2026-11-29T08:00:00Z",
       "platform": "Google News",
-      "ticker": "INDUSTRY",
+      "ticker": "VSXY",
       "brand": "",
-      "creator": "Orlando Sentinel",
-      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
-      "topic": "브랜드·제품",
-      "reviewStatus": "needs_review",
-      "sector": "우주·위성",
-      "discoveryMethod": "sector_rss_title"
+      "creator": "Simply Wall St",
+      "source": "Google News RSS (원문 확인 전)",
+      "topic": "기타 뉴스·콘텐츠",
+      "reviewStatus": "needs_review"
     },
     {
       "id": "rss-18477db7b69e8ba",
@@ -948,7 +787,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:ELF",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-f2a372fd4d76ce9",
@@ -963,7 +803,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:CRSP",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-1aa112284612ed4",
@@ -978,7 +819,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:CRSP",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-b7b1c460f9b597e",
@@ -993,7 +835,8 @@
       "topic": "기업 실적",
       "reviewStatus": "needs_review",
       "issuerId": "US:CMG",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-eb746f03b06eb88",
@@ -1008,7 +851,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:NFLX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-28fd25f1f784dc7",
@@ -1038,7 +882,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:PFE",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-0f15edae8af6e55",
@@ -1053,11 +898,12 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:MRNA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-016229507a5e568",
-      "title": "Wait, These 23 Cute Levi’s Black Friday Finds Will Be Your New Wardrobe Favorites - Who What Wear",
+      "title": "Wait, These 23 Cute Levi’s Black Friday Deals Will Be Your New Favorites - Who What Wear",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTVBUnJYRWI2OVd4c2pEbEhKRzNoQTc5X0lMV2V1TGdVbGo4Q1RQQXlLZTZ5ekVNcEkxNks3aWdkaUR6Qm1ONEtveEFiaXI4QURwTXRWellpOGtRWXhUR3MtM2RuR2U3aVBFSDVxM3FMRlZzWWtxME5SamFCNmZFazItWVhYVE9XUWc?oc=5",
       "date": "2026-11-28T15:33:45Z",
       "platform": "Google News",
@@ -1067,21 +913,6 @@
       "source": "Google News RSS (원문 확인 전)",
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-d10211154d51c56",
-      "title": "This $12.79 Costco Staple Lasts Me All Month Long - Southern Living",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03MEtXNzdKOE1WNDhwdlEwNklWMjQ1N2I0QlFZX1R1SS16MlhRc1JfMGtRNllaRklhcDU5cWRueWNkWWRNSDgzSlpuVVZSUlVOZGE2empDd21wNkljX0FjbUZsNHI0c1U?oc=5",
-      "date": "2026-11-28T13:25:00Z",
-      "platform": "Google News",
-      "ticker": "COST",
-      "brand": "",
-      "creator": "Southern Living",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:COST",
-      "discoveryMethod": "dated_rss_title_issuer_match"
     },
     {
       "id": "rss-132dc5564df56bd",
@@ -1122,7 +953,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:CRSP",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-a766470cd5e7702",
@@ -1137,22 +969,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:VKTX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-4b36356df650fbb",
-      "title": "Dress to impress, spend less: 71+ Black Friday clothing deals for men and women - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTE9OaEljQmdDLUdERlZNc0ZHWHJZZUJBczJ6bkhpa1owTTJsMFNjZW1zd1pvajhxNkdsZlp2cS1RSUtndExPX2dteUFHdlJWT1ZtUVpPWFdyZFZRYW1qTmlsekV6Y0xUdG5FanhtVGtCSUY4U3VyUVo4cTB1cDV0WDRka1NScnoy?oc=5",
-      "date": "2026-11-28T03:59:00Z",
-      "platform": "Google News",
-      "ticker": "INDUSTRY",
-      "brand": "",
-      "creator": "New York Post",
-      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "sector": "패션",
-      "discoveryMethod": "sector_rss_title"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-77e9be311f3bb0b",
@@ -1180,20 +998,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:ELF",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-c85c1cab6d0f952",
-      "title": "David Jones owed $250m to Chanel, Calvin Klein and others when it collapsed. What comes next? - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSV85RlJqU1FKXzFHVmE1TEZMcDd2ZnFEbkVzRVV0TDdCX0FlZ1l0QTgySlh6Q2hoNEdyeGxtbTVaV2lnYjBIZzg4bXEwejAtYnY4S1BHLU5sTzVjdDZ4V0xQTDFMeVh2VDdVTDI0MVpCMlltTWMtY25HVi1iZXdlaVNGcDNMOEtyODZOc19hZkJnblYxZko0WnZFS3Iwb2F2RVJKTER5UWptSXY0Y2RqU212RzVLUEpfWFIyWTF3elZ0YnFKMnpwSjUzeGZUS1U4UzJ3QQ?oc=5",
-      "date": "2026-11-27T23:02:00Z",
-      "platform": "Google News",
-      "ticker": "PVH",
-      "brand": "",
-      "creator": "The Guardian",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-61135cb91416de8",
@@ -1208,22 +1014,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:SRPT",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-3b58cb56c4e678f",
-      "title": "Regeneron Pharmaceuticals Stock Price Forecast. Should You Buy REGN? - StockInvest.us",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pcm9MQkJfVEFMSnp3UG11aUUzeGpHRS1BSU5OOVY2eGdvREJFUmNWZ3lBR3NXc2pKWDFRX0dzYkM1WUliZUV2cQ?oc=5",
-      "date": "2026-11-27T22:18:40Z",
-      "platform": "Google News",
-      "ticker": "REGN",
-      "brand": "",
-      "creator": "StockInvest.us",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:REGN",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-2cc992b3f067100",
@@ -1238,7 +1030,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:BMY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-496d6ff3d2a7e7b",
@@ -1253,20 +1046,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:NFLX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-a7525a50a7673c4",
-      "title": "Beyond Fashion’s Bleak Sustainability Headlines - The Business of Fashion",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV3VxbXJHZ0o3MGlXTmxPdkNsMmdPZDJBQXdXUnNXemw5NTZGWlF3dWlKYkJfLURsd25hZ0dZYU1sWkxUQmJlbVJna0ZXXzB6RDJ1b2FQVlNMMEh6V0QwTEZkSlc2YnF5WDlzZnZrWU9JRlExZ1NmcHBYRG9vYjZmWklVVnBYcEN2WGR0QTlYaF9iVVVXajNHb0FGTTF4RmhaTFNDaTJ3blVMZw?oc=5",
-      "date": "2026-11-27T20:00:00Z",
-      "platform": "Google News",
-      "ticker": "TREND",
-      "brand": "",
-      "creator": "The Business of Fashion",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-1c1ce4d29c5ec41",
@@ -1281,7 +1062,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:RH",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-e98503bd9aba41b",
@@ -1322,37 +1104,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:EL",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-c6be168d57f8fcc",
-      "title": "B of A Securities maintains Regeneron Pharmaceuticals at Buy, raises price target to $1104 from $1030 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQUVOQW5xZzFUYVhSd0FNcDh2UlJPVzZiTVk3cHZDU2UwVEYzdlJhTl9DMGNMbG4tMGhPel8xSHY5VTlnZWZCa0lpaWJRSlItdHRhUVVoRzRoRGdsNlAyLUdjeHE4OER0Y1dLY19vNHBPcE91SGZVVkFTVTNlSDZOaXZPYzlGeks1akFWejViOExtY3A3VTAzcFJjT1J1Rk94VDdqU3BxTzczQWhzSU5rUFVTQTVmc2ZNT3ZXdFRId0pDVmZqMEM0LUdUWVZlSm82eVBGV21FdkRCZzlMczM4Qjc0OEtLV2dKcGpPQkQ2MC04QQ?oc=5",
-      "date": "2026-11-27T16:37:31Z",
-      "platform": "Google News",
-      "ticker": "REGN",
-      "brand": "",
-      "creator": "TradingView",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:REGN",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-9193076519bd4ab",
-      "title": "What Has Changed For Alnylam Pharmaceuticals Since Its 63% Fall - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQXBoUUlkbWJyZ2k3a2FuNWg4eTN5M1RQQkRadE1YbXo0VXU0UUJVMDFNSGJRX0tNQ01XU2p6RUJGOWhtbHZ0UTFsRWhDMVd5OWRQNmdoc3FZZi03YUd0NTg5TG1KZGVnZUJWOGlYeU1xYTdXSTVZZ2lPdi1xeEVDbWdzVU9pM3E4V1REMkdCRVU4M2l1dkZJbnFsZzJZNi1NNnhrLUNPeXNuYnhCdWZla1hZcjlhRE91OGw2QnBja1FCekc4c1JxTk1KTGw4R3JKRGFPa2lzZDlydkhJcVpsaE9XMlBtZF9YV2l1OFhR0gHzAUFVX3lxTE9uNndaazJ1RkxjZnZkRUcxcXgtNXpfUWJIYTV2cU9vM0RpZnNjcm5oYzJzaGo3cmtGZkU0YWQ4UFFJR3FkcDhhaFdTX1FEWklPMERTeFAtSFhqd3FrMzljM3A4TnUwR25wdDU1QXdKWi1NZnhpczNlNjViUDBPSmZ5SFV1V3FHWndiNW9STklmZmtjMjV4ZWdWbFVwYzh1b3o0QXkwemRxS3RXdXhEcG1lLUI5OHl3ZG5NdzhuVFdjR1UwZkd4Ri04cHNjbGlqOEkwRkhjdWkwekZ4M3BZc01DalhOdGpNTF81MUlUejRjTEVvMA?oc=5",
-      "date": "2026-11-27T16:12:56Z",
-      "platform": "Google News",
-      "ticker": "ALNY",
-      "brand": "",
-      "creator": "Simply Wall St",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:ALNY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-ba34fdbc71c6c43",
@@ -1393,7 +1146,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:CMG",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-b2e9fe7867654d1",
@@ -1408,7 +1162,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:BMY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-5672d1b42f46bec",
@@ -1424,21 +1179,6 @@
       "reviewStatus": "needs_review"
     },
     {
-      "id": "rss-82458d1992b4095",
-      "title": "Rocket Lab launches Japanese satellite into orbit in record-setting Thanksgiving Day liftoff (video) - Space",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNl94QTRhUnFtOHp6R1c1S0xTQ1dqb0twNjVKMFRqRWYzVUZvaXAyQVh6Z0xfWXc3QTFOUUNKZ3pOcHdmS1B3WUhWVEZoXzd3TGNKQUhhaDVpMnJnbEVUaGNTU3pIMUJ4T3pQYjVySU1aLTkycE9jbjBqYVlLQ1ZfT0ZFWDV4OHV2MGstdElEQ2VKRnVyd0RWdUw4VThjekh4a3daN3ZOQllJVFVQOXBRRUZqQ0pOZzYtdWduc3dyX0hOZjVjQnp5dmpIVDdsYWloOVNuc1FhZ1dQc01uOWNmUg?oc=5",
-      "date": "2026-11-27T14:53:49Z",
-      "platform": "Google News",
-      "ticker": "INDUSTRY",
-      "brand": "",
-      "creator": "Space",
-      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
-      "topic": "브랜드·제품",
-      "reviewStatus": "needs_review",
-      "sector": "우주·위성",
-      "discoveryMethod": "sector_rss_title"
-    },
-    {
       "id": "rss-5c9ef3beb1344c4",
       "title": "Uber (UBER) Stock Could Be Fully Priced As Delivery Deal Progresses - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkdDN24wNWpDWTExcmF4LVlvX3JyVkFQMno0RHFoLWlnNDBpR25fSDdpVkhGWHh3NWdGd2UzT2J1dEsyVURRbkZqeU5ZOFJnTWRZRzdCZFhuS2E1R3FRUE1MLXY1UG5fR2k5WjAzNTFfaG1NRVJwT0VFbnplR3RENE5pNUx4b1VYRUg2YnB1bmptSXg5UFNV?oc=5",
@@ -1451,7 +1191,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:UBER",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-6c267be8ce65620",
@@ -1482,62 +1223,6 @@
       "discoveryMethod": "dated_rss_title_issuer_match"
     },
     {
-      "id": "rss-c538053452973ae",
-      "title": "Urban Outfitters: Turnaround Has Paid, Shares Outperformed (NASDAQ:URBN) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hMcjU5eGpURkYxQTlGNnFhT0xBRktlZEN4d0RqX3Mwc0tPY2g5RXpUT0dMNmZhckNRUHlvczZ0bml6Q0FrX2tTejIwZXB6bTFBZ19fU3ZhMGVnVFF0V19xWkZuYXBUWDdqS19rY0k0a3NiMXRfaVF0WGQweWJkbHNxak5UTnY0Ty0zR1Z5V1djZExVRmVTeE85OGo?oc=5",
-      "date": "2026-11-27T13:45:18Z",
-      "platform": "Google News",
-      "ticker": "URBN",
-      "brand": "",
-      "creator": "Seeking Alpha",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-630236d33e72b58",
-      "title": "Black Friday's Record Spending Trap: Why Good Economic News Isn't Always Good Market News - investingLive",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcnU1NWsyS1lQOWhsN0E2TU1rOThmNHV4Vkw0ZmpaR2Vza2VNTVRyWm5FMlJPV3BsMU54VDZYVmJTUV9DZmg3cFdzTHVrOTV5UURjTXFhNjh5QWhacWJLRmRid1lZaUVBV2NYZUFTUE4tTlRsdTgtOHZpZWt2VHozSjI3ZTRKMlhxQTBoLWpvSjVIOEFuVmNITGhXTVVSdlMxbXdYOHp3YnpReTdac2pPRS1VU1ZPR2lGb2otSHJSZVFKNlE?oc=5",
-      "date": "2026-11-27T12:40:16Z",
-      "platform": "Google News",
-      "ticker": "INDUSTRY",
-      "brand": "",
-      "creator": "investingLive",
-      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "sector": "소비재·서비스",
-      "discoveryMethod": "sector_rss_title"
-    },
-    {
-      "id": "rss-11b0233c52a75d9",
-      "title": "Levi's Told Counterfeit Jeans Claim Is 'Speculation' - Law360",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMGN4RGRtVnZ4MmFVazR1dm1sR3Y1QWYwTWFiLVRNVkF1amtQQnIzRm5OYjloTy1wSjhXVkFFYmM5ODZWRWNMVGVQVXJsaFZLZU51WXhURjhRWHFqMnBtZlBJQlBmY2VhWmh2VkxYWC1ZcUFBZzBTdWtpbHgxOFR5MTNpdWV1b3lVZ2UtLTlDam1oOEtUbVHSAVZBVV95cUxQQ2RUWTJjWFdFY082bVhWTmNoWEZwU0pTd1NRcHoyMWVyYlh1Z3ljcU1yMVFzQy12cy1XdUx0cDZ4Nm9rZ0pLRkRaRXFxM2V4bzMxMEhuQQ?oc=5",
-      "date": "2026-11-27T12:17:19Z",
-      "platform": "Google News",
-      "ticker": "LEVI",
-      "brand": "",
-      "creator": "Law360",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "데님·핏",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-dda8087edef0a03",
-      "title": "Will Raised Sales Guidance Change Gilead Sciences Stock Narrative - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZUxuQ21ONzktc1BwT2RzRzJwWjJxaHViTklLVDRxMThGR3VxMFJtUmpkM3JZY0J6X1RwQkQwNVZfZWFmeXYtcy1jQU9oMGdlWnR3TU9FNS0yY3VCY00waWplRXZGdENRM3RYUGdXV091LURLWXN5WUFMSGltdkM0OFNUaU9PVGxCZUJKNGtySnRSRzJEbmVUZjNIMTFEVHFkd2RZTlh3WnVYbTVRUjZaUFBHU3QtNWtidzJvb0tvOWdlOWFjbmNnc3NVNWhva3lZMVQtZFN2QUlFUHVzZ183MnI1UdIB6AFBVV95cUxPMExSUlZYb3otb0FSdlI3a3hsU00wTWdHbEFNNko5ejFLQ0RLRmQzSVdOQi1idmpwSjlFTGZNY2xZalp4TEVSRTk1XzVTTHRLVFhycmEtYW9iM2Vab3FqQXJUWTBtUkVxTzdQdzZaWDZNbmR5UEY4UVVCSG0zU0lBUXlyZVhpbWtnZjlQeVJQZFEtQVBrZy0wdDI1c3I4MzA4QURKUlNrelM0VEtQdUpXeWF0TV84Zk9uc0lZRnNzWlRUMW1FSDRFaGdvU1VPaTFVRHZwdlJMUVhHa0NyZW1tel9lRE9oY3JS?oc=5",
-      "date": "2026-11-27T11:10:20Z",
-      "platform": "Google News",
-      "ticker": "GILD",
-      "brand": "",
-      "creator": "Simply Wall St",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기업 실적",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:GILD",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
       "id": "rss-4aa801ccacb5d67",
       "title": "URBN Posts Record Third Quarter as Nuuly Rental Sales Jump 28% - Oui Speak Fashion (OSF)",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RS1hJTWFWZGdheTJKX0oza3JEZU01dERYNFF6bHBHcGxMVHNWSnFBaUdQemNnNUlDalptZzhCQXdJLVZYZnhBZmNhM08zNGpYckctTklBYW9MeTFpOWtDUg?oc=5",
@@ -1549,34 +1234,6 @@
       "source": "Google News RSS (원문 확인 전)",
       "topic": "기업 실적",
       "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-20348c1b145c2f0",
-      "title": "Victoria's Secret (NYSE:VSXY) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXOWNtQU0ybmVYOHU4TzBqZ20wZkRDZmxjWTY0ZmNtZHZraUF2RTA5aU1wbG9Mb1lCNzJBX2pUckRIUlhGaHJFNkZsSDRuZXY5VURjc3NiN2N2WDhTZGJvUVpLQ3pLSGtLSTZtaG9aRUM1Q0drM1ZsNWo4ZmM?oc=5",
-      "date": "2026-11-27T08:00:00Z",
-      "platform": "Google News",
-      "ticker": "VSXY",
-      "brand": "",
-      "creator": "Simply Wall St",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-dcf0a270ad2c7b4",
-      "title": "삼양식품, 영업이익 농심.오뚜기 합계 넘었다 - 원주투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jUE5kYU9YenJHbzBWUm5vb3NvekZnbm51bzlCSDZyVVRXMXY3THd2N2RucGRlWV9uSlhCMW1fMkZuVk0zVXJ0blRKWnN0TXVrM2k4Y01vU29iQlhUSjBGWFpxQ2hnQ3hPYUp3eGVwOFQ?oc=5",
-      "date": "2026-11-27T08:00:00Z",
-      "platform": "Google News",
-      "ticker": "003230",
-      "brand": "",
-      "creator": "원주투데이",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "KR:003230",
-      "discoveryMethod": "dated_rss_title_issuer_match"
     },
     {
       "id": "rss-a2c2beb6d73a533",
@@ -1617,7 +1274,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:005830",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-f1ccc3c65132919",
@@ -1631,21 +1289,6 @@
       "source": "Google News RSS (원문 확인 전)",
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-f622a1e6fa94595",
-      "title": "KB금융, 30일 차기 국민은행장 결정…오늘 워크숍서 '마지막 평가' - 연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KTjJzM0VjOC1ZRGFVMW5ZSVJSMktZSUJiSzdRbm95SjJ0b1pPOXNWaGE4MDVjeGtZXzRWSXFwSXZMYk9DaVI0RWdaQ2pmbmVwZm9ubnByWFFJNVZiZXlEVTNULV9EdFhtclZ6cWdmcGY?oc=5",
-      "date": "2026-11-26T22:30:19Z",
-      "platform": "Google News",
-      "ticker": "105560",
-      "brand": "",
-      "creator": "연합인포맥스",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "KR:105560",
-      "discoveryMethod": "dated_rss_title_issuer_match"
     },
     {
       "id": "rss-8c1d3f5c81e7d47",
@@ -1673,7 +1316,8 @@
       "topic": "브랜드·제품",
       "reviewStatus": "needs_review",
       "issuerId": "US:AMGN",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-08f3bbf893c53b8",
@@ -1688,7 +1332,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:CRSP",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-851e62dbccb0690",
@@ -1703,7 +1348,8 @@
       "topic": "기업 실적",
       "reviewStatus": "needs_review",
       "issuerId": "US:INCY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-fad1d4fdf2a8069",
@@ -1718,7 +1364,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:PFE",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-e54633d67615b18",
@@ -1733,7 +1380,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:MRNA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-24aa1c146629c5f",
@@ -1748,7 +1396,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:IONS",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-6208a89fa0177e1",
@@ -1776,7 +1425,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:NFLX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-d075e499a837210",
@@ -1791,7 +1441,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:ELF",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-856119883699a1e",
@@ -1806,7 +1457,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:CAVA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-bf7f4a5baf52c57",
@@ -1836,20 +1488,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:VKTX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-0ec93259072f169",
-      "title": "Superdry COO and Lululemon CCO: this week’s fashion retail people moves - Drapers",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUF5aElCUTlVQ3F6MVV5dGlTaXdPNW5KdlVCbVI4VWVXbVRpbFU1dEF5MUxKM09XYi1BOU53NmMzMXMxR1E4T1NRTThaOFpQWEpYbnJpWmlDYTloMkhTckd4TTlnZ09CY0pkanVzbnJKQUh4V3l1a09RSUMzRXhzQlF0d2p1N1FoNkczUDZOdjRGRjdIWVpLTE9yMGc2MXhNbWcxQ1dQbE9zTF9yNnc?oc=5",
-      "date": "2026-11-26T08:00:00Z",
-      "platform": "Google News",
-      "ticker": "PVH",
-      "brand": "",
-      "creator": "Drapers",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-dbbfeaed4b0e31f",
@@ -1864,50 +1504,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:AMGN",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-0df5ff461f1c427",
-      "title": "KB금융, '제8회 KB테크포럼' 개최…AI·디지털 혁신 사례 공유 - 오피니언뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNbG84ZXJiQ1llZm9nZ3BoNjQ1dlNocEd2N3pmeXdMNjZFSVBnNXJqbDN4SzdJd0RQd051Nm9SMDdHdmpGTGZQY19YRzFRUmh4MFhSUHNtczQyQVlWNzJpdnlTNWsySTZVcmszcEpXUVNIZw?oc=5",
-      "date": "2026-11-26T06:51:58Z",
-      "platform": "Google News",
-      "ticker": "105560",
-      "brand": "",
-      "creator": "오피니언뉴스",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "KR:105560",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-5f81728973b0859",
-      "title": "[게시판] KB금융, AI 기술 혁신 사례 공유…'KB테크포럼' 개최 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0Ym9wYmw3UVROTGFzTWh1eHI3VUR6eElCci03WERYUDZFN1JqaE1JcHowQnRBZWVyQnduY1dDdXh2TE1BS1c0cFhua1hsVUhOZG9jZVJmVkFwOFXSAWBBVV95cUxQd2RyQ1Fxd3BKSDBfNmRmMmtwNU81MDZPUEFPd1FKSHdfeURpSTVRNndBX2lqYm1zVktLcDFFOGlWdzNiQ3lQdEd5RmJDZ3lDdVlmVWZBYUFQNDNLNmJGdms?oc=5",
-      "date": "2026-11-26T06:37:31Z",
-      "platform": "Google News",
-      "ticker": "105560",
-      "brand": "",
-      "creator": "연합뉴스",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "KR:105560",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-a78202745e3b2c0",
-      "title": "Caleres (CAL) Projected to Release Earnings on Thursday - MarketBeat",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEJvaHpudjJyejFuTmZ3SVZBTHdzQUdRVjlYdzVJRWdTSlQ1SElLUTlqbDNxQzNINmNoRzJRbUFmb3FYOXZEcXp2ZE9CZG5fdnI3R05wN2lFanZ2QmFoMXUwY2tfakxGZjFaN0FBdk9BSjFudlIxUFRMUFJTS0hVekN2RlpvR3lLQXV2YnVVX0ltdWxoNEgzdVhzTTZvLXZLa1dtMURIU3VveHg4WWNpcmlzTnRQeEk?oc=5",
-      "date": "2026-11-26T06:32:23Z",
-      "platform": "Google News",
-      "ticker": "CAL",
-      "brand": "",
-      "creator": "MarketBeat",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기업 실적",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-57eef59d782a736",
@@ -1922,7 +1520,8 @@
       "topic": "기업 실적",
       "reviewStatus": "needs_review",
       "issuerId": "US:UBER",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-def2bc5adf4ab60",
@@ -1950,7 +1549,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:ULTA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-3c5776814e1a8d0",
@@ -1965,7 +1565,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:RH",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-119ef97688c991a",
@@ -1980,7 +1581,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:005830",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-c2be8ce5dd1bc07",
@@ -1995,7 +1597,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:NBIX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-4e2b43685dc6a8f",
@@ -2010,7 +1613,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:IONS",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-354be3bdbbaf8f1",
@@ -2025,7 +1629,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:950260",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-9ef46b83c69db79",
@@ -2040,7 +1645,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:950260",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-14044de4a3e4db2",
@@ -2055,7 +1661,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:TGT",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-300509e90eba116",
@@ -2070,7 +1677,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:CAVA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-2336b634c33e945",
@@ -2085,20 +1693,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:EL",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-b0f8a78598a40c5",
-      "title": "Dressed for Success: How Abercrombie & Fitch Is Defying Retail Headwinds - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ2lkaU8ydVVtQUxqYTVjOXlvODNSYU9JNnY5NGtTYWUtZ2FRTks4YkdDbDZvU204M0xhbFB2Z3J3TFk2d21talNiTWZpV240M05OVXRRNlMyaDFTSVdZbkp3eEZVYVNuMmtZei1nb1hhMGtxNTBzazZINW5vYlZvNDZ0WG5XMDE3U2xxYldnLVJyaTZ5QXJsbDdDZnBEN2pFSk1fMV8wQzd3S2RXdXFTWHdjT1RMOWlzLThDc3lIVk9McUJWakFmdzdR?oc=5",
-      "date": "2026-11-25T18:55:00Z",
-      "platform": "Google News",
-      "ticker": "ANF",
-      "brand": "",
-      "creator": "TradingView",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-d45aa5342bccb4e",
@@ -2113,7 +1709,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:IONS",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-e0f5d2abdfeead0",
@@ -2173,7 +1770,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:AMGN",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-94de848b2efc83f",
@@ -2188,7 +1786,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:ABBV",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-9d49f4298292996",
@@ -2203,7 +1802,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:TJX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-1e8cb81736270d6",
@@ -2218,7 +1818,8 @@
       "topic": "기업 실적",
       "reviewStatus": "needs_review",
       "issuerId": "US:TGT",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-1f981559717e220",
@@ -2233,7 +1834,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:LLY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-1f981559717e220",
@@ -2248,7 +1850,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:MRK",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-eb7a976a5a03a9b",
@@ -2263,7 +1866,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:AMGN",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-b84351d470d72ce",
@@ -2278,20 +1882,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:BKNG",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-d3ca019c31fcde9",
-      "title": "New stores, Black Friday 2026 hours at NH's Mall at Rockingham Park - Seacoastonline.com",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSUtXbkRDRUEwWXhya3R4Ti11MlNkYmZXMm45RUtmTWlvRkdCb2tVbW9pQWVGWU9YazdMWTFsaW81MEFMbmNwU0FqOGxaQ2FnLUJKZS05dGNRQ3QyejRjVklpbGk5MEdjV05qeVRkbC15eGtrb3YzZlkxZFFaT0Y0ekNnVGk2MVpzRGYwanE2TzQ3MjdWdlJOMVBSeVFKbklCSnk3YjJZQ05kSnFTQWltWkh3N3BCQ1o0OVh6V3VxN1gzVGd2MnNOODIwTGFIUFp6aE9NYXp6Xy12clF0Yk42UUgzb0xTbXUweDNiVHBYNA?oc=5",
-      "date": "2026-11-25T12:12:00Z",
-      "platform": "Google News",
-      "ticker": "AEO",
-      "brand": "",
-      "creator": "Seacoastonline.com",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-5f8fb0f86c132a1",
@@ -2306,7 +1898,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:BMY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-cfd8ff74a66f750",
@@ -2336,7 +1929,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:SBUX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-137e36b9cf227e3",
@@ -2351,7 +1945,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:MRK",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-6404a80637d23b4",
@@ -2366,7 +1961,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:SBUX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-764b978d75294de",
@@ -2381,25 +1977,13 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:INCY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-70141f1dae94232",
       "title": "Simon Nessman Net Worth - Celebrity Net Worth",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3hkN2lhS2h5eXdCV0JxMk1QWFpFbE84bnBPZEVFcU00V1BWQXRhcjhlYVhrOThxUlRvbkZVY09wVHIteExYbklLZURtcEdzS2ZDcFE3U1c3YjlCMEw0VklRX0pZRHdnZWYxOXBxcnYzdHhpSGVjMnFxZ25NVnVkODJmNi1TM1RwUTJhbGdR?oc=5",
-      "date": "2026-11-25T08:00:00Z",
-      "platform": "Google News",
-      "ticker": "RL",
-      "brand": "",
-      "creator": "Celebrity Net Worth",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-763c96a78346cff",
-      "title": "Selita Ebanks Net Worth - Celebrity Net Worth",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9oMEpWRWRFUVdvX1NMZW5nQTdxdHdGclB4WlcwUG84N1hRdzhiQVR4cEk0b3l0R0dIWUFGVGlQa0U0TjVaMUlSSHBudzVMeFV2REp0SUtKQ2tlY0VmbmFaZlE4elE3TEY0TFhVLTZtdTQwVlY0dGVXZHpOUXM3QXlSVUJrMU9BUHhMXzF3?oc=5",
       "date": "2026-11-25T08:00:00Z",
       "platform": "Google News",
       "ticker": "RL",
@@ -2422,7 +2006,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:MRK",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-7ab34b146f594ae",
@@ -2437,35 +2022,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:TJX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-223c3458d8ce585",
-      "title": "Layoff Tracker: Capricor could lay off hundreds in wake of FDA rejection - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
-      "date": "2026-11-25T08:00:00Z",
-      "platform": "Google News",
-      "ticker": "INDUSTRY",
-      "brand": "",
-      "creator": "BioSpace",
-      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "sector": "바이오·제약",
-      "discoveryMethod": "sector_rss_title"
-    },
-    {
-      "id": "rss-e0d5d0912bd01c5",
-      "title": "The Garment Pre-Fall 2027 Collection - Vogue",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VbjJwa1p2OER2WGxhZ3ZILTF0LXZxcUdaZi1wbTlDQjNGTDhKeDRlTlNMdmtveXRWSklZZWtRMXo1aVIySkd2X2stY0RhSzBrT0Z6ODJvX1hQUDMzQkY2Y0VKcS1LMG9nN195c1dB?oc=5",
-      "date": "2026-11-25T03:55:44Z",
-      "platform": "Google News",
-      "ticker": "TREND",
-      "brand": "",
-      "creator": "Vogue",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "패션쇼·디자인",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-5c833b5f3be8f6d",
@@ -2480,22 +2038,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:SBUX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-e3290aa2264fde1",
-      "title": "Sat Out Gilead Sciences' Rally? Here Is What Holders Saw - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQVJ1bVlvNUpTTnlXaVdmdTQ5TzlxaVdBYUFEQ2hTNEVTQXBEcnZQY1JsNXhSdEhtOGxSYzNXRDdMNTZBT29fU1NRVlE0ampUWmtweWRTSEo5TjA2Z2pjQ2JQS3V5NE5jcnZham45ajhvcUVaZGl4NzFUdjhnV2xEakhIeHIyMm9lV05pUFMxS0x6T0lVZTdLZVdjbnpzUm5DbjlaeHlDdFVlTzdMU0ViMjFxMDg2WmR1dTlUVmdzTFMwVWRGankwWUF2eF83Y3BmTUpERl9EZlM1aEYtLUHSAeMBQVVfeXFMTTlxVm1QNzZYYlBQR2xzUHRJa3VVczU4WFhqOFBERzZraXBLMklSS2JmVmNLOXRGXzFvU3hza1NBTWIyQnFLWjM4M0NsUkhBajlRRlpJd180dUZSYndOR09zTVY5MXIyUkFVWjdTWDNZd01NdzJKcjhoRjJQY3E3cVlaVF95UGJKdlNCYkF2NHNmWndXcVBRNGtNUlg0TTVtMmtrbUN1TzBrMnJoTThPdGVIVlJ3bUJoalZqRktlSUpBRy1rNEpHQW1lcVZaV2E3dnd0d0h2MUZjbTVselcxb2tGWXc?oc=5",
-      "date": "2026-11-25T02:11:27Z",
-      "platform": "Google News",
-      "ticker": "GILD",
-      "brand": "",
-      "creator": "Simply Wall St",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:GILD",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-d723161737a41ae",
@@ -2510,7 +2054,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:950260",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-3b662451ff78bfc",
@@ -2538,7 +2083,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:SRPT",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-5d80ee57c0bb9fd",
@@ -2553,7 +2099,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:EXEL",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-00f635b9c9d9a12",
@@ -2568,7 +2115,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:BMY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-88bc20509349d36",
@@ -2583,7 +2131,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:TJX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-48be0484715d986",
@@ -2599,19 +2148,6 @@
       "reviewStatus": "needs_review"
     },
     {
-      "id": "rss-0e202c3b3121103",
-      "title": "Gorpcore Is Men’s Biggest Fashion Trend This Month - WWD",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXNGdjdtUEV0dUlsOG9QQWlCNnRvYTBoX2w0ZGh1WDN3TVgtZUttcjBKVzV1bXIxalF2d0QwdnhqREVmemJLYTcwZmFuTmNOaldiVE1wNHlZT3ZMM1doUV96OF9GNXhMeFN5cGdPZmFkRnVPSVJzX1hXNjhXTFZkY2pYdDFad3VXSWxQaVN3X1RoampDZ2dYakwtaGoyM0hTbW9tcjlsSWJKR0U5?oc=5",
-      "date": "2026-11-24T17:37:21Z",
-      "platform": "Google News",
-      "ticker": "TREND",
-      "brand": "",
-      "creator": "WWD",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
       "id": "rss-3efa3af39b117df",
       "title": "Merck & Co Inc Stock (MRK) Moved Up by 3.22% on Nov 24: What Signal Does It Send? - TradingKey",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaG5qUGUtMnpZdWQzLXZXMmRNQjU4dHFubC1aU3VQaTN5QldRVEd3VHV4cnZoR09QYURmN08tWG9LVFJrUmtkZHlJQ0paN1RrY3dQdklJRlNWOHNITWJCY1J3R0Z1bEdZVGZhS1otQy1WSFVhN01fQnRSeW5OeDl0UUQzMUk1ZWF4bFE?oc=5",
@@ -2624,7 +2160,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:MRK",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-b2713aad9afed68",
@@ -2639,7 +2176,8 @@
       "topic": "기업 실적",
       "reviewStatus": "needs_review",
       "issuerId": "US:IONS",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-52eef736b25dbc4",
@@ -2654,7 +2192,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:MRNA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-d43aaffdc02b583",
@@ -2669,37 +2208,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:ULTA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-5e1f6dfb4e060cc",
-      "title": "RAVE Downgraded to Neutral on Weak Sales & Store Opening Delays - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMVFNR0lWajNETFFrUU41RWNzbHBNSGVaaDY2UlZYdHEwNGdFaER5RkJ3S1U2QnZZQUo3XzVGd3FHUjhnY0VfRWkySm1OdHlVTzhiWTVoSXRMSzlsOUlhcEFia0M3LWxoOUlQOWd4RHpOcjVVSFpFOXlNQ21YVUcwTDdjVVhMVWxwNC1kd0xxWjRSaGZ5NmV5bG1aTUk0OEFtMlVGS1dhcHY4X0Y4Zkx6aVhtbi1zWHhO?oc=5",
-      "date": "2026-11-24T16:30:00Z",
-      "platform": "Google News",
-      "ticker": "INDUSTRY",
-      "brand": "",
-      "creator": "TradingView",
-      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
-      "topic": "기업 실적",
-      "reviewStatus": "needs_review",
-      "sector": "소비재·서비스",
-      "discoveryMethod": "sector_rss_title"
-    },
-    {
-      "id": "rss-bf31e376534163a",
-      "title": "New southeast Wisconsin Costco location now open - FOX6 News Milwaukee",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HNWNEVENqY0FJTjNkZ0lxWTV6MTNNaUp0TUJ1ekpPYk00WXNtVXlVLW1uYUpONk82ajFFdjVmaHktT3pmWUdzLWNSbThFazN0Qi1sOG1OdnBDTnpjSWpzQmFKRzlGZEZNY1FQcXBPaGM0UQ?oc=5",
-      "date": "2026-11-24T16:17:13Z",
-      "platform": "Google News",
-      "ticker": "COST",
-      "brand": "",
-      "creator": "FOX6 News Milwaukee",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:COST",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-4a97cb5fd40871e",
@@ -2714,22 +2224,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:MRNA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-c56422e3abe52e9",
-      "title": "ProMIS’ new CCO is ready to write next chapter in Alzheimer’s after leaving Biogen - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYXdkYUxFZlFUTFhpZGhwLTM1WXM5cUZVOXQtVmNicTRkRnJJYW55NG9zblBXMlE4ZklHak1iakptdzZ0QVloMjlXT3E3MkE4Qjdab3VYaG5vREp5WF9wc3l4TTU1T0JZdWlRdlFOdGJMeTN3bHZZN1hzQWZReWZoS25PSXBFYTNON1Q5V1NUUmRxLXpPa1NwRUNQcmh3dzhJNF9JSzlyWk9vaVBHV05hTGU3U0w?oc=5",
-      "date": "2026-11-24T15:15:22Z",
-      "platform": "Google News",
-      "ticker": "BIIB",
-      "brand": "",
-      "creator": "BioSpace",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:BIIB",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-9e76c3a9cd02ae6",
@@ -2744,7 +2240,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:VKTX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-d3b0e25bfe9e114",
@@ -2759,7 +2256,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:TGT",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-b74ae63ec0d3219",
@@ -2774,7 +2272,8 @@
       "topic": "기업 실적",
       "reviewStatus": "needs_review",
       "issuerId": "US:CMG",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-e4b7a0286c64b3b",
@@ -2789,20 +2288,8 @@
       "topic": "기업 실적",
       "reviewStatus": "needs_review",
       "issuerId": "US:DIS",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-b03c8e31818fcf8",
-      "title": "Old Navy and Gap hit with Competition Bureau probe over strikethrough prices, countdown clocks and scarcity tactics - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVmZid2NjZ2hmYU8xWWNOblo5TWhyVmpZMHc5TGtqcXZrSTVoYkRaRVZrcUlTX28xRVBhb2JpRGh6QkprajJzQTdCZGpITXppR1ZOZFFteF9wYUhaVXU3UmdyVkd6OGkzS1lMTEk5dTV3MEE4QXlUaHZrMXUtUHN4d2ZqVQ?oc=5",
-      "date": "2026-11-24T11:00:00Z",
-      "platform": "Google News",
-      "ticker": "GAP",
-      "brand": "",
-      "creator": "Yahoo! Finance Canada",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-5fc74551e65a671",
@@ -2817,7 +2304,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:BKNG",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-b9a103c1078f2e2",
@@ -2832,17 +2320,18 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:ELF",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-0ec4ac65c65b03e",
-      "title": "Americans are still spending. Why aren’t consumer discretionary stocks keeping up? - Chase Bank",
+      "title": "Americans are still spending. Why aren’t consumer discretionary stocks keeping up? - Chase.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTNQQlRVMnp5c0JrMVRtNUtmMFZ6VEVmZmVPV3Z2dFFxTlk3YWJDdW1pNlA3UTdEeGg2ZnBCRS14dzRmeWlYd3JHOVhkb2w3RXB4SDBmTjhET1ZwbURuTUFCelZraDlscFoxYmhGelVGTFFXQl9HWjB5UU5WUXY4SzVNakhXYnBKQ25nY1FQR21GSGRQbjZCelNOcUN5b0gtV09hZmJqOGNfSjc2bGM0?oc=5",
       "date": "2026-11-24T08:00:00Z",
       "platform": "Google News",
       "ticker": "INDUSTRY",
       "brand": "",
-      "creator": "Chase Bank",
+      "creator": "Chase.com",
       "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
@@ -2850,17 +2339,19 @@
       "discoveryMethod": "sector_rss_title"
     },
     {
-      "id": "rss-fffa25fbb5ac569",
-      "title": "Capri Holdings Limited (NYSE:CPRI) Stock Has Consensus Price Target of $22.13 - MarketBeat",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUmtMZmZtSjZXbDc4WXpBaGJwb1c3OU4tUjluNUxfY0VsQnZoQWxmQmpBVjdLN245OVp0Wm43UjVpMTRFVVU3cklabGY2T1dxcmwwMTFueFY1LVJhLU9wQ1ZvMkRmeUd3eVNra0JWTjYxbjlnWV9yOVlaRlNzejRMaUtMNWlwYVhlQ1JIQjI0MlNEdXo2dG00RmlneDN1amdtN25CQmFoYUI3ZGZKeHZ0SURnSW00WUZXV21jUS1ndWhGX3dKRFJSQUpfc2xXWHVvTG1V?oc=5",
-      "date": "2026-11-24T07:53:54Z",
+      "id": "rss-dba12a22880ce49",
+      "title": "Fashion industry - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50S1dlNVpCV2xIVEQ3d3N3azZnNFg2V19jbkZFaVBNN3k5T1lSSjBqQkpLNUh6YmpGSktnMEQxSExId2U2NWdWMlMwTW9KbHRCYjZqcGtaLUJRc2s?oc=5",
+      "date": "2026-11-24T08:00:00Z",
       "platform": "Google News",
-      "ticker": "CPRI",
+      "ticker": "INDUSTRY",
       "brand": "",
-      "creator": "MarketBeat",
-      "source": "Google News RSS (원문 확인 전)",
+      "creator": "Britannica",
+      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
       "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "needs_review",
+      "sector": "패션",
+      "discoveryMethod": "sector_rss_title"
     },
     {
       "id": "rss-a1ff69c2cdf82c0",
@@ -2875,22 +2366,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:005830",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-516f6697e5ed246",
-      "title": "Vertex Pharmaceuticals: Good Growth Potential, But Valuation Calls For Holding - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3ZlWTloMG1md2V5Wm1mLTluUkRuT3FocW9tU21zNUV5bXZ3NmN4U1AyazJQVi1XQ29KZzZldXg3OFN4bjlQMTlNN3ctUEFfaHlEZHl0NW9QaXBhb3pyMTRERkVUc2FhZkp1bkNURm9Za1BfaE5oYWh4QlJrLWdjZ0N4ODdkMWFLRFdpZ1VrRzFWcHpYWDU2SUN4d3BOSHF2SHppWGFRMmFsZjgzNzdocWxQSFVYTTAx?oc=5",
-      "date": "2026-11-24T06:16:19Z",
-      "platform": "Google News",
-      "ticker": "VRTX",
-      "brand": "",
-      "creator": "Seeking Alpha",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:VRTX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-f379f49784fc50a",
@@ -2905,7 +2382,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "KR:278470",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-1954da5a2a34848",
@@ -2936,32 +2414,6 @@
       "discoveryMethod": "dated_rss_title_issuer_match"
     },
     {
-      "id": "rss-ab3a230fbfcd2d7",
-      "title": "Gap Q3 earnings: Online sales rise 3% as holiday outlook weakens - Digital Commerce 360",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwb0F5OGFwWm9CSjVqMlB5UG51UVJoYldnUDRkS1pibDVhV3JSRzhJb2hGVzI4dW03MlhUUUUtM1NIRTNWeHl1YXVVMzZSVmxyY0I2c1hvY2Q0YjRncGp5S3h1MmVjSjhjN2d6M2VhNExIcUdKU3p5aGxRMNIBgAFBVV95cUxOTkYzVUJ1TlBYVlRmREx3M1lNZ3pvclFqVVV1RUZBVWhfSHl2dUpGVWkwNjRRaW0yUDZ0Ml9taWJJNnFENVIyZjNmSVUtV1Z1OVNtSkFlV1pPWnJ1anhWNTlHdUdrQXhUel9DVVNxekEweXU5aC1kdWVHUmluT29Mcw?oc=5",
-      "date": "2026-11-24T03:20:07Z",
-      "platform": "Google News",
-      "ticker": "GAP",
-      "brand": "",
-      "creator": "Digital Commerce 360",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기업 실적",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-70480bf8157d56e",
-      "title": "Stine Goya Pre-Fall 2027 Collection - Vogue",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Rd21hQ2ZSUjRfTUJrVEpNSTNGZTFqVUhiRmRiR2xQQVp1eHRDRE1EX0UtcUx3N0xCTnl5cVRZNW5nanB2WFVGcXhWTHNHQUN0a1JwYXRYZ1lnQ2xkTWdNTTdReWpXb1prc1pVdQ?oc=5",
-      "date": "2026-11-24T03:17:24Z",
-      "platform": "Google News",
-      "ticker": "TREND",
-      "brand": "",
-      "creator": "Vogue",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "패션쇼·디자인",
-      "reviewStatus": "needs_review"
-    },
-    {
       "id": "rss-231ac62c25c627f",
       "title": "Costco’s unusual L.A. apartment complex gets bigger, more affordable - KTLA",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGdmMm5mRWtEdXJqQUQydkQtSW1EQm84SkNFX0M5UjV5b2p6MHhlTWc4eXIxeVl5SU9IYWR0UjQ1clNnaExYczY4d2NXWU1ESjhpUmtUeHlfbjVuTVp4cTJvTEJpN2VTVzRZb1pfUVRobFVSREtjRVFoNWpXMXcyTFFPOGN6bzNWcEV3eTE3NDBOdWY5SjVV0gGcAUFVX3lxTFBZcGtkcXpDczVrMnVOV3hqNDIwRUlrNHdSNHI2RnBYNlZiOXRxTTlUQVU3X25XV0dfWGVvWWhQcGQ4dmxSWUg2eDZaYWxkaGhOcEpLSnpqM2RCVFZDeWZqaURiYmU2NDJ2X0xteGtWNEdxeThydGkwNTVwRVVLUlA0ZzFmMTIzUE9sSi1CV3E0SzlsOE5zN0tQZ1k4VA?oc=5",
@@ -2977,19 +2429,6 @@
       "discoveryMethod": "dated_rss_title_issuer_match"
     },
     {
-      "id": "rss-a511429f2c238a4",
-      "title": "Leadership transition at Famous Footwear - World Footwear",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONkc4LTNHTXRPd2dKY2wzb0kyekM0TGlJcUtQMGRTYnRMVVc1ckNuUzJjTHVObzl5NVdBTzlUdUFQRFc3V1lORkJRYXpBRWg2bVp2QWtoMEhMRlRvUzA4RFNBR2wzRi1USklVbnU0bW9sR0FnaWN0MmUtem4wOThkTU9lUWpaUnVTUV93NURIMA?oc=5",
-      "date": "2026-11-24T00:00:44Z",
-      "platform": "Google News",
-      "ticker": "CAL",
-      "brand": "",
-      "creator": "World Footwear",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "신발·스니커즈",
-      "reviewStatus": "needs_review"
-    },
-    {
       "id": "rss-ec986337341ec3a",
       "title": "CAVA's 2027 Outlook: High-Growth Mediterranean Restaurant Chain Plans to Double Its Locations - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd3dyeFJ2WlN3VkVLaHFPb2pfVTY0V3NyZzZkT3ZDTEhjVVhwSTNDTDlCT2hocTF2VWs0dEVfa1A3VURWZEhwaU1hUXYzN2ZuZTJMNS1UdUl6UW9mVHBWZkx3VmdrVzNkZ0pGSy1BeWxxUzcwZkk1d0diT2I2aDRKSWUzU3dLVXdOMXZRcG1Ed1ZLZGpXaGJaTGFDWm9QQWxqbUVXWU03ZExOb1dobTJtaERudjBlcTRnUjhZOFZnQkZ3cHVjYzBpOXhIYlQ5MTBtSUk5ak5fNDJVSTJN?oc=5",
@@ -3002,7 +2441,8 @@
       "topic": "기타 뉴스·콘텐츠",
       "reviewStatus": "needs_review",
       "issuerId": "US:CAVA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     },
     {
       "id": "rss-55c54f481eec2d1",
@@ -3017,355 +2457,16 @@
       "topic": "기업 실적",
       "reviewStatus": "needs_review",
       "issuerId": "US:CMG",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-c707bdf23c7318f",
-      "title": "Victoria’s Secret: Can Still Ride The Popularity Wave (NYSE:VSXY) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSUNla0o5aGZCLWY5Y0JBdF9qbGYybTFLRlhlRmlKQS1jSHBBVGNHUERrQy1sRmhReU9VX21HdF9HVkcxbUN6azFqTTBFa2h6OVR6MXZUeXgwa0lIckk5aHc3OFFtSUt2WVhtNEpmY2V4WVVVSEpRaldRQ04zVFBjbkF5XzUxMGwtN0s0QXhnSmVfa2tCV1B3?oc=5",
-      "date": "2026-11-23T21:08:06Z",
-      "platform": "Google News",
-      "ticker": "VSXY",
-      "brand": "",
-      "creator": "Seeking Alpha",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-f5d850fb78732eb",
-      "title": "Caleres Names David Law Famous Footwear Division President - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOend4VF9YU2laT3lRRWJueTdJNTdyc0VfbkxSZk8wTUd1NUZ3R3Z2YTlHYnlVX1Y0ZWtCckFtMWZaOU1sNTRZdVhkYlhNVzNRcEFiWGt5Q1hVU3ZxZE5IS2s2OVdFeVR5SERQUzZzMEVEUnBxU1ViR1ZzaVNIRlQ4bjVHMXlkUzFWY011VXRzV2hSYjBPVHc?oc=5",
-      "date": "2026-11-23T20:17:56Z",
-      "platform": "Google News",
-      "ticker": "CAL",
-      "brand": "",
-      "creator": "Wisevoter",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "신발·스니커즈",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-7be265326a15aee",
-      "title": "House panel pushes to reverse 'hollowing out' of US biotech amid China's rise - Fierce Biotech",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSDZjU3UxZWJPdnhTSWdEV1JyZ3V0WlhrbTVFMnBsdDFidDZrb2J1M2xucHZqTUpfcUFITTZMeDR0b1B1OEotT0ZoRGRxbjFwRjJtaVdDVEdlVjlsQW40ZHZzSl9KNFpDRXkxeDZ5dGRKWnJNOWp3cGc5cWstbHhRR2RiVWRmZjE5Yy03YnAySHc4amo4SVF5dmhvRjBfUQ?oc=5",
-      "date": "2026-11-23T19:42:15Z",
-      "platform": "Google News",
-      "ticker": "INDUSTRY",
-      "brand": "",
-      "creator": "Fierce Biotech",
-      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "sector": "바이오·제약",
-      "discoveryMethod": "sector_rss_title"
-    },
-    {
-      "id": "rss-786b32ce1c792e6",
-      "title": "\"국내 1위 넘어 세계로… KB금융 대전환\" - 머니투데이 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OYUhQcGhod2QyRTVoazZfMDBBc2J6Z3gweVAwYW9xQ3E2bmFwM0NOTF9DUEIzTG9UYnFHQjF3MjJlY1oxTEtxQm1jdm1TQkhjQ0VVQmsxX2VzYWVBYkNob0pscDVsaHllSHh30gFwQVVfeXFMTUFWR3k3dTVGMjVqUXRBTzAxUFFSOWFraG5SWTVaQVdCaUJQbkoxWWx3RFdWZWdFTVV1dGhmNDg0Y2xXSmxZVnFENlpVQ1dZRTN3Vmw2OHlYcTJON0ZTbEF2YTV3cWFtd3JkNjVnYmFiZQ?oc=5",
-      "date": "2026-11-23T18:50:00Z",
-      "platform": "Google News",
-      "ticker": "105560",
-      "brand": "",
-      "creator": "머니투데이",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "KR:105560",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-e77a760d2f5c1e4",
-      "title": "Starbucks - Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhcVkyLXl6VUZaWGdsVmhlbE1PeGpuazJrS1VoX0hZdFpqX2hvcUZhLV9tRExvdkNZb3BZSHRZUkpjOW10MjFsT3BRZllHYy0xSkd2Wg?oc=5",
-      "date": "2026-11-23T18:09:00Z",
-      "platform": "Google News",
-      "ticker": "SBUX",
-      "brand": "",
-      "creator": "Britannica",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:SBUX",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-de0cd33128b0d25",
-      "title": "Tampa General loses 340B lawsuit against Eli Lilly - Healthcare Dive",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQanZrZ09JRlJEMkp0WlFGVlpjWjF5Ml9GQndwbXpoS2ljNFZvWElMaTZuU09Mb01mTVVEQTZ0ZjU4Q0RiT2xyRzJLeThCcGtVQThWLXdqZmFQbkk2T2RMN21LQ3dlTEtjV01GMjc1S01Ic0MxSjhLTWs0S3BQN3dfQ3ZFbmZrTVlQZ3IzOERNRE5WVWJudV83bFRINTRoR1VScEhzRnBsamxRc0w1?oc=5",
-      "date": "2026-11-23T17:43:09Z",
-      "platform": "Google News",
-      "ticker": "LLY",
-      "brand": "",
-      "creator": "Healthcare Dive",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:LLY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-7c0f1325ff3cf59",
-      "title": "Levi’s Winterized Take on Its Iconic Trucker Jacket Is Ridiculously Affordable Right Now - Gear Patrol",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVG9nNzFmR29FbWFyZG1RM2hHaEo0SF8tS0ZERFRCZGxqdTVKTElqSi1ueEp2RDl5SVJ4aEhZNXFObTF3ZGI4VlJET3NiQTBjT0k1cktSZkItYVdwc3dlWEYtcFhJV3JJUjI1ZUtqeTNPcURJeDQ3ODRJQnc5Z0FTVVY4TV9JZw?oc=5",
-      "date": "2026-11-23T17:24:10Z",
-      "platform": "Google News",
-      "ticker": "LEVI",
-      "brand": "",
-      "creator": "Gear Patrol",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-45443af85aaea59",
-      "title": "How Dibs Beauty uses heat maps to optimize its Ulta Beauty presence - Modern Retail",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbzJTM19mWjlUTUpJYkRJT3ZZOTRabS1yZFl6VnB6RGJyQUEyTFdBS1VEYjI3UTYwcTRZekdQN0Rad01kWFFybnIzLUhWSGVnUXZmdkFGdFR3Wk9CWlFFbTNFSkFMeThlZVpoTnNhNFBSQXhsMTRGdzdEWk1XMHBHSEZOQkNSc1ZWeG1YeTZQRjZvQzY3czFWTE9jbE1mY25pNlg4ZS1ZV2JpRms?oc=5",
-      "date": "2026-11-23T17:07:22Z",
-      "platform": "Google News",
-      "ticker": "ULTA",
-      "brand": "",
-      "creator": "Modern Retail",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:ULTA",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-8f3afd7575f6665",
-      "title": "Bristol Myers Squibb vs. Johnson & Johnson: Which Healthcare Giant's Stock Is a Better Buy for 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM2pDQ2s4VDhWNmJ3dlU1NnpKczJZeFBOR29xdXozSjlNX3doTFp6VmZmcWFZWUNFSU5ZUVJEalpyeTNaUldNT2xwRnlacWk4VzRpQTZpMXB5bHA5NEN3Y0dRZkttZUFJdnZ0Z25oMHFNQ3dFSVBwRzRQOGc5clFyVTA3dGJSbFExU205a2xtSkNmOHF6Z2ZoSVRuLXpqNEdOaFEzampiY19xc05kSHpKaDRYMm5PT1BkVWl2TDJLSmtnQ295MmxKRFJuN1pQWjQ3MW5GN280WWgtQV81cy1Ld0kwcHZ6YUk?oc=5",
-      "date": "2026-11-23T16:11:02Z",
-      "platform": "Google News",
-      "ticker": "JNJ",
-      "brand": "",
-      "creator": "The Motley Fool",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:JNJ",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-753f84852515bd2",
-      "title": "VF Brands Holiday Gift Guides - VF Corporation",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWmp3S09OeXdmWFRubjFpODY0dGR6eGhzY2VSR3ZoTUc4Z0hJRTQ4UGFmeWhvYjBOSDdEbmZxLUtYSHoyb21rRVdpOTVqLXdUeDhOX1FLdjIydVRPaFZkUHF6R0Ric2ZjWWMxZnp2SXQ5MmpXQm0xb3lEbzIyV0E0S2NfZWs3a3RCdWlmbTN3?oc=5",
-      "date": "2026-11-23T15:02:32Z",
-      "platform": "Google News",
-      "ticker": "VFC",
-      "brand": "",
-      "creator": "VF Corporation",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-39680973d71553c",
-      "title": "AbbVie is looking beyond immunology’s treatment ceiling - Pharma Voice",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWlc2RnBpTjZKazM0d1MyUGp2WmY5YW5pd1g1OXlsWEFPd182TUJoSlpKR3FqVmxxdm5SMXNNcDI1ZFJnNWQzZTQyR0tIcWVVdlFfTEdWSGlHUDRLZEVwSlFpZmJmYktpSmUyNnRYZHVMSEhXbFk0UWtHYmU0OEx4em1yTzRrUVp4VEltT3dMUUs4Z1k?oc=5",
-      "date": "2026-11-23T14:44:39Z",
-      "platform": "Google News",
-      "ticker": "ABBV",
-      "brand": "",
-      "creator": "Pharma Voice",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:ABBV",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-b10e78197797615",
-      "title": "Is Trending Stock Uber Technologies, Inc. (UBER) a Buy Now? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWVpZF8wdnBCclpKcVFFQm80Zm5jcnM5R0JHN1ZRQVVvcmVEeEZJQVl4VlRMLVAwdDlBM2V6SXpUQm40bFJ5eVM3ZkZMd3g2RF9nMlJpODBubGhDVVcxSTFfQ08wX0VBaUNqUUdXajlaM3VkOVFRRTk2WFNfWFVFdXphM29zM3k3M01fcW1fZTZRcEc4YlhTSXNFM0ZFSVFVMU1Z?oc=5",
-      "date": "2026-11-23T13:00:06Z",
-      "platform": "Google News",
-      "ticker": "UBER",
-      "brand": "",
-      "creator": "Yahoo Finance",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:UBER",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-2193828f62b3934",
-      "title": "US Company Tapestry, Inc. (Coach, Kate Spade) Set To Acquire Capri Holdings (Versace, Jimmy Choo) - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbmZ3dmpsTUtqaVJQc1dYU2JXWE9SS1BFbm1PcXFscnN4Wkh4S0FnaE9WU045Z3NubDJ6cEFERkpTejJMcTBEanV2d1M0YWZKaE5Jckk1cEVsMEhaelpISmZWMXMyMm9FZzZPaFdLZ2IteXRIcFhQZmNKQ3htZ2lrdDV5UUg0NzlNVHM1ejJQUVl3ZHNnY1JKclBHUmdJbTVwcGdBUUVJek1oN3pOd19OS05yWWJKRWhwS2RLekJBTTltOWJkSl9kT2JwbWxFX2pSc0E1VnlFOW5ETmwyZll1amR5ZkNScENkREppYnJsU1JqNlBwUjJXMHpjVQ?oc=5",
-      "date": "2026-11-23T12:57:47Z",
-      "platform": "Google News",
-      "ticker": "CPRI",
-      "brand": "",
-      "creator": "Legal 500",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-2193828f62b3934",
-      "title": "US Company Tapestry, Inc. (Coach, Kate Spade) Set To Acquire Capri Holdings (Versace, Jimmy Choo) - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbmZ3dmpsTUtqaVJQc1dYU2JXWE9SS1BFbm1PcXFscnN4Wkh4S0FnaE9WU045Z3NubDJ6cEFERkpTejJMcTBEanV2d1M0YWZKaE5Jckk1cEVsMEhaelpISmZWMXMyMm9FZzZPaFdLZ2IteXRIcFhQZmNKQ3htZ2lrdDV5UUg0NzlNVHM1ejJQUVl3ZHNnY1JKclBHUmdJbTVwcGdBUUVJek1oN3pOd19OS05yWWJKRWhwS2RLekJBTTltOWJkSl9kT2JwbWxFX2pSc0E1VnlFOW5ETmwyZll1amR5ZkNScENkREppYnJsU1JqNlBwUjJXMHpjVQ?oc=5",
-      "date": "2026-11-23T12:57:47Z",
-      "platform": "Google News",
-      "ticker": "TPR",
-      "brand": "",
-      "creator": "Legal 500",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-d6dc323485ab114",
-      "title": "Ralph Lauren Q2: Strong China, Europe Remains Weak, Soft Holiday Growth Outlook - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkJFT01IMjRKTkNTeExrTXQwd0UtWVhxLVZORllJMlAtcDE4ZmlJRVc5bE9CWUdOcDJkZVlhWWxndjktLV9JcUVZQURkSWszSE1pZUNNVWkwTEVHT01JZDNUOVRLVmsxQk5HLUxXTHFCUlo0d1NNMEpEdExsOHRuZ2xjdTgtdzFfdUVXeDlZdDdoQ1dPNmY2QWt4YW04eTVKWnVCNVlpZzYzMFZRQmViR2NLYTZiNFJLMEN4NTZqT0M?oc=5",
-      "date": "2026-11-23T12:54:43Z",
-      "platform": "Google News",
-      "ticker": "RL",
-      "brand": "",
-      "creator": "Seeking Alpha",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-757f3ca9315fff3",
-      "title": "AI tools help brands curb Black Friday deals, from clothes to skincare - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalEtTjcxRkpZeXFjX1k3Zkd2YXV6RE5IMGtGblV4ZzM0cURnSXdFcVFHcG9vRVBXaUdsRllSQnU5LWVCNW9MU3k3VDFUSjFBQXJkd3FvZjZMSll5MUtVX1F1RUc4SGpVR2c0X01oeXRXaGJmWUc4MXVMWFR4cUMwSWpNNGFyQ0xxaldmakNfR1BIaXV1X1NLZkNDNGtrZmx6WlpMcUJ3UjF0bVhZSFZlWDlUSFV0OVYxcS1NbTVKYw?oc=5",
-      "date": "2026-11-23T11:39:49Z",
-      "platform": "Google News",
-      "ticker": "INDUSTRY",
-      "brand": "",
-      "creator": "Reuters",
-      "source": "산업 뉴스 RSS 제목 · 기사 본문 미검증",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "sector": "패션",
-      "discoveryMethod": "sector_rss_title"
-    },
-    {
-      "id": "rss-53f5e19ff94aa95",
-      "title": "SRD Search launches on VIDAL with first pharmaceutical company – Pfizer - PharmaTimes",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEYzclVhaWg0cUtGVGF2bTBjaGk2T1pPQl9LVllxZWQ5MEJ6eGphTWF6bVhtNEhQOENrdFZZYVVWWFMxcWl1d3gwTEx1T1dQa09BVjRCcGF4dS1WMTMtRVBaa3F1Vm45b3hnNkczaTdGNWw2cU83WjVWa3NDSHZCajRyTzNVQklzT1pmLURpUlRjM2tDdWJwU3FCaW5ZejVNOGxQcnBPQXhhMHJH?oc=5",
-      "date": "2026-11-23T11:04:37Z",
-      "platform": "Google News",
-      "ticker": "PFE",
-      "brand": "",
-      "creator": "PharmaTimes",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "브랜드·제품",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:PFE",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-985ddd00013834b",
-      "title": "Weekly Recap: Revenue and margin outlook and Vans revival strategy - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM3VZRzFLZGViQnNxbl9lV0VzMDZQenYtdVhKV2wwN3lpWWo3cVRxaFN2a0RoVjZGR28wbzdBaWlnMGhqY196NVFlSlNnMVE2dXhnV0hpSGdOclNtTmtIa2pPR18wT3ZiN3M3Z2RlN0N0VDAtYV9kN21iVmVJTFBiVFotSzAzbDFoUFZsbGlrdFVzYzg3NG1WSnlKOEJDSkJkQ3RpYWZyY1dqZkVuMExXVW0wN2toaHlWLVNiNTFyTkNuT0MyRkE?oc=5",
-      "date": "2026-11-23T11:00:00Z",
-      "platform": "Google News",
-      "ticker": "VFC",
-      "brand": "",
-      "creator": "TradingView",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "신발·스니커즈",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-7162d1d4c445a32",
-      "title": "Meta Muse can do your Black Friday shopping at Walmart - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOGxOSC01ejMyZjcybkYtRUJsT0g3N01ZcEtMVmZOMEpHMWk1ZmVUb3hreURTOGFqamNDcE9lTGFuRE0yVHRxbldBeVpOMmJ5S1FxWnl3MndJVFRfZUZYQnpYZFIwOThxQ0xDdXVPN0dqanVlMmVCbHB2Q3B3M2JRY0xXTWp4aWdpdVBTTUxONlI5TXBRUkdrbVJzamVRQkJoSkFaZmRscw?oc=5",
-      "date": "2026-11-23T11:00:00Z",
-      "platform": "Google News",
-      "ticker": "WMT",
-      "brand": "",
-      "creator": "The Verge",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:WMT",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-ec854d71208ed39",
-      "title": "Disney Bets Big on Streaming. Just Don’t Ask What It Costs. - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON080T3p3dXNqc1gwbHVKZGY4Q1psVzRHUGtIZ05KYWgyM0hKa09nUFZpcU1RMTc3ekFKWmZnWWVxNXc0WEw3RldmTXNETmZJTXJnMXNScGM5Rl9mUW11aDY4aGFVUnNQUUNrUnhPTTJTZnhiQldBUFBhWExkMC1hbkhFVy1uNjVuRHZ1eE03aGhWbkd5ZHppbg?oc=5",
-      "date": "2026-11-23T10:30:00Z",
-      "platform": "Google News",
-      "ticker": "DIS",
-      "brand": "",
-      "creator": "WSJ",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:DIS",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-c4a11c40d9c91d8",
-      "title": "Ralph Lauren: One Of The Best Retail Stocks To Own Long Term (NYSE:RL) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX0ZWY3ZGa2hHbXhjN0ZMdVJOeXY4REFfRnlPRy1uakt0ZWdhSnhLNTcxQV9SSWY0UHg4b2pWOWdHVEEzbENob1pfZEFVNUFjZDZQYS1lT2tuRHpNRE1HbVdRdjkyNFFsUXlxSzdBWFRpbE83OU8zU00zbTVaNWRvQkpveG5qWV9YaU40T0VXNjhOcDU2VTE2YTk0Y1dVSVdfdlE?oc=5",
-      "date": "2026-11-23T09:19:08Z",
-      "platform": "Google News",
-      "ticker": "RL",
-      "brand": "",
-      "creator": "Seeking Alpha",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-66c3bfb1bc57571",
-      "title": "Governor Shapiro Secures Major New Investment from Urban Outfitters, Inc., Expanding Operations in Pennsylvania and Creating at Least 1,050 New Jobs in Philadelphia and Bucks County - PA Department of Community & Economic Developm",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQOWpBQi1iM2wxOHVvRGpNM3FRRnpXT2pjRWRzWVo2Y2dCTWUxZWVtT2R2VlNyMUZ5amtyamp3X3R1SXZ2dkExVVZ2ejR1QmV2SlA5aFVxLTlyVjBsanVDZ0VYWjhEUnY3OWJMR2QwTGNma1JGWHhjQ2o2QVE2NUJFVVZnOUtob1R6U09TdFdQaGltemFoeXdMVXd5MnlqVm9DdjRFX0Nod3A2MjJpTHl3WjB4Uk0yZHN4ZnZycmVvVmQ2Z1VQSlNOZDlEaWthWEdDTWo5N0JfN2VaeGdpSGFIODBDRFRrQWRRbk0teEZoeFFNVDN3XzRJT040azdLZi1jd2JyQ2FOYVV6N2V2bTZaQTMycGFKeVZtYmtuZ0FMRVpUN3JaTGl3aEhFZXZEd0hQ?oc=5",
-      "date": "2026-11-23T08:00:00Z",
-      "platform": "Google News",
-      "ticker": "URBN",
-      "brand": "",
-      "creator": "PA Department of Community & Economic Development (.gov)",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review"
-    },
-    {
-      "id": "rss-5738b09a9990dec",
-      "title": "Alnylam Pharmaceuticals (NasdaqGS:ALNY) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV05najNfa3pYTDRDczVSazhUaE9hRkF0dzFCNzhEQUVyZXluSDdoNHlDTmpXTC1ONHYydTl2RVM5QW1qX2JVX01FQlMzUmFGV0dpNmdFMTBYa0ppYkxCV1NMTmpnQnBPNzBxRFowaUxITTFtTC01YU1tRlJFdnRvTG52cWtHN0pOOHZraDdFdzFFV1JDdU8tTzRHdEhLd0U?oc=5",
-      "date": "2026-11-23T08:00:00Z",
-      "platform": "Google News",
-      "ticker": "ALNY",
-      "brand": "",
-      "creator": "Simply Wall St",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:ALNY",
-      "discoveryMethod": "dated_rss_title_issuer_match"
-    },
-    {
-      "id": "rss-8b6db4703eb67b4",
-      "title": "Target (NYSE:TGT) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80clVXUUdrRW95S3pqcmZWNkdDeGdnRXV6NldEOWJXcjJmT0ptdFBDU1JGZnNiZlJjZHRCNV9MempLNndZak5SRXVqb2M4WlNyVDBjNHEwcUJEbWZYSjI4dHNkbFBZbFo3SDd1ZVU4SXhnVERVWWFXNzFTSC1Jdw?oc=5",
-      "date": "2026-11-23T08:00:00Z",
-      "platform": "Google News",
-      "ticker": "TGT",
-      "brand": "",
-      "creator": "Simply Wall St",
-      "source": "Google News RSS (원문 확인 전)",
-      "topic": "기타 뉴스·콘텐츠",
-      "reviewStatus": "needs_review",
-      "issuerId": "US:TGT",
-      "discoveryMethod": "dated_rss_title_issuer_match"
+      "discoveryMethod": "dated_rss_title_issuer_match",
+      "carriedOver": true
     }
   ],
   "newsCoverage": {
     "tracked": 40,
-    "scheduledToday": 40,
-    "succeededToday": 40,
-    "failedToday": 0,
-    "retainedNotRechecked": 0,
+    "scheduledToday": 12,
+    "succeededToday": 9,
+    "failedToday": 3,
+    "retainedNotRechecked": 109,
     "lastSuccessByTicker": {
       "ABBV": "2026-12-01",
       "MRK": "2026-12-01",
@@ -3414,15 +2515,15 @@
       "BMY": "2026-12-01T06:26:52.353150Z",
       "JNJ": "2026-12-01T06:26:52.353150Z",
       "AMGN": "2026-12-01T06:26:52.353150Z",
-      "GILD": "2026-12-01T06:26:52.353150Z",
+      "GILD": "2026-12-01T12:50:19.811924Z",
       "PFE": "2026-12-01T06:26:52.353150Z",
       "LLY": "2026-12-01T06:26:52.353150Z",
-      "BIIB": "2026-12-01T06:26:52.353150Z",
+      "BIIB": "2026-12-01T12:50:19.811924Z",
       "VKTX": "2026-12-01T06:26:52.353150Z",
-      "ALNY": "2026-12-01T06:26:52.353150Z",
+      "ALNY": "2026-12-01T12:50:19.811924Z",
       "NBIX": "2026-12-01T06:26:52.353150Z",
-      "REGN": "2026-12-01T06:26:52.353150Z",
-      "VRTX": "2026-12-01T06:26:52.353150Z",
+      "REGN": "2026-12-01T12:50:19.811924Z",
+      "VRTX": "2026-12-01T12:50:19.811924Z",
       "INCY": "2026-12-01T06:26:52.353150Z",
       "IONS": "2026-12-01T06:26:52.353150Z",
       "EXEL": "2026-12-01T06:26:52.353150Z",
@@ -3435,51 +2536,51 @@
       "NFLX": "2026-12-01T06:26:52.353150Z",
       "TJX": "2026-12-01T06:26:52.353150Z",
       "TGT": "2026-12-01T06:26:52.353150Z",
-      "WMT": "2026-12-01T06:26:52.353150Z",
+      "WMT": "2026-12-01T12:50:19.811924Z",
       "CMG": "2026-12-01T06:26:52.353150Z",
       "CAVA": "2026-12-01T06:26:52.353150Z",
       "SBUX": "2026-12-01T06:26:52.353150Z",
       "ELF": "2026-12-01T06:26:52.353150Z",
-      "COST": "2026-12-01T06:26:52.353150Z",
+      "COST": "2026-12-01T12:50:19.811924Z",
       "EL": "2026-12-01T06:26:52.353150Z",
       "ULTA": "2026-12-01T06:26:52.353150Z",
       "950260": "2026-12-01T06:26:52.353150Z",
       "RH": "2026-12-01T06:26:52.353150Z",
-      "105560": "2026-12-01T06:26:52.353150Z",
+      "105560": "2026-12-01T12:50:19.811924Z",
       "278470": "2026-12-01T06:26:52.353150Z",
-      "003230": "2026-12-01T06:26:52.353150Z",
+      "003230": "2026-12-01T12:50:19.811924Z",
       "005830": "2026-12-01T06:26:52.353150Z"
     },
-    "runMode": "full_watchlist",
-    "attemptedAt": "2026-12-01T06:26:52.353150Z",
+    "runMode": "rotating_daily",
+    "attemptedAt": "2026-12-01T12:50:19.811924Z",
     "sectorChecks": {
       "바이오·제약": {
-        "scheduled": 20,
-        "succeeded": 20
+        "scheduled": 6,
+        "succeeded": 5
       },
       "소비재·서비스": {
-        "scheduled": 15,
-        "succeeded": 15
+        "scheduled": 4,
+        "succeeded": 2
       },
       "내 담당 기업": {
-        "scheduled": 5,
-        "succeeded": 5
+        "scheduled": 2,
+        "succeeded": 2
       }
     },
     "industryChecks": {
-      "바이오·제약": "ok",
       "소비재·서비스": "ok",
+      "바이오·제약": "ok",
       "패션": "ok",
       "우주·위성": "ok"
     },
-    "rule": "제목·발행일·종목명 대조, 기사 본문 미검증. 40개 기업 일괄 수집"
+    "rule": "제목·발행일·종목명 대조, 기사 본문 미검증. 4일 순환 수집"
   },
   "weeklyDigest": {
     "status": "자동 요약 · 원문 미검증",
     "counts": [
       {
         "source": "Google News",
-        "count": 229
+        "count": 157
       },
       {
         "source": "YouTube",
@@ -3489,62 +2590,52 @@
     "topics": [
       {
         "name": "기업 실적",
-        "count": 22
+        "count": 17
       },
       {
         "name": "브랜드·제품",
-        "count": 8
+        "count": 4
       },
       {
         "name": "패션쇼·디자인",
-        "count": 5
+        "count": 3
       },
       {
-        "name": "신발·스니커즈",
-        "count": 3
+        "name": "데님·핏",
+        "count": 1
       }
     ],
-    "uncategorizedCount": 192,
-    "previousCollectedAt": "2026-11-30T14:54:39.551742Z",
-    "newSincePrevious": 82,
+    "uncategorizedCount": 135,
+    "previousCollectedAt": "2026-12-01T06:26:52.353150Z",
+    "newSincePrevious": 7,
     "companyFocus": [
       {
         "ticker": "TPR",
-        "count": 4,
+        "count": 1,
         "check": "Coach 성장·Kate Spade 손익",
         "headlines": [
           {
-            "title": "Why Did Tapestry (NYSE:TPR) Slip as Money Rotated Toward Tech on Black Friday? - kalkine.com",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2VwVzM3R2UxMEhyc2t6R1BuNS1yNUlVOW1nVEtOb3NiM3l0UEdzcG9UN1E0VGpDLVJiWmZWZE41VHhQVnJlN3RHU2dVMllhb3VKSnkwU0ttekxDekd1czRfMUJMalZEUEViOVZvNXdneXdxTlpIZ1otWHJDUFpEcDVpZkVZVF9CS25kSzZoLXVuNzlmc0YzMVNpNzlidU95YW5ZdXhyTjNwYzRa?oc=5",
-            "date": "2026-11-30"
-          },
-          {
-            "title": "Market Sell-Off: 3 Bargain Stocks I'd Buy Before 2027 - The Globe and Mail",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSXpNMklDU0FSUU9aVFd5SC1kUGxjLWxYTDJRNjljNENTYlNxUnNkVlRFWURiYTllVU94ZGJrRGlleUxfQWl3aGJPclQwNVY0R3dfQmVWREJlSldpdW1INjdtSE95TnRBRUlHaFNxc3lacms5ZWxUdXdPT2N4WlhWLUdBamFiYlRHT1U4ZkRMV0IybUs0OTR6bUp5NXlhNnUzbkJ2V1VMZ3QxSUhfSUFuM1otcExVc1l3aGpFWHZjVWQ0eFdmTzBBdDViUWZfTkU?oc=5",
-            "date": "2026-11-29"
+            "title": "Tapestry's $2 Billion Shareholder Payout: Can Coach Keep Driving Double-Digit Growth? - Smartkarma",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekI5eklqX2IwSTRybkNFMElqWVJEMTRmX2xfYTVjQmdPeFhoUGJrRmozZG5mcDJ6dF8yUUN0aGt5VlpJUDgtZ1VYTHpzdFRUbEx4b1hwUDdud0ttZlN6dGlaTHdzZm1JYzhRNWxYVHhEb0dLSEIzX1R3dVJVN094ZEc3cHBfbm5EQjEzY3pya1A3RThSdGt1Q3REVmctbHJiT0JjOGRiN2Iwa3B5VGJ1UVNqZkx5NzNJc2c?oc=5",
+            "date": "2026-11-27"
           }
         ]
       },
       {
         "ticker": "RL",
-        "count": 4,
+        "count": 1,
         "check": "평균 판매단가·아시아 매출",
         "headlines": [
           {
             "title": "Simon Nessman Net Worth - Celebrity Net Worth",
             "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3hkN2lhS2h5eXdCV0JxMk1QWFpFbE84bnBPZEVFcU00V1BWQXRhcjhlYVhrOThxUlRvbkZVY09wVHIteExYbklLZURtcEdzS2ZDcFE3U1c3YjlCMEw0VklRX0pZRHdnZWYxOXBxcnYzdHhpSGVjMnFxZ25NVnVkODJmNi1TM1RwUTJhbGdR?oc=5",
             "date": "2026-11-25"
-          },
-          {
-            "title": "Selita Ebanks Net Worth - Celebrity Net Worth",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9oMEpWRWRFUVdvX1NMZW5nQTdxdHdGclB4WlcwUG84N1hRdzhiQVR4cEk0b3l0R0dIWUFGVGlQa0U0TjVaMUlSSHBudzVMeFV2REp0SUtKQ2tlY0VmbmFaZlE4elE3TEY0TFhVLTZtdTQwVlY0dGVXZHpOUXM3QXlSVUJrMU9BUHhMXzF3?oc=5",
-            "date": "2026-11-25"
           }
         ]
       },
       {
         "ticker": "GAP",
-        "count": 4,
+        "count": 2,
         "check": "Old Navy 동일매장매출·Athleta",
         "headlines": [
           {
@@ -3561,24 +2652,24 @@
       },
       {
         "ticker": "URBN",
-        "count": 4,
+        "count": 2,
         "check": "Free People 동일매장매출·Nuuly 마진",
         "headlines": [
-          {
-            "title": "Urban Outfitters: Turnaround Has Paid, Shares Outperformed (NASDAQ:URBN) - Seeking Alpha",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hMcjU5eGpURkYxQTlGNnFhT0xBRktlZEN4d0RqX3Mwc0tPY2g5RXpUT0dMNmZhckNRUHlvczZ0bml6Q0FrX2tTejIwZXB6bTFBZ19fU3ZhMGVnVFF0V19xWkZuYXBUWDdqS19rY0k0a3NiMXRfaVF0WGQweWJkbHNxak5UTnY0Ty0zR1Z5V1djZExVRmVTeE85OGo?oc=5",
-            "date": "2026-11-27"
-          },
           {
             "title": "URBN Posts Record Third Quarter as Nuuly Rental Sales Jump 28% - Oui Speak Fashion (OSF)",
             "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RS1hJTWFWZGdheTJKX0oza3JEZU01dERYNFF6bHBHcGxMVHNWSnFBaUdQemNnNUlDalptZzhCQXdJLVZYZnhBZmNhM08zNGpYckctTklBYW9MeTFpOWtDUg?oc=5",
             "date": "2026-11-27"
+          },
+          {
+            "title": "Nuuly, Free People Drive Urban Outfitters’ Record Third-Quarter Results - SGB Media Online",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQWx4aXRVQ2hJYlk5ajM5NXBXb2RZaF9kdFdZN3diTFkxa0RQcm9NYzFxMzlzaGNQTW9JZnhicDNXYVJNOVpHNGxDbkNYaFlsQnh3anFBZW9IcTZSNktsTTI3OXdFNUE4X3JpZUc4U3FiVnRvZktHdlBNRlpHelZ4cExzS3NNUEF0X0NNNXJEaENWSWYzWXkw?oc=5",
+            "date": "2026-11-24"
           }
         ]
       },
       {
         "ticker": "LEVI",
-        "count": 4,
+        "count": 2,
         "check": "미국 직접판매 동일매장매출·재고",
         "headlines": [
           {
@@ -3587,7 +2678,7 @@
             "date": "2026-11-30"
           },
           {
-            "title": "Wait, These 23 Cute Levi’s Black Friday Finds Will Be Your New Wardrobe Favorites - Who What Wear",
+            "title": "Wait, These 23 Cute Levi’s Black Friday Deals Will Be Your New Favorites - Who What Wear",
             "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTVBUnJYRWI2OVd4c2pEbEhKRzNoQTc5X0lMV2V1TGdVbGo4Q1RQQXlLZTZ5ekVNcEkxNks3aWdkaUR6Qm1ONEtveEFiaXI4QURwTXRWellpOGtRWXhUR3MtM2RuR2U3aVBFSDVxM3FMRlZzWWtxME5SamFCNmZFazItWVhYVE9XUWc?oc=5",
             "date": "2026-11-28"
           }
@@ -3595,14 +2686,9 @@
       },
       {
         "ticker": "CPRI",
-        "count": 4,
+        "count": 1,
         "check": "Michael Kors 매출·정가 판매",
         "headlines": [
-          {
-            "title": "People Moves, November 2026: Hugo Boss, The White Company, Balenciaga and more... - TheIndustry.fashion",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DUEJzVy1EQ2M5MVZrTHRPdkplSl9BVEtWdXdwcG5GaEp1dGZDT2xXZkNaWHVITGJXTzA2d2t3ajBHRkh6MS1ReTR2Y2prYzJ2R3RHLWE0OENiOUdKN1YxcGJSV2Q2el93M1hIZnJoWXFqVm5vcEE?oc=5",
-            "date": "2026-11-30"
-          },
           {
             "title": "Fashion and Beauty Leaders Unpack the Stories That Defined 2026 and What They Mean for 2027 - The Business of Fashion",
             "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWdzN1JUeHNOZWNWb05mYUJIeS1LWlBCaU55WXR4Z2l1MEpyQ1VKbVJmRW8zSEozTHNQM0xUZVRHU2tNRWd5anprcHQweEtwcGhoQi01TDZHYS1FSmtQbkRXdHRJcGltMHB4aVRXMUxXcmlJVVFlaGVlQmgyaVBJeXdCQlh2ZXNYdWE5SkZGc1pHNUhpVWllS09PYzVEdV9YVTVOd0h1WEFreEl0dXAzalJ3ZXdZUDlJOGctQXdVTGNqckZDd3lWYlNtOHhmMkJxZExYR0padWw5UQ?oc=5",
@@ -3631,18 +2717,23 @@
     {
       "name": "공개 뉴스·패션 매체",
       "source": "Google News RSS",
-      "status": "수집 완료",
-      "count": 229
+      "status": "일부 오류",
+      "count": 157
     },
     {
       "name": "바이오·소비재·국내 뉴스 제목",
       "source": "Google News RSS",
-      "status": "수집 완료",
-      "count": 154,
-      "scheduledToday": 40,
-      "succeededToday": 40,
-      "failedToday": 0
+      "status": "일부 오류",
+      "count": 127,
+      "scheduledToday": 12,
+      "succeededToday": 9,
+      "failedToday": 3
     }
   ],
-  "errors": []
+  "errors": [
+    "Google News CAL: HTTPError",
+    "Google News AMGN: HTTPError",
+    "Google News TGT: HTTPError",
+    "Google News TJX: HTTPError"
+  ]
 }

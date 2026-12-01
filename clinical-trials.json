@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:56:54.673058+00:00",
+  "generatedAt": "2026-12-01T12:51:10.900150+00:00",
   "source": "ClinicalTrials.gov API v2",
   "status": "ok",
   "assets": [
@@ -177,36 +177,6 @@
       "verifiedTrialCountInSearchWindow": 32,
       "trials": [
         {
-          "nctId": "NCT06660173",
-          "title": "A Study of Maridebart Cafraglutide in Adult Participants With Type 2 Diabetes Mellitus (T2DM)",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "statusKr": "진행 중·모집 종료",
-          "phases": [
-            "PHASE2"
-          ],
-          "conditions": [
-            "Type 2 Diabetes Mellitus (T2DM)"
-          ],
-          "sponsor": "Amgen",
-          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
-          "start": {
-            "date": "2024-11-07",
-            "type": "ACTUAL"
-          },
-          "primaryCompletion": {
-            "date": "2025-10-06",
-            "type": "ACTUAL"
-          },
-          "completion": {
-            "date": "2026-11-10",
-            "type": "ESTIMATED"
-          },
-          "lastUpdatePost": null,
-          "primaryMeasure": "Change From Baseline to Week 24 in Hemoglobin A1c (HbA1c)",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT06660173"
-        },
-        {
           "nctId": "NCT07160257",
           "title": "A Study to Evaluate the Effect of Maridebart Cafraglutide on Insulin Sensitivity and β-cell Function in Participants With Type 2 Diabetes Mellitus",
           "status": "ACTIVE_NOT_RECRUITING",
@@ -326,6 +296,36 @@
           "primaryMeasure": "Percent Change from Baseline in Body Weight at Week 72",
           "hasResultsPosted": false,
           "url": "https://clinicaltrials.gov/study/NCT06858878"
+        },
+        {
+          "nctId": "NCT06987695",
+          "title": "Efficacy and Safety of Maridebart Cafraglutide in Adult Participants in Japan Who Have Obesity Disease",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "statusKr": "진행 중·모집 종료",
+          "phases": [
+            "PHASE3"
+          ],
+          "conditions": [
+            "Obesity Disease"
+          ],
+          "sponsor": "Amgen",
+          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
+          "start": {
+            "date": "2025-06-13",
+            "type": "ACTUAL"
+          },
+          "primaryCompletion": {
+            "date": "2027-04-27",
+            "type": "ESTIMATED"
+          },
+          "completion": {
+            "date": "2027-07-21",
+            "type": "ESTIMATED"
+          },
+          "lastUpdatePost": null,
+          "primaryMeasure": "Percent Change From Baseline in Body Weight at Week 72",
+          "hasResultsPosted": false,
+          "url": "https://clinicaltrials.gov/study/NCT06987695"
         }
       ],
       "status": "registered_trials_found",
@@ -497,38 +497,8 @@
       "asset": "pembrolizumab",
       "disease": "항암",
       "modality": "면역관문 치료",
-      "verifiedTrialCountInSearchWindow": 17,
+      "verifiedTrialCountInSearchWindow": 21,
       "trials": [
-        {
-          "nctId": "NCT04657991",
-          "title": "A Clinical Trial of Three Study Medicines (Encorafenib, Binimetinib, and Pembrolizumab) in Patients With Advanced or Metastatic Melanoma",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "statusKr": "진행 중·모집 종료",
-          "phases": [
-            "PHASE3"
-          ],
-          "conditions": [
-            "Melanoma"
-          ],
-          "sponsor": "Pfizer",
-          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
-          "start": {
-            "date": "2021-01-15",
-            "type": "ACTUAL"
-          },
-          "primaryCompletion": {
-            "date": "2027-01-29",
-            "type": "ESTIMATED"
-          },
-          "completion": {
-            "date": "2027-01-29",
-            "type": "ESTIMATED"
-          },
-          "lastUpdatePost": null,
-          "primaryMeasure": "Safety Lead In (SLI): Incidence of Dose Limiting Toxicities (DLTs)",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT04657991"
-        },
         {
           "nctId": "NCT07187778",
           "title": "Phase II Trial of Single Agent Belzutifan or Pembrolizumab Versus Combination as Neoadjuvant Therapy in Clear Cell Renal Cell Carcinoma (BLAZE)",
@@ -650,6 +620,36 @@
           "primaryMeasure": "Overall survival (OS)",
           "hasResultsPosted": false,
           "url": "https://clinicaltrials.gov/study/NCT06422143"
+        },
+        {
+          "nctId": "NCT07166601",
+          "title": "M0324 as Monotherapy and in Combination With Pembrolizumab or Chemotherapy in Participants With Selected Advanced Solid Tumors",
+          "status": "RECRUITING",
+          "statusKr": "모집 중",
+          "phases": [
+            "PHASE1"
+          ],
+          "conditions": [
+            "Advanced Solid Tumor"
+          ],
+          "sponsor": "EMD Serono Research & Development Institute, Inc.",
+          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
+          "start": {
+            "date": "2025-10-10",
+            "type": "ACTUAL"
+          },
+          "primaryCompletion": {
+            "date": "2029-02-23",
+            "type": "ESTIMATED"
+          },
+          "completion": {
+            "date": "2029-02-23",
+            "type": "ESTIMATED"
+          },
+          "lastUpdatePost": null,
+          "primaryMeasure": "Parts 1 and 2: Number of Participants With Dose Limiting Toxicities (DLTs)",
+          "hasResultsPosted": false,
+          "url": "https://clinicaltrials.gov/study/NCT07166601"
         }
       ],
       "status": "registered_trials_found",
@@ -660,7 +660,7 @@
       "asset": "sacituzumab govitecan",
       "disease": "항암",
       "modality": "항체약물접합체",
-      "verifiedTrialCountInSearchWindow": 63,
+      "verifiedTrialCountInSearchWindow": 64,
       "trials": [
         {
           "nctId": "NCT04448886",
@@ -726,6 +726,36 @@
           "url": "https://clinicaltrials.gov/study/NCT03725761"
         },
         {
+          "nctId": "NCT03964727",
+          "title": "Study of Sacituzumab Govitecan in Participants With Metastatic Solid Tumors",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "statusKr": "진행 중·모집 종료",
+          "phases": [
+            "PHASE2"
+          ],
+          "conditions": [
+            "Metastatic Solid Tumor"
+          ],
+          "sponsor": "Gilead Sciences",
+          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
+          "start": {
+            "date": "2019-10-15",
+            "type": "ACTUAL"
+          },
+          "primaryCompletion": {
+            "date": "2025-01-15",
+            "type": "ACTUAL"
+          },
+          "completion": {
+            "date": "2027-12",
+            "type": "ESTIMATED"
+          },
+          "lastUpdatePost": null,
+          "primaryMeasure": "Objective Response Rate (ORR) According to Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 by Investigator's Assessment",
+          "hasResultsPosted": true,
+          "url": "https://clinicaltrials.gov/study/NCT03964727"
+        },
+        {
           "nctId": "NCT05143229",
           "title": "Alpelisib And Sacituzumab Govitecan For Treatment Of Breast Cancer",
           "status": "ACTIVE_NOT_RECRUITING",
@@ -784,37 +814,6 @@
           "primaryMeasure": "Progression-Free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors (RECIST Version 1.1) Assessed by Investigator - Avelumab + Sacituzumab Govitecan Versus Av",
           "hasResultsPosted": true,
           "url": "https://clinicaltrials.gov/study/NCT05327530"
-        },
-        {
-          "nctId": "NCT04863885",
-          "title": "Combination of Ipi/Nivo Plus Sacituzumab Govitecan in Metastatic Cisplatin Ineligible Urothelial Carcinoma Patients",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "statusKr": "진행 중·모집 종료",
-          "phases": [
-            "PHASE1",
-            "PHASE2"
-          ],
-          "conditions": [
-            "Metastatic Urothelial Carcinoma"
-          ],
-          "sponsor": "H. Lee Moffitt Cancer Center and Research Institute",
-          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
-          "start": {
-            "date": "2021-04-30",
-            "type": "ACTUAL"
-          },
-          "primaryCompletion": {
-            "date": "2025-09-12",
-            "type": "ACTUAL"
-          },
-          "completion": {
-            "date": "2027-10",
-            "type": "ESTIMATED"
-          },
-          "lastUpdatePost": null,
-          "primaryMeasure": "Phase 1: Maximum Tolerated Dose",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT04863885"
         }
       ],
       "status": "registered_trials_found",
@@ -1014,8 +1013,8 @@
             "type": "ESTIMATED"
           },
           "lastUpdatePost": null,
-          "primaryMeasure": "Change from baseline in esophageal distensibility plateau as measured by Functional Lumen Imaging Probe (EndoFLIP)",
-          "hasResultsPosted": false,
+          "primaryMeasure": "DB Period: Change From Baseline in Esophageal Distensibility Plateau as Measured by Functional Lumen Imaging Probe at Week 24",
+          "hasResultsPosted": true,
           "url": "https://clinicaltrials.gov/study/NCT06101095"
         },
         {
@@ -1107,32 +1106,34 @@
           "url": "https://clinicaltrials.gov/study/NCT03428646"
         },
         {
-          "nctId": "NCT03992417",
-          "title": "Observational Study of Patients Receiving Dupixent® for Atopic Dermatitis (AD)",
+          "nctId": "NCT06572228",
+          "title": "Efficacy of Dupilumab Added to Medium Dose Inhaled Corticosteroid/Long-acting Beta-agonist (ICS/LABA) in Comparison to ICS Dose Escalation to High Dose ICS/LABA in Adolescent and Adult Patients With Uncontrolled Asthma",
           "status": "ACTIVE_NOT_RECRUITING",
           "statusKr": "진행 중·모집 종료",
-          "phases": [],
-          "conditions": [
-            "Dermatitis Atopic"
+          "phases": [
+            "PHASE4"
           ],
-          "sponsor": "Sanofi",
+          "conditions": [
+            "Asthma"
+          ],
+          "sponsor": "Regeneron Pharmaceuticals",
           "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
           "start": {
-            "date": "2019-06-11",
+            "date": "2024-08-26",
             "type": "ACTUAL"
           },
           "primaryCompletion": {
-            "date": "2027-03-31",
+            "date": "2027-04-26",
             "type": "ESTIMATED"
           },
           "completion": {
-            "date": "2027-03-31",
+            "date": "2027-04-26",
             "type": "ESTIMATED"
           },
           "lastUpdatePost": null,
-          "primaryMeasure": "Baseline Characteristics: Medical history",
+          "primaryMeasure": "Hierarchical Composite Endpoint Consisting of Multiple Asthma Disease Centric Components Between Dupilumab vs. High Dose ICS Escalation Utilizing a Win Ratio Approach",
           "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT03992417"
+          "url": "https://clinicaltrials.gov/study/NCT06572228"
         }
       ],
       "status": "registered_trials_found",
@@ -1960,10 +1961,65 @@
   ],
   "errors": [],
   "verifiedTrialCards": 59,
-  "comparisonTo": "2026-11-29T04:26:25.532139+00:00",
-  "changeCount": 0,
-  "changes": [],
+  "comparisonTo": "2026-11-30T04:56:54.673058+00:00",
+  "changeCount": 5,
+  "changes": [
+    {
+      "ticker": "REGN",
+      "asset": "dupilumab",
+      "nctId": "NCT06101095",
+      "url": "https://clinicaltrials.gov/study/NCT06101095",
+      "sourceLastUpdate": null,
+      "type": "시험 결과 등록 표시 확인",
+      "detail": "ClinicalTrials.gov에 결과가 등록됨. 통계적 유효성 확인이나 허가를 의미하지 않음"
+    },
+    {
+      "ticker": "AMGN",
+      "asset": "MariTide",
+      "nctId": "NCT06987695",
+      "url": "https://clinicaltrials.gov/study/NCT06987695",
+      "sourceLastUpdate": null,
+      "type": "표본에서 새로 포착",
+      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
+    },
+    {
+      "ticker": "MRK",
+      "asset": "pembrolizumab",
+      "nctId": "NCT07166601",
+      "url": "https://clinicaltrials.gov/study/NCT07166601",
+      "sourceLastUpdate": null,
+      "type": "표본에서 새로 포착",
+      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
+    },
+    {
+      "ticker": "GILD",
+      "asset": "sacituzumab govitecan",
+      "nctId": "NCT03964727",
+      "url": "https://clinicaltrials.gov/study/NCT03964727",
+      "sourceLastUpdate": null,
+      "type": "표본에서 새로 포착",
+      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
+    },
+    {
+      "ticker": "REGN",
+      "asset": "dupilumab",
+      "nctId": "NCT06572228",
+      "url": "https://clinicaltrials.gov/study/NCT06572228",
+      "sourceLastUpdate": null,
+      "type": "표본에서 새로 포착",
+      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
+    }
+  ],
   "weeklyInterpretation": [
+    {
+      "type": "등록정보 변경",
+      "title": "[REGN dupilumab] 시험 결과 등록 표시 확인",
+      "observation": "ClinicalTrials.gov의 NCT06101095 등록 정보에서 ClinicalTrials.gov에 결과가 등록됨. 통계적 유효성 확인이나 허가를 의미하지 않음 항목이 변경됨.",
+      "investmentCheck": "시험 등록 내용과 기업 IR의 후속 안내를 대조하고 실제 결과 발표·안전성 데이터를 확인",
+      "limitation": "등록 정보의 변경은 긍정적 결과·허가·매출을 뜻하지 않음.",
+      "url": "https://clinicaltrials.gov/study/NCT06101095",
+      "nctId": "NCT06101095"
+    },
     {
       "type": "앞으로 확인할 임상 일정",
       "title": "BIIB · 초기 알츠하이머병 치료제의 3상 시험 일정",
@@ -1989,19 +2045,6 @@
       "expectedDate": "2027-01-21",
       "datePrecision": "일",
       "indication": "비만"
-    },
-    {
-      "type": "앞으로 확인할 임상 일정",
-      "title": "MRK · 항암 치료제의 3상 시험 일정",
-      "observation": "pembrolizumab의 항암 관련 3상 시험은 진행 중·모집 종료. 공식 등록자료에는 해당 연구의 주요 평가를 마칠 시점이 2027년 1월 29일로 예상되어 있음.",
-      "investmentCheck": "MRK의 기업 발표에서 실제 시험 결과 발표 시점과 평가 기준·부작용 데이터를 확인",
-      "limitation": "시험의 '주요 평가 완료 예정일'일 뿐, 결과 발표일·임상 성공·허가 예정일이 아님. 예상 일정은 바뀔 수 있음.",
-      "url": "https://clinicaltrials.gov/study/NCT04657991",
-      "nctId": "NCT04657991",
-      "explain": "3상: 참여 환자에서 치료 효과·안전성을 평가하는 임상시험 단계. 시험 등록번호는 원문을 찾기 위한 식별자.",
-      "expectedDate": "2027-01-29",
-      "datePrecision": "일",
-      "indication": "항암"
     },
     {
       "type": "앞으로 확인할 임상 일정",
