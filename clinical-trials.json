@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:51:10.900150+00:00",
+  "generatedAt": "2026-12-02T19:00:49.442281+00:00",
   "source": "ClinicalTrials.gov API v2",
   "status": "ok",
   "assets": [
@@ -8,7 +8,7 @@
       "asset": "tirzepatide",
       "disease": "비만·대사",
       "modality": "GIP·GLP-1",
-      "verifiedTrialCountInSearchWindow": 73,
+      "verifiedTrialCountInSearchWindow": 72,
       "trials": [
         {
           "nctId": "NCT05433584",
@@ -497,37 +497,136 @@
       "asset": "pembrolizumab",
       "disease": "항암",
       "modality": "면역관문 치료",
-      "verifiedTrialCountInSearchWindow": 21,
+      "verifiedTrialCountInSearchWindow": 24,
       "trials": [
         {
-          "nctId": "NCT07187778",
-          "title": "Phase II Trial of Single Agent Belzutifan or Pembrolizumab Versus Combination as Neoadjuvant Therapy in Clear Cell Renal Cell Carcinoma (BLAZE)",
-          "status": "RECRUITING",
-          "statusKr": "모집 중",
+          "nctId": "NCT03765918",
+          "title": "Study of Pembrolizumab Given Prior to Surgery and in Combination With Radiotherapy Given Post-surgery for Advanced Head and Neck Squamous Cell Carcinoma (MK-3475-689)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "statusKr": "진행 중·모집 종료",
+          "phases": [
+            "PHASE3"
+          ],
+          "conditions": [
+            "Head and Neck Neoplasms"
+          ],
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
+          "start": {
+            "date": "2018-12-17",
+            "type": "ACTUAL"
+          },
+          "primaryCompletion": {
+            "date": "2024-07-25",
+            "type": "ACTUAL"
+          },
+          "completion": {
+            "date": "2027-05-25",
+            "type": "ESTIMATED"
+          },
+          "lastUpdatePost": null,
+          "primaryMeasure": "Event-free Survival (EFS)",
+          "hasResultsPosted": true,
+          "url": "https://clinicaltrials.gov/study/NCT03765918"
+        },
+        {
+          "nctId": "NCT04700124",
+          "title": "Perioperative Enfortumab Vedotin (EV) Plus Pembrolizumab (MK-3475) Versus Neoadjuvant Chemotherapy for Cisplatin-Eligible Muscle Invasive Bladder Cancer (MIBC) (MK-3475-B15/ KEYNOTE-B15 / EV-304)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "statusKr": "진행 중·모집 종료",
+          "phases": [
+            "PHASE3"
+          ],
+          "conditions": [
+            "Bladder Cancer"
+          ],
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
+          "start": {
+            "date": "2021-04-21",
+            "type": "ACTUAL"
+          },
+          "primaryCompletion": {
+            "date": "2025-10-27",
+            "type": "ACTUAL"
+          },
+          "completion": {
+            "date": "2028-05-18",
+            "type": "ESTIMATED"
+          },
+          "lastUpdatePost": null,
+          "primaryMeasure": "Event-Free Survival (EFS)",
+          "hasResultsPosted": true,
+          "url": "https://clinicaltrials.gov/study/NCT04700124"
+        },
+        {
+          "nctId": "NCT03995147",
+          "title": "Pembrolizumab in Combination With Chemotherapy for Patients With Untreated B Cell Lymphoma",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "statusKr": "진행 중·모집 종료",
           "phases": [
             "PHASE2"
           ],
           "conditions": [
-            "Clear Cell Renal Cell Carcinoma"
+            "B Cell Lymphoma",
+            "Lymphoma",
+            "Lymphoma, B-Cell",
+            "Diffuse Large B Cell Lymphoma",
+            "High-grade B-cell Lymphoma"
           ],
-          "sponsor": "M.D. Anderson Cancer Center",
+          "sponsor": "University of Chicago",
           "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
           "start": {
-            "date": "2025-12-19",
+            "date": "2019-08-29",
             "type": "ACTUAL"
           },
           "primaryCompletion": {
-            "date": "2027-07-19",
+            "date": "2027-02-20",
             "type": "ESTIMATED"
           },
           "completion": {
-            "date": "2029-07-19",
+            "date": "2027-02-20",
             "type": "ESTIMATED"
           },
           "lastUpdatePost": null,
-          "primaryMeasure": "1. Safety and Adverse Events (AEs)",
+          "primaryMeasure": "Progression free survival (PFS) rate when combining pembrolizumab with R-CHOP",
           "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT07187778"
+          "url": "https://clinicaltrials.gov/study/NCT03995147"
+        },
+        {
+          "nctId": "NCT04956640",
+          "title": "Study of LY3537982 in Cancer Patients With a Specific Genetic Mutation (KRAS G12C)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "statusKr": "진행 중·모집 종료",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "conditions": [
+            "Carcinoma, Non-Small-Cell Lung",
+            "Colorectal Neoplasms",
+            "Endometrial Neoplasms",
+            "Ovarian Neoplasms",
+            "Pancreatic Neoplasms"
+          ],
+          "sponsor": "Eli Lilly and Company",
+          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
+          "start": {
+            "date": "2021-07-19",
+            "type": "ACTUAL"
+          },
+          "primaryCompletion": {
+            "date": "2027-04",
+            "type": "ESTIMATED"
+          },
+          "completion": {
+            "date": "2027-04",
+            "type": "ESTIMATED"
+          },
+          "lastUpdatePost": null,
+          "primaryMeasure": "Phase 1a: To determine the recommended phase 2 dose (RP2D) of LY3537982 monotherapy",
+          "hasResultsPosted": false,
+          "url": "https://clinicaltrials.gov/study/NCT04956640"
         },
         {
           "nctId": "NCT06170788",
@@ -558,98 +657,6 @@
           "primaryMeasure": "Overall Survival (OS)",
           "hasResultsPosted": false,
           "url": "https://clinicaltrials.gov/study/NCT06170788"
-        },
-        {
-          "nctId": "NCT05356741",
-          "title": "To Access the Safety and Effects of Intravenous Administration of VIR-5818 Alone and in Combination With Pembrolizumab in Adult Participants With Locally Advanced or Metastatic HER2-Expressing Cancers",
-          "status": "RECRUITING",
-          "statusKr": "모집 중",
-          "phases": [
-            "PHASE1",
-            "PHASE2"
-          ],
-          "conditions": [
-            "Locally Advanced or Metastatic HER2-Expressing Cancers"
-          ],
-          "sponsor": "Vir Biotechnology, Inc.",
-          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
-          "start": {
-            "date": "2022-04-13",
-            "type": "ACTUAL"
-          },
-          "primaryCompletion": {
-            "date": "2028-04",
-            "type": "ESTIMATED"
-          },
-          "completion": {
-            "date": "2028-04",
-            "type": "ESTIMATED"
-          },
-          "lastUpdatePost": null,
-          "primaryMeasure": "Incidence of dose-limiting toxicity - Part 1 and Part 2",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT05356741"
-        },
-        {
-          "nctId": "NCT06422143",
-          "title": "Pembrolizumab With or Without Maintenance Sacituzumab Tirumotecan (Sac-TMT; MK-2870) in Metastatic Squamous Non-small Cell Lung Cancer (NSCLC) [MK-2870-023]",
-          "status": "RECRUITING",
-          "statusKr": "모집 중",
-          "phases": [
-            "PHASE3"
-          ],
-          "conditions": [
-            "Non-small Cell Lung Cancer",
-            "NSCLC"
-          ],
-          "sponsor": "Merck Sharp & Dohme LLC",
-          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
-          "start": {
-            "date": "2024-06-10",
-            "type": "ACTUAL"
-          },
-          "primaryCompletion": {
-            "date": "2029-01-12",
-            "type": "ESTIMATED"
-          },
-          "completion": {
-            "date": "2031-08-15",
-            "type": "ESTIMATED"
-          },
-          "lastUpdatePost": null,
-          "primaryMeasure": "Overall survival (OS)",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT06422143"
-        },
-        {
-          "nctId": "NCT07166601",
-          "title": "M0324 as Monotherapy and in Combination With Pembrolizumab or Chemotherapy in Participants With Selected Advanced Solid Tumors",
-          "status": "RECRUITING",
-          "statusKr": "모집 중",
-          "phases": [
-            "PHASE1"
-          ],
-          "conditions": [
-            "Advanced Solid Tumor"
-          ],
-          "sponsor": "EMD Serono Research & Development Institute, Inc.",
-          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
-          "start": {
-            "date": "2025-10-10",
-            "type": "ACTUAL"
-          },
-          "primaryCompletion": {
-            "date": "2029-02-23",
-            "type": "ESTIMATED"
-          },
-          "completion": {
-            "date": "2029-02-23",
-            "type": "ESTIMATED"
-          },
-          "lastUpdatePost": null,
-          "primaryMeasure": "Parts 1 and 2: Number of Participants With Dose Limiting Toxicities (DLTs)",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT07166601"
         }
       ],
       "status": "registered_trials_found",
@@ -985,7 +992,7 @@
       "asset": "dupilumab",
       "disease": "면역·염증",
       "modality": "단클론항체",
-      "verifiedTrialCountInSearchWindow": 33,
+      "verifiedTrialCountInSearchWindow": 34,
       "trials": [
         {
           "nctId": "NCT06101095",
@@ -1016,36 +1023,6 @@
           "primaryMeasure": "DB Period: Change From Baseline in Esophageal Distensibility Plateau as Measured by Functional Lumen Imaging Probe at Week 24",
           "hasResultsPosted": true,
           "url": "https://clinicaltrials.gov/study/NCT06101095"
-        },
-        {
-          "nctId": "NCT05720325",
-          "title": "Dupilumab Effects Against Aeroallergen Challenge",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "statusKr": "진행 중·모집 종료",
-          "phases": [
-            "PHASE2"
-          ],
-          "conditions": [
-            "Asthma, Allergic"
-          ],
-          "sponsor": "The University of Texas Health Science Center at San Antonio",
-          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
-          "start": {
-            "date": "2023-03-29",
-            "type": "ACTUAL"
-          },
-          "primaryCompletion": {
-            "date": "2026-11-01",
-            "type": "ESTIMATED"
-          },
-          "completion": {
-            "date": "2027-11-01",
-            "type": "ESTIMATED"
-          },
-          "lastUpdatePost": null,
-          "primaryMeasure": "Overall change in ACC HDM exposure-induced nasal airway gene expression profile",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT05720325"
         },
         {
           "nctId": "NCT07905547",
@@ -1134,6 +1111,34 @@
           "primaryMeasure": "Hierarchical Composite Endpoint Consisting of Multiple Asthma Disease Centric Components Between Dupilumab vs. High Dose ICS Escalation Utilizing a Win Ratio Approach",
           "hasResultsPosted": false,
           "url": "https://clinicaltrials.gov/study/NCT06572228"
+        },
+        {
+          "nctId": "NCT06695897",
+          "title": "A Non-interventional Observational Study to Assess Long-term Efficacy and Safety of Dupilumab for the Treatment of Patients (>= 12 Years) With Eosinophilic Esophagitis Under Real-world-conditions in Germany",
+          "status": "RECRUITING",
+          "statusKr": "모집 중",
+          "phases": [],
+          "conditions": [
+            "Eosinophilic Esophagitis"
+          ],
+          "sponsor": "Sanofi",
+          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
+          "start": {
+            "date": "2025-05-28",
+            "type": "ACTUAL"
+          },
+          "primaryCompletion": {
+            "date": "2027-06-01",
+            "type": "ESTIMATED"
+          },
+          "completion": {
+            "date": "2029-05-29",
+            "type": "ESTIMATED"
+          },
+          "lastUpdatePost": null,
+          "primaryMeasure": "Descriptive statistical analysis of medical history characteristics",
+          "hasResultsPosted": false,
+          "url": "https://clinicaltrials.gov/study/NCT06695897"
         }
       ],
       "status": "registered_trials_found",
@@ -1961,23 +1966,14 @@
   ],
   "errors": [],
   "verifiedTrialCards": 59,
-  "comparisonTo": "2026-11-30T04:56:54.673058+00:00",
+  "comparisonTo": "2026-12-01T12:51:10.900150+00:00",
   "changeCount": 5,
   "changes": [
     {
-      "ticker": "REGN",
-      "asset": "dupilumab",
-      "nctId": "NCT06101095",
-      "url": "https://clinicaltrials.gov/study/NCT06101095",
-      "sourceLastUpdate": null,
-      "type": "시험 결과 등록 표시 확인",
-      "detail": "ClinicalTrials.gov에 결과가 등록됨. 통계적 유효성 확인이나 허가를 의미하지 않음"
-    },
-    {
-      "ticker": "AMGN",
-      "asset": "MariTide",
-      "nctId": "NCT06987695",
-      "url": "https://clinicaltrials.gov/study/NCT06987695",
+      "ticker": "MRK",
+      "asset": "pembrolizumab",
+      "nctId": "NCT03765918",
+      "url": "https://clinicaltrials.gov/study/NCT03765918",
       "sourceLastUpdate": null,
       "type": "표본에서 새로 포착",
       "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
@@ -1985,17 +1981,26 @@
     {
       "ticker": "MRK",
       "asset": "pembrolizumab",
-      "nctId": "NCT07166601",
-      "url": "https://clinicaltrials.gov/study/NCT07166601",
+      "nctId": "NCT04700124",
+      "url": "https://clinicaltrials.gov/study/NCT04700124",
       "sourceLastUpdate": null,
       "type": "표본에서 새로 포착",
       "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
     },
     {
-      "ticker": "GILD",
-      "asset": "sacituzumab govitecan",
-      "nctId": "NCT03964727",
-      "url": "https://clinicaltrials.gov/study/NCT03964727",
+      "ticker": "MRK",
+      "asset": "pembrolizumab",
+      "nctId": "NCT03995147",
+      "url": "https://clinicaltrials.gov/study/NCT03995147",
+      "sourceLastUpdate": null,
+      "type": "표본에서 새로 포착",
+      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
+    },
+    {
+      "ticker": "MRK",
+      "asset": "pembrolizumab",
+      "nctId": "NCT04956640",
+      "url": "https://clinicaltrials.gov/study/NCT04956640",
       "sourceLastUpdate": null,
       "type": "표본에서 새로 포착",
       "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
@@ -2003,23 +2008,14 @@
     {
       "ticker": "REGN",
       "asset": "dupilumab",
-      "nctId": "NCT06572228",
-      "url": "https://clinicaltrials.gov/study/NCT06572228",
+      "nctId": "NCT06695897",
+      "url": "https://clinicaltrials.gov/study/NCT06695897",
       "sourceLastUpdate": null,
       "type": "표본에서 새로 포착",
       "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
     }
   ],
   "weeklyInterpretation": [
-    {
-      "type": "등록정보 변경",
-      "title": "[REGN dupilumab] 시험 결과 등록 표시 확인",
-      "observation": "ClinicalTrials.gov의 NCT06101095 등록 정보에서 ClinicalTrials.gov에 결과가 등록됨. 통계적 유효성 확인이나 허가를 의미하지 않음 항목이 변경됨.",
-      "investmentCheck": "시험 등록 내용과 기업 IR의 후속 안내를 대조하고 실제 결과 발표·안전성 데이터를 확인",
-      "limitation": "등록 정보의 변경은 긍정적 결과·허가·매출을 뜻하지 않음.",
-      "url": "https://clinicaltrials.gov/study/NCT06101095",
-      "nctId": "NCT06101095"
-    },
     {
       "type": "앞으로 확인할 임상 일정",
       "title": "BIIB · 초기 알츠하이머병 치료제의 3상 시험 일정",
@@ -2058,6 +2054,19 @@
       "expectedDate": "2027-03",
       "datePrecision": "월",
       "indication": "크론병(만성 장 염증질환)"
+    },
+    {
+      "type": "앞으로 확인할 임상 일정",
+      "title": "SRPT · 희귀·유전 치료제의 3상 시험 일정",
+      "observation": "delandistrogene moxeparvovec의 희귀·유전 관련 3상 시험은 진행 중·모집 종료. 공식 등록자료에는 해당 연구의 주요 평가를 마칠 시점이 2027년 5월 31일로 예상되어 있음.",
+      "investmentCheck": "SRPT의 기업 발표에서 실제 시험 결과 발표 시점과 평가 기준·부작용 데이터를 확인",
+      "limitation": "시험의 '주요 평가 완료 예정일'일 뿐, 결과 발표일·임상 성공·허가 예정일이 아님. 예상 일정은 바뀔 수 있음.",
+      "url": "https://clinicaltrials.gov/study/NCT05881408",
+      "nctId": "NCT05881408",
+      "explain": "3상: 참여 환자에서 치료 효과·안전성을 평가하는 임상시험 단계. 시험 등록번호는 원문을 찾기 위한 식별자.",
+      "expectedDate": "2027-05-31",
+      "datePrecision": "일",
+      "indication": "희귀·유전"
     }
   ],
   "weeklyInterpretationPolicy": "시험 등록 상태와 예상 완료일을 한국어로 재구성한 관찰. 실제 데이터 발표·승인·성공을 뜻하지 않음.",

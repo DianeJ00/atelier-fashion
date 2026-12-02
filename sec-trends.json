@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:50:56.472512+00:00",
+  "generatedAt": "2026-12-02T19:00:34.580483+00:00",
   "status": "ok",
   "source": "SEC US-GAAP companyfacts; 10-Q period matched",
   "companies": [
@@ -1925,71 +1925,71 @@
     {
       "ticker": "TJX",
       "companyName": "TJX COMPANIES INC /DE/",
-      "periodStart": "2026-05-03",
-      "periodEnd": "2026-08-01",
-      "filed": "2026-08-28",
+      "periodStart": "2026-08-02",
+      "periodEnd": "2026-10-31",
+      "filed": "2026-12-01",
       "fiscalYear": 2027,
-      "fiscalPeriod": "Q2",
-      "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000048/tjx-20260801.htm",
+      "fiscalPeriod": "Q3",
+      "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
       "metrics": {
         "revenue": {
-          "value": 15180000000,
+          "value": 15952000000,
           "unit": "USD",
           "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
-          "start": "2026-05-03",
-          "end": "2026-08-01",
+          "start": "2026-08-02",
+          "end": "2026-10-31",
           "yoy": {
-            "percent": 5.4,
+            "percent": 5.5,
             "comparison": {
-              "value": 14401000000,
-              "start": "2025-05-04",
-              "end": "2025-08-02",
+              "value": 15117000000,
+              "start": "2025-08-03",
+              "end": "2025-11-01",
               "form": "10-Q",
-              "filed": "2026-08-28",
-              "accession": "0000109198-26-000048",
+              "filed": "2026-12-01",
+              "accession": "0000109198-26-000062",
               "usGaapTag": "RevenueFromContractWithCustomerIncludingAssessedTax"
             }
           },
           "qoq": {
-            "percent": 6.0,
+            "percent": 5.1,
             "comparison": {
-              "value": 14323000000,
-              "start": "2026-02-01",
-              "end": "2026-05-02",
+              "value": 15180000000,
+              "start": "2026-05-03",
+              "end": "2026-08-01",
               "form": "10-Q",
-              "filed": "2026-05-29",
-              "accession": "0000109198-26-000034",
+              "filed": "2026-08-28",
+              "accession": "0000109198-26-000048",
               "usGaapTag": "RevenueFromContractWithCustomerIncludingAssessedTax"
             }
           }
         },
         "netIncome": {
-          "value": 1520000000,
+          "value": 1543000000,
           "unit": "USD",
           "tag": "NetIncomeLoss",
-          "start": "2026-05-03",
-          "end": "2026-08-01",
+          "start": "2026-08-02",
+          "end": "2026-10-31",
           "yoy": {
-            "percent": 22.3,
+            "percent": 7.0,
             "comparison": {
-              "value": 1243000000,
-              "start": "2025-05-04",
-              "end": "2025-08-02",
+              "value": 1442000000,
+              "start": "2025-08-03",
+              "end": "2025-11-01",
               "form": "10-Q",
-              "filed": "2026-08-28",
-              "accession": "0000109198-26-000048",
+              "filed": "2026-12-01",
+              "accession": "0000109198-26-000062",
               "usGaapTag": "NetIncomeLoss"
             }
           },
           "qoq": {
-            "percent": 14.1,
+            "percent": 1.5,
             "comparison": {
-              "value": 1332000000,
-              "start": "2026-02-01",
-              "end": "2026-05-02",
+              "value": 1520000000,
+              "start": "2026-05-03",
+              "end": "2026-08-01",
               "form": "10-Q",
-              "filed": "2026-05-29",
-              "accession": "0000109198-26-000034",
+              "filed": "2026-08-28",
+              "accession": "0000109198-26-000048",
               "usGaapTag": "NetIncomeLoss"
             }
           }

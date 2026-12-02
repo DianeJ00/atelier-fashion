@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "releaseId": "318ac04822fc64f94718",
-  "contentSha256": "318ac04822fc64f94718954e1578f245e26aafd169630bed5d4642e3b11cd9a6",
-  "builtAt": "2026-12-02T05:24:49.883769+00:00",
+  "releaseId": "2cc61d270f64536fd90c",
+  "contentSha256": "2cc61d270f64536fd90ce04c269b34d158bc225715910f2fbb96af583abe90e2",
+  "builtAt": "2026-12-02T19:00:55.491357+00:00",
   "dataFiles": {
     "research-universe.json": {
       "sha256": "3732bad63165856d6707f40816759f84178395574f099b2bca5eced78f569255",
@@ -12,17 +12,17 @@
       "status": null
     },
     "research-pipeline.json": {
-      "sha256": "15cae1e40ce7e125dcd5c24ae9d52de3277fd7fc1a9670777bb17f9401af1c2b",
-      "bytes": 15020,
+      "sha256": "72b19871943ccf8b091027ff2c6c26e0d6bf659aeac116bd61b0eda1ec7db3b9",
+      "bytes": 15011,
       "asOf": null,
       "generatedAt": null,
       "status": "registry_compared"
     },
     "market-relative.json": {
-      "sha256": "210b8194dd7439ef4ee75c26bf3aefae5c39013afb583798dd9892c0cbb8cc76",
+      "sha256": "94c84c21eedab3040905a896c1b218ac834741c9abee54c47a30077f356de8d8",
       "bytes": 1482,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:51:10.845935+00:00",
+      "generatedAt": "2026-12-02T19:00:49.371464+00:00",
       "status": "key_required"
     },
     "market-reviewed.json": {
@@ -33,101 +33,101 @@
       "status": "source_verified_snapshot"
     },
     "stock-relative.json": {
-      "sha256": "10157a2ad0f5c162a03af8305ae86aaa9f06520986b524cc4496215b3ee38682",
+      "sha256": "4c00727fa0d0c4c5e4a7fdbb8c975d97d65242f9eff1fb81894007dbece04d36",
       "bytes": 1262,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:51:24.097625+00:00",
+      "generatedAt": "2026-12-02T19:00:55.041188+00:00",
       "status": "key_required"
     },
     "price-events.json": {
-      "sha256": "dd1f9ea9ab400327c3e034317237ae9a8d840ffc07236b502307394dfc9f7c0e",
+      "sha256": "024606ec211636c03214c9cf9602039f3fb89df9d13734ed18d5da8a89b7d3e5",
       "bytes": 506,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:51:24.097625+00:00",
+      "generatedAt": "2026-12-02T19:00:55.041188+00:00",
       "status": "permission_required"
     },
     "clinical-trials.json": {
-      "sha256": "c036daa896d19a2861e3dd0faf46e6c1c5824189fe3a77abec28b9de3a04d859",
-      "bytes": 79890,
+      "sha256": "0bb4fbf63aa77c69ed2cf73f8fd020558c68f4f0ca5ba66f018637507fdcfb8b",
+      "bytes": 80503,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:51:10.900150+00:00",
+      "generatedAt": "2026-12-02T19:00:49.442281+00:00",
       "status": "ok"
     },
     "consumer-official.json": {
-      "sha256": "f5071fb5d1e3935100d96f7b80ae52c8e6b0b0354f549cc363218472cdd3b08c",
+      "sha256": "91a50adf5fb15f1ceed6aba7a9059fd3485aab03e6f23fe9203176b94206857d",
       "bytes": 70264,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:50:36.145628+00:00",
+      "generatedAt": "2026-12-02T19:00:08.715305+00:00",
       "status": "ok"
     },
     "korea-dart.json": {
-      "sha256": "d540bceb38f71085649d845b8d2b5ae4e7b8bb7103c862b52f26949bafed1b4d",
+      "sha256": "edeca4aa64aecb2d9721ce2389dc299194457d5285c70471fc2d71e139020ecf",
       "bytes": 1770,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:51:24.425681+00:00",
+      "generatedAt": "2026-12-02T19:00:55.384112+00:00",
       "status": "key_required"
     },
     "atelier-weekly.json": {
-      "sha256": "e03b56de84ae0fdde76065e3c7352f7c557c248bce450e3ecb00fe3994df521c",
-      "bytes": 10105,
+      "sha256": "46c8a39418062093edfcce5b879183552675b704876cde1277b10f4dd94a0d4b",
+      "bytes": 9660,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:51:24.371720+00:00",
+      "generatedAt": "2026-12-02T19:00:55.310796+00:00",
       "status": null
     },
     "sec-trends.json": {
-      "sha256": "ccd6fcf45f77fc5502d0882f226e02e5be4dcdd75391a6443df5d4717f9cc01d",
-      "bytes": 143342,
+      "sha256": "42d38ab54ad7ce81b42b1111744e5dfd31c68df18abc658c02f63e8fbd4d8d66",
+      "bytes": 143340,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:50:56.472512+00:00",
+      "generatedAt": "2026-12-02T19:00:34.580483+00:00",
       "status": "ok"
     },
     "data-health.json": {
-      "sha256": "a84315149d22865987e2254a6a42d4bbae25a2c56184541f400fef1a475d85f2",
+      "sha256": "f72595e2a256c0435f77bd0652b406a035418f4786f56d9f6753d202bbd1eea8",
       "bytes": 6979,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:51:24.463833+00:00",
+      "generatedAt": "2026-12-02T19:00:55.431984+00:00",
       "status": null
     },
     "weekly-research.json": {
-      "sha256": "b7f9eeef67c5c86fa72540f908032b15344350df02079bb7fc4fee75106b98b7",
-      "bytes": 187119,
+      "sha256": "4ea59b74756172e689595913307d61cf0a881ca6825134d18462b17636a1d47c",
+      "bytes": 144394,
       "asOf": null,
-      "generatedAt": "2026-12-02T05:24:44.273708Z",
+      "generatedAt": "2026-12-02T18:59:48.414552Z",
       "status": null
     },
     "official-financials.json": {
-      "sha256": "d6f1ace65d334cba8734c68011a5841d3e700cb25217bac37f58c71ea477694a",
+      "sha256": "8699ceaec300820f1af9107943c07f6436a17f38c643e3e5877ca1906a1c92d7",
       "bytes": 37762,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:50:29.018651+00:00",
+      "generatedAt": "2026-12-02T18:59:56.400267+00:00",
       "status": "ok"
     },
     "consumer-samples.json": {
-      "sha256": "ff6197ae58f3485dad90fcdae80ac881f491a5e0a259101924aa7e3b23acfb11",
+      "sha256": "a230044ac323b324e2ce4ff0e2166a297d987bd5cf3f85a19e2e0bc8baeb9e57",
       "bytes": 622,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:51:10.793918+00:00",
+      "generatedAt": "2026-12-02T19:00:49.304405+00:00",
       "status": "key_required"
     },
     "weekly-investment.json": {
-      "sha256": "841a86dea14e7588f9ed72c82a703eba804e9d9a923a1b9b5bae9c3058f43a1f",
-      "bytes": 16602,
+      "sha256": "e365fc44ac41c51bde6a6f92e068bd68970321f668ed64807526ebe30e1b50f8",
+      "bytes": 17104,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:51:24.339101+00:00",
+      "generatedAt": "2026-12-02T19:00:55.266306+00:00",
       "status": null
     },
     "weekly-content.json": {
-      "sha256": "dac2fbff8107ffd750a35672ded5a10380f9e746ac329f28e1b206107e03d132",
-      "bytes": 7830,
+      "sha256": "b1c504a4af7733a2900ce0da05c25a66b153e3976ddd036144b35a2e365b376c",
+      "bytes": 9030,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:51:24.158117+00:00",
+      "generatedAt": "2026-12-02T19:00:55.121072+00:00",
       "status": null
     },
     "biotech-financials.json": {
-      "sha256": "ce84e592f74bc68d0d14b733483495c9ec991d32e9a7f61292c0396ebc9c6f23",
+      "sha256": "04b059d27c9835b45c9e48604eba3e3712d558c17638b506d79e6f668f68b009",
       "bytes": 62647,
       "asOf": null,
-      "generatedAt": "2026-12-01T12:50:44.610194+00:00",
+      "generatedAt": "2026-12-02T19:00:20.984226+00:00",
       "status": "ok"
     }
   },
