@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:00:49.442281+00:00",
+  "generatedAt": "2026-12-03T22:42:38.715680+00:00",
   "source": "ClinicalTrials.gov API v2",
   "status": "ok",
   "assets": [
@@ -530,6 +530,36 @@
           "url": "https://clinicaltrials.gov/study/NCT03765918"
         },
         {
+          "nctId": "NCT05239728",
+          "title": "A Study of Belzutifan (MK-6482) Plus Pembrolizumab (MK-3475) Versus Placebo Plus Pembrolizumab in Participants With Clear Cell Renal Cell Carcinoma Post Nephrectomy (MK-6482-022)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "statusKr": "진행 중·모집 종료",
+          "phases": [
+            "PHASE3"
+          ],
+          "conditions": [
+            "Carcinoma, Renal Cell"
+          ],
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
+          "start": {
+            "date": "2022-03-15",
+            "type": "ACTUAL"
+          },
+          "primaryCompletion": {
+            "date": "2025-08-23",
+            "type": "ACTUAL"
+          },
+          "completion": {
+            "date": "2029-09-28",
+            "type": "ESTIMATED"
+          },
+          "lastUpdatePost": null,
+          "primaryMeasure": "Disease-Free Survival (DFS)",
+          "hasResultsPosted": false,
+          "url": "https://clinicaltrials.gov/study/NCT05239728"
+        },
+        {
           "nctId": "NCT04700124",
           "title": "Perioperative Enfortumab Vedotin (EV) Plus Pembrolizumab (MK-3475) Versus Neoadjuvant Chemotherapy for Cisplatin-Eligible Muscle Invasive Bladder Cancer (MIBC) (MK-3475-B15/ KEYNOTE-B15 / EV-304)",
           "status": "ACTIVE_NOT_RECRUITING",
@@ -560,103 +590,66 @@
           "url": "https://clinicaltrials.gov/study/NCT04700124"
         },
         {
-          "nctId": "NCT03995147",
-          "title": "Pembrolizumab in Combination With Chemotherapy for Patients With Untreated B Cell Lymphoma",
+          "nctId": "NCT04784247",
+          "title": "Lenvatinib and Pembrolizumab in People With Advanced Soft Tissue Sarcoma",
           "status": "ACTIVE_NOT_RECRUITING",
           "statusKr": "진행 중·모집 종료",
           "phases": [
             "PHASE2"
           ],
           "conditions": [
-            "B Cell Lymphoma",
-            "Lymphoma",
-            "Lymphoma, B-Cell",
-            "Diffuse Large B Cell Lymphoma",
-            "High-grade B-cell Lymphoma"
+            "Advanced Sarcoma"
           ],
-          "sponsor": "University of Chicago",
+          "sponsor": "Memorial Sloan Kettering Cancer Center",
           "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
           "start": {
-            "date": "2019-08-29",
+            "date": "2021-03-18",
             "type": "ACTUAL"
           },
           "primaryCompletion": {
-            "date": "2027-02-20",
-            "type": "ESTIMATED"
+            "date": "2026-05-01",
+            "type": "ACTUAL"
           },
           "completion": {
-            "date": "2027-02-20",
+            "date": "2027-03",
             "type": "ESTIMATED"
           },
           "lastUpdatePost": null,
-          "primaryMeasure": "Progression free survival (PFS) rate when combining pembrolizumab with R-CHOP",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT03995147"
+          "primaryMeasure": "Best Overall Response Rate",
+          "hasResultsPosted": true,
+          "url": "https://clinicaltrials.gov/study/NCT04784247"
         },
         {
-          "nctId": "NCT04956640",
-          "title": "Study of LY3537982 in Cancer Patients With a Specific Genetic Mutation (KRAS G12C)",
+          "nctId": "NCT05465954",
+          "title": "Efineptakin Alfa and Pembrolizumab for the Treatment of Recurrent Glioblastoma",
           "status": "ACTIVE_NOT_RECRUITING",
           "statusKr": "진행 중·모집 종료",
           "phases": [
-            "PHASE1",
             "PHASE2"
           ],
           "conditions": [
-            "Carcinoma, Non-Small-Cell Lung",
-            "Colorectal Neoplasms",
-            "Endometrial Neoplasms",
-            "Ovarian Neoplasms",
-            "Pancreatic Neoplasms"
+            "High Grade Astrocytic Tumor",
+            "Recurrent Glioblastoma, IDH-Wildtype",
+            "Recurrent Gliosarcoma"
           ],
-          "sponsor": "Eli Lilly and Company",
+          "sponsor": "Mayo Clinic",
           "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
           "start": {
-            "date": "2021-07-19",
+            "date": "2023-01-24",
             "type": "ACTUAL"
           },
           "primaryCompletion": {
-            "date": "2027-04",
-            "type": "ESTIMATED"
-          },
-          "completion": {
-            "date": "2027-04",
-            "type": "ESTIMATED"
-          },
-          "lastUpdatePost": null,
-          "primaryMeasure": "Phase 1a: To determine the recommended phase 2 dose (RP2D) of LY3537982 monotherapy",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT04956640"
-        },
-        {
-          "nctId": "NCT06170788",
-          "title": "Sacituzumab Tirumotecan (MK-2870) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Metastatic Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥ 5",
-          "status": "RECRUITING",
-          "statusKr": "모집 중",
-          "phases": [
-            "PHASE3"
-          ],
-          "conditions": [
-            "Non-small Cell Lung Cancer (NSCLC)"
-          ],
-          "sponsor": "Merck Sharp & Dohme LLC",
-          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
-          "start": {
-            "date": "2023-12-15",
+            "date": "2026-09-02",
             "type": "ACTUAL"
           },
-          "primaryCompletion": {
-            "date": "2028-01-25",
-            "type": "ESTIMATED"
-          },
           "completion": {
-            "date": "2030-05-27",
+            "date": "2031-09-02",
             "type": "ESTIMATED"
           },
           "lastUpdatePost": null,
-          "primaryMeasure": "Overall Survival (OS)",
+          "primaryMeasure": "Overall survival rate",
           "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT06170788"
+          "url": "https://clinicaltrials.gov/study/NCT05465954"
         }
       ],
       "status": "registered_trials_found",
@@ -1966,14 +1959,14 @@
   ],
   "errors": [],
   "verifiedTrialCards": 59,
-  "comparisonTo": "2026-12-01T12:51:10.900150+00:00",
-  "changeCount": 5,
+  "comparisonTo": "2026-12-02T19:00:49.442281+00:00",
+  "changeCount": 3,
   "changes": [
     {
       "ticker": "MRK",
       "asset": "pembrolizumab",
-      "nctId": "NCT03765918",
-      "url": "https://clinicaltrials.gov/study/NCT03765918",
+      "nctId": "NCT05239728",
+      "url": "https://clinicaltrials.gov/study/NCT05239728",
       "sourceLastUpdate": null,
       "type": "표본에서 새로 포착",
       "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
@@ -1981,8 +1974,8 @@
     {
       "ticker": "MRK",
       "asset": "pembrolizumab",
-      "nctId": "NCT04700124",
-      "url": "https://clinicaltrials.gov/study/NCT04700124",
+      "nctId": "NCT04784247",
+      "url": "https://clinicaltrials.gov/study/NCT04784247",
       "sourceLastUpdate": null,
       "type": "표본에서 새로 포착",
       "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
@@ -1990,26 +1983,8 @@
     {
       "ticker": "MRK",
       "asset": "pembrolizumab",
-      "nctId": "NCT03995147",
-      "url": "https://clinicaltrials.gov/study/NCT03995147",
-      "sourceLastUpdate": null,
-      "type": "표본에서 새로 포착",
-      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
-    },
-    {
-      "ticker": "MRK",
-      "asset": "pembrolizumab",
-      "nctId": "NCT04956640",
-      "url": "https://clinicaltrials.gov/study/NCT04956640",
-      "sourceLastUpdate": null,
-      "type": "표본에서 새로 포착",
-      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
-    },
-    {
-      "ticker": "REGN",
-      "asset": "dupilumab",
-      "nctId": "NCT06695897",
-      "url": "https://clinicaltrials.gov/study/NCT06695897",
+      "nctId": "NCT05465954",
+      "url": "https://clinicaltrials.gov/study/NCT05465954",
       "sourceLastUpdate": null,
       "type": "표본에서 새로 포착",
       "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T19:00:55.121072+00:00",
-  "periodStart": "2026-11-22",
-  "periodEnd": "2026-12-02",
+  "generatedAt": "2026-12-03T22:42:52.253587+00:00",
+  "periodStart": "2026-11-23",
+  "periodEnd": "2026-12-03",
   "summaryPolicy": "원문 공개 부분을 대조한 편집 요약 우선. 제목/주가 기사 의견만으로 업황 확정 금지. 검증한 RSS는 원제목 대신 요약·검증 지표로 표시.",
   "items": [],
   "reviewedExtra": [],
@@ -10,117 +10,123 @@
   "autoItems": [],
   "pending": [
     {
-      "id": "rss-9b1e8ef716d07d8",
-      "title": "First Look: Aerie opens immersive flagship in NYC — complete with café - Chain Store Age",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYUgyZ2I2WjByb1dqcHE3Ri14eFExRlhneDFPaGR6ZEZIemlUblliN2d0Yi0wYXo3V0NSenhzVlhVMmRaQU9Oand1dDMzYmlteUY2MklENDZNaDZubTFjY0I5NFJYQUR4MmF2RXZRa3ItdS0zajBxMks4N1NEXzNCSTNhdHRMdGJsZzhleTJR?oc=5",
-      "date": "2026-12-02",
-      "source": "Chain Store Age",
+      "id": "1f7f77a568379bc633",
+      "title": "Victoria’s Secret renews focus on international growth",
+      "url": "https://www.retaildive.com/news/victorias-secret-international-growth-q3-earnings/876279/",
+      "date": "2026-12-03",
+      "source": "Retail Dive",
+      "tickers": [
+        "VSXY"
+      ],
+      "status": "AI_API_KEY_미설정",
+      "reason": "본문 자동 요약 전"
+    },
+    {
+      "id": "a1f7052df9ce9711d6",
+      "title": "Victoria’s Secret & Co. will shut down Adore Me next year",
+      "url": "https://www.retaildive.com/news/victorias-secret-shuts-down-adore-me/876246/",
+      "date": "2026-12-03",
+      "source": "Retail Dive",
+      "tickers": [
+        "VSXY"
+      ],
+      "status": "AI_API_KEY_미설정",
+      "reason": "본문 자동 요약 전"
+    },
+    {
+      "id": "rss-f3a8cb3d1444719",
+      "title": "Exclusive: NFL names Ulta Beauty its first official beauty retail partner - Axios",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KLUVfbGNISXVLSnVkTGdCSDBJX0F1T3FWTzI1Wi05NV9FaTZoYlEwVnEtNUxzQ3hSVXV2OGc3QnBuVHFPUTlHT05aQlFRc2dYSGJfcXpST2QwODBVQ09abVcxNFBJT2ZtMmlUQg?oc=5",
+      "date": "2026-12-03",
+      "source": "Axios",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-41e07c731e1bb3b",
-      "title": "5 Consumer Discretionary Stocks to Buy Despite the Sector's Headwinds - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeEYwV2MwYjNoYXIzdVZaOWZYdmc5Mk5tWk04WmxnZFdUWHR5VHJIZ0wyZGVubndWeUlYdElpZEplTWowLVJxeFl1azQ4aW44TjktdFJLZnJlMzNoaF9nV0daN0VBTExFdDNsUk5uYmk4d210elJraDRLYVZoamdCcGxQYVpvbzVoemVUZ1MwZ3BTNmx2MnVMOXdmc0VpOHJrYUkxaVlWZE5qVTlfZDNDUmdBTW9JaExJWEw2blo4ZXk2MVNrb0ItOTlGdUlRSnVtU1gxV0VwRXhlMXBaYk85RlNIYVVZaDA?oc=5",
-      "date": "2026-12-02",
-      "source": "The Globe and Mail",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-073a3a3b582b680",
-      "title": "Cava opens first Nevada restaurant - Chain Store Age",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xZkdwVkJfVlVaRlVaempWQ21NbzZlTlZndGhjOUFLSnZhaDNtVXdodU90ZGFHbXFDd1VrUGNnQ2M2Zmc5TzRWMmtldXVMWTVFMmRGV00yLWJuQkRaTUdPMVl6NUk2dzRuYldSYw?oc=5",
-      "date": "2026-12-02",
-      "source": "Chain Store Age",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-8d05bccb84e748f",
-      "title": "Chipotle Mexican Grill vs. McDonald's: Which Stock Is a Better Buy? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSktrMklUVzJtZW13QkQyZWVlTEthVEdFTENkZ2Z0TU1Ob2N1YUpINTcwZjdRVWliTGRMVWpQczh6UWdlQ1ZTd3VlTHBqNlZHU3FicE9qaHRvTG1mcEdWakNQaFRtTWhIWHhMSEotNWVzRE1oRHphMDYwdjRzSXNIazhESWthdEVEaE02WHBfdGVocDhFdmJadHkyXzlxM3J4VThBMjk4M1NDTjZRRGYwRWV4YlhnV1pM?oc=5",
-      "date": "2026-12-02",
-      "source": "The Motley Fool",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-2c4ea46ee68b0cf",
-      "title": "Capri's Transformation Initiatives Center on Efficiency & Technology - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0stbzVtZm1GVnQyOG45RjJhTmlSSXItaGJBOFZJMExVRWZ3M1lHWlgzM0c3RHZuTnoxSE9fdUM4SVB1V0xpcXVMSFdVLW5qMzI3WG5iSnUxTnJMQkpWVWVVQ2VYVUQ3anpPS1ZXNHNMZWt1WU82eWYxdWRvbV91MXBIa0U5aVRiQ25VUG5leUdvTUZsVVlaNDFmYjRhODFmT3BvQnA5U1dhcVFvcnhXRWtKdG44Vi1kR0Q4S1lPZw?oc=5",
-      "date": "2026-12-02",
-      "source": "TradingView",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-a6f9aa44bb31d84",
-      "title": "| American Eagle holiday test: Aerie sales soar as core brand lags - Fibre2Fashion",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdUFkd19qUTgxcEdjRDdfMzQtWGN0MnhuVXFYN0VsU01vZHZzT085Q3d3SW42NHhKdk8wX1FqODVwMG9yeTF0T0ZGZnF3QWVXdXlPc1JEWmN1NExJbkJ0aXh6NVg5OHVkWDNpMk1RNWJEV1puYkZrdFpMRUtPYkVHQmJyRWNKUEZpb3YxcnJ5eGFKV1VkZDVDdnhWQ0VZQ3N5em9HMlhEaWxHTDBBX0xqSEpseGtnVlNOYjVZWkRJY3VQaDBfbWQzQVVQZzBuZU5QQUFDa1RWRHNsS05nNWxjRlNMRlBjRS1ON2dRYzctWUJQRk5iSEFCNkVMMA?oc=5",
-      "date": "2026-12-02",
-      "source": "Fibre2Fashion",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-51bd704a157f848",
-      "title": "Ionis Pharmaceuticals Is Down 64% Even Though Sales Rose - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb1pNcDhLSEJQWHZOOVdDVWRfbU1yenZTZXRnM3ktTUJqMTNaWk9aRmk0ZDA1QWppMGxKRHhPa3JEV3gtUnljWWM1WElPTFc3V1VCS2k3bzlVX2Y1ak05a1VsS3pXczhOMXktVE90Ynp1eTBWM25GZnhpSjFKMDhoMlFPN21jTU51S3dvNjdGa21iUk05MnFXU1BQNVJJVWFsa2RDYVpFX2dZZE94VWVFdWx5WFFsTjNsOGdhM0V4aEtoM2VjUkZVWlk5d0d4RUh1M0w3dTNFeGQ5MkRMQTgxLVlBNThSclhxZVHSAeoBQVVfeXFMT29aTXA4S0hCUFh2TjlXQ1VkX21Ncnp2U2V0ZzN5LU1CajEzWlpPWkZpNGQwNUFqaTBsSkR4T2tyRFd4LVJ5Y1ljNVhJT0xXN1dVQktpN285VV9mNWpNOWtVbEt6V3M4TjF5LVRPdGJ6dXkwVjNuRmZ4aUoxSjA4aDJRTzdtY01OdUt3bzY3RmttYlJNOTJxV1NQUDVSSVVhbGtkQ2FaRV9nWWRPeFVlRXVseVhRbE4zbDhnYTNFeGhLaDNlY1JGVVpZOXdHeEVIdTNMN3UzRXhkOTJETEE4MS1ZQTU4UnJYcWVR?oc=5",
-      "date": "2026-12-02",
-      "source": "Simply Wall St",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-2a482b37e45dcc0",
-      "title": "Why Gilead Sciences Rose Even Though Profit Fell - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbUt2UzVqcFpMZURfMFY4cGE2b3J3VXdiaDdUMlFRNkw2eFY3TDhOTTNfZEdWNHJ6QnJrY2IyLWFNa0dUa1VhSjF6YUtLTEE5ejVocmd4Qm41aGczZVJUWDZ1VzJMeTRsRFZPYS1COTJodG5XZEkyMHJicnduUFZ2enROY2I0RG5QenNJNDJJYlJNZTNhRzBvRUNXb2stSHFFcG5hdk1oRXRJVFhINTNiRGZsWHFsbmFZU0RPN0R1MG1ZSEJQV1kza0JJa08wekYtTUJV0gHYAUFVX3lxTE9DZFRLOTBoYlh2NDRMODQ4LVlidDZvQVQ1ZTU5R2tnbEI2dHJldUtQZHlMcDlpVEF0a1RRSWIxN2RpUDBlMzM2Z2hFbWh1NE0yWGJLbUt3TFlWYU9WRmFPOW1KNXpQWmlUalpYVjdxS0Q4RXM0MGQxVjVTbDFwVEJVNl9yWGVQcTc1UE1KeHNabVVidGFWNjR2TXB3bXdlejlDRkRTUUFvZGZ0QS0wTmQ2NTRFVmtLX0Z6UGZKazI4ckQzdFF5dF9KSmt4dTk1TEQ4OUJqNUl6bQ?oc=5",
-      "date": "2026-12-02",
-      "source": "Simply Wall St",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-a1535f7da3fbfcc",
-      "title": "Merck (MRK) Builds New Drug Revenue Ahead of Keytruda’s Patent Cliff - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLU1uYmEzMVdTV0UtUkJ0Q01aUE9VRGdfVng1cWZURGpZMDcxWGtSZmM4RnFZZ1NFTXRNWEFieEgtQjZwTW44Vzk2dk5YYU5NVGhXQVFBTWwtNVc2NnE0cGRYSGtvWnQtaUxsWHlmU204SlYzYl9qc3k0RW1lRW9QYklIQVNBUXNFVDVOT0hROU1TOXYz?oc=5",
-      "date": "2026-12-02",
+      "id": "rss-ba3493a0440353d",
+      "title": "Ulta Beauty Named First Official Beauty Retail Partner of the NFL - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWZGeHNyYlhjSFdhbXRRdS1jejl3b0NwYjJ1RzV2a0FacS01Tnc4THBRWlU3c0VzWHJCaWF1M2RhVkVkSnp3ekJCa2htTVV3aWZncDQ2ajdzamVHV3NTWFNjVlBicXdmdXFvNGFKd1dBaFZOaFZBYlZYOE5UZ3MxYUZoZnRrLVBhTFg0bFYybzlQbFNzMV9iZk8ySXFtNFM1VkE?oc=5",
+      "date": "2026-12-03",
       "source": "Yahoo Finance",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-f8477886f163896",
-      "title": "Learn Why The Bull Case For Alnylam Pharmaceuticals (ALNY) Could Change Following FDA Approval - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMF9Hc05lMWhQOW1CQ3hrZGxIdmE0LU8xdjdBOXBweWtUUDBaYThPN3RnMl9rdkx4ZUdkZ1VabWtQQzMtNkIxcU53SVU2N2ZIVS1KRkhYMURkOElCaWJHZ0JuWFdoc3lENGtaY2dzdXZjbUYxeWc1bkRkTTFLaVBNNEVKNklVYk1JRVFhTjl6VHNuWVlwYVljNDMtcXA4YWFjYW9SMVpTbW5xY29yOWNlbVNVT09oTUVRbWY5R0hZR0xUR2tBRUpZRG8yMElBY19IYldJRUFDNTZfQzZTN3FISUdBTXczTU5JS1lMWUVB0gHzAUFVX3lxTE14UmgzeWk5WVU1MWlsQWREZnpER3JkbkFoZklUZ1Jyc2xhVjg5UlF2dlhjRlJNYlNVZ3pucWpDeXlMUFZ4djcxTlFCaGdZa1ZIREV1d0xjMWRtMGZteUpfdVVGZXByRC1CZFpaODN1b2twLXhKbXdwaVdzbWhzcERCampMdmFBcXloSWRNTHdPMlJUREI2WHIwUFZHQy1xa0piSU5BV25FT2NCWUEtbzBBSzBkU3JvYmZZMkRjVEpGbFdQYmFpaHRGeGoteDdmTFpkYmRhR2x4cDF3eG52QmFzbVpHZEYteGNPam1QZUxfaWZOQQ?oc=5",
-      "date": "2026-12-02",
-      "source": "Simply Wall St",
+      "id": "rss-30b5a9ebdea6c0d",
+      "title": "Sarepta Therapeutics (NDQ:SRPT): Can This Company That Survived A Near-Death Experience Build A New Era Where It Thrives? - Stocks Down Under",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mOFk5c211Z2NBelFIeTgzNkY5NFo1UDU2Z19ISXB6Y0d2VEZsYjFadWdmS1JuWllHMlB4d1l3SWpyU25DVld6MDJjdThPQ0Z2bUM5WFliUi1IRzhRLVp1ZGNGSmNmWDNDbS1ad0NWMk12WDNwd2RfbG1nQ0h3VUE?oc=5",
+      "date": "2026-12-03",
+      "source": "Stocks Down Under",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-2c065a03a75b2ab",
-      "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease - BioPharma Dive",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcUtja3RfSUhYaXNPS2d1RnpOdU9SQ0pZNjBKanNNOXJhYVZDcmdNcEhiSGFQUkFUMS16THYtd2R4U1NGOXlINFg2cHgtTzR2VDVCanNVODRjd2ZCMjRMWFZCWmN1RmJ6UUdvWWp0Y0h2VXhDaHdIS05fMGc0RXptQ1JGUFZ5MC1qQ25SeFRRRzd0c2pwMFE?oc=5",
-      "date": "2026-12-01",
-      "source": "BioPharma Dive",
+      "id": "rss-a5a31a3d932f593",
+      "title": "Levi’s CEO Confirms Saint Laurent Denim Collaboration - LAmag",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXNqT19Jc2dsYkNDSWhNVDBiZnVEZ1c1SkhYTW13MlEwQVhxT20wSWJfbzA3VndlTVloTXd2NXZxQjJlOG5Bb2ZTRHlMWXZJV0tqVndxdWFFbWhGOUctRG1GMnlDQXdjZ0tnNDdweDVlODdBcERCaVVnR2RqSnVqang0UmxaUQ?oc=5",
+      "date": "2026-12-03",
+      "source": "LAmag",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-e204898423b8d1b",
-      "title": "라면 밖으로 넓히는 삼양식품… 병아리콩 ‘칙키피’로 웰니스 공략 - 이코노미톡뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wQlR3NGcyekd3dnVpSXNtZURBZTNhRkRreUZpdDMzMmxMRmxjbnllalZsV0dXczViRHFtcUo5YndtOWFnUkxCYmNCMTE4N3VrSmMxZWdaNndlNHlETFcwUkpVOGQwWDkyUXZJUVBn?oc=5",
-      "date": "2026-12-01",
-      "source": "이코노미톡뉴스",
+      "id": "rss-46cade4b54a62f3",
+      "title": "PVH CEO Stefan Larsson Touts ‘Consumer Flywheel,’ But Adopts a ‘Humble’ Sales Outlook - WWD",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa05ZU3FFQUJMdXdWSWlyTHZGZXFyMlBza195YnhVVmhWY0ZyYnU4VVJCdkhpSXdMMTVQdmhjRVJhS2t1MHY4bXE3cjBmYzRsZ3Y3aUg4OGFWUDh6d2ZPMTdKRUo3SHBWU2V4QjJTNHdDaDRoa2lqYld1cmN5ZGJpUkJrZXZoZ1dDSHFfNzF1alU3Q0FRUTJ5eUhOTmpHbVFjSHc?oc=5",
+      "date": "2026-12-03",
+      "source": "WWD",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-d8a2b664a396c8c",
+      "title": "How Eli Lilly Stacks Up Against Johnson & Johnson, And Merck & Co, And The Rest Of The Pharmaceuticals Se - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOEk4N1VoRkNzMTFQSFd2bEZ3UGRZQ3NDU1pYYzBfWmxlVjBKQlRVVzM5bHZHVl9iYml6TDh5SXhyQVlkOTJLMjd3V0pEdWRiYVY1aW5vLTFsNFIzYkhscUJlUERtcGhQTFcyd2dIYjBqVE9LakZ6TThJZVNLaUJTeXBlVXdBLW1vTzA5TFI2UWc0SVNmM21veVp0aDkwaHBXUk5xOHVIMDY2NUo1VDEydWZwemZPVmU4MDRhM0JOV1d3MnZqWFppaklZaUlvMnBaSGZTT09PZ2xqR3lGLWx5RUhB?oc=5",
+      "date": "2026-12-03",
+      "source": "Benzinga",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-debf767cfd13547",
+      "title": "Caleres Cuts FY Outlook on Famous Footwear Weakness - SGB Media Online",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WOXgxcllJVEZ0dUw4Wl9qSEtrOFpzUUllTXVYRHJlUnRiVDdQM1BURmJRVXZrckVqcWJOSVRpVmtkOVotUXRYbk5mdUppcW9mYlVja2pmOTR5M2N2NnFHaEhtRHRCX1R0RTlFNFhxMGJTYkdNbWwzV0JNcUtpWVU?oc=5",
+      "date": "2026-12-03",
+      "source": "SGB Media Online",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-e29015a33556127",
+      "title": "Victoria’s Secret to Wind Down Plus-Size Business Adore Me - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUJoQzVDTnk2QW8xNEhRUDdjalctYlk1Z0x5bXZnUXBNcVRJLXdCeEdLOFQ1WXo0Tng3SnVtdWpxYkV6WkxyM2lKWVpUV3hMMTNZUzVidEh3YlRNbGV4UEY0MF9fXy0zZXhLRkgxYVd4NktlakQ2QmE4Qm5RSE8xb2lCczl3d2dQSnFhQmp5RGk4RUtiakhmLUNsRW9KRVJ0T0pWa3RBOVB6UzRLOTM1UkF3?oc=5",
+      "date": "2026-12-03",
+      "source": "Bloomberg.com",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-fba73f305f95be7",
+      "title": "Can Old Navy's Strategic Reset Revive GAP's Growth Momentum? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcmNTVjZidUktUkhQQXpJV281SEVaRVd3RTdsUm5mSUlnNFJIcHc1YzlGUXBqOUhfeklhMXJHRFZESmJ2UUNlaXpvOUlxWmtaMXlJV0hHTXU5SnRmdTUxZzVpckZLa2tENFk2bjd4ZTNMaENyV2xOY1ZRdVBrSFdDSFVVNFJ0VUdNTTlfS0tHMG0zenJ6djlNR3FOeGNaLU1xQ2VTQ3Bud2JYZDNaR1BVTDNSeVUtQQ?oc=5",
+      "date": "2026-12-03",
+      "source": "TradingView",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-e77a9c1e6418068",
+      "title": "PVH Q3 Revenues Dip 1%, Still Beating Expectations - Vogue",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORU82UkR5WXppa3lHNWNxNXlvYng3NEFRaDZ5cFNjVndjNkdiQkpyemtkMlFJUDdNVXUxbVcyQlp0eVJBcUlVWnYzbFVTNzRwQ253bnRTR2RQYkxPT3oyQ0J4aVJtcDQzMXlicmlVTFdMTFVWdUZRdGQ4NThEcE5aTFlENTE?oc=5",
+      "date": "2026-12-03",
+      "source": "Vogue",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     }
   ],
-  "pendingCount": 158,
+  "pendingCount": 155,
   "sourceErrors": [],
-  "sourcesChecked": 0,
+  "sourcesChecked": 2,
   "aiStatus": "key_required",
   "editorialUpdatedAt": "2026-11-05"
 }
