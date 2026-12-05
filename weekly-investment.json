@@ -2,11 +2,20 @@
   "highlights": [
     {
       "tier": "공식 공시",
-      "ticker": "VSXY",
-      "date": "2026-12-03",
-      "title": "SEC 10-Q 매출 USD 1.64B / 전년 대비 +11.2%",
-      "context": "PINK 성장·정가 판매 · GAAP 법인 단위; 브랜드별 지표 별도 확인",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000030/vsco-20261031.htm",
+      "ticker": "ANF",
+      "date": "2026-12-04",
+      "title": "SEC 10-Q 매출 USD 1.44B / 전년 대비 +11.2%",
+      "context": "Hollister 동일매장매출·영업이익률 · GAAP 법인 단위; 브랜드별 지표 별도 확인",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+      "note": "공식 공시 사실, 세부 원문 확인 필요"
+    },
+    {
+      "tier": "공식 공시",
+      "ticker": "AEO",
+      "date": "2026-12-04",
+      "title": "SEC 10-Q 매출 USD 1.43B / 전년 대비 +5.0%",
+      "context": "Aerie 성장·연결 영업이익률 · GAAP 법인 단위; 브랜드별 지표 별도 확인",
+      "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm",
       "note": "공식 공시 사실, 세부 원문 확인 필요"
     },
     {
@@ -17,23 +26,14 @@
       "context": "Calvin Klein·Tommy 매출 · 공식 IR 교차 검증 전",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORU82UkR5WXppa3lHNWNxNXlvYng3NEFRaDZ5cFNjVndjNkdiQkpyemtkMlFJUDdNVXUxbVcyQlp0eVJBcUlVWnYzbFVTNzRwQ253bnRTR2RQYkxPT3oyQ0J4aVJtcDQzMXlicmlVTFdMTFVWdUZRdGQ4NThEcE5aTFlENTE?oc=5",
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
-    },
-    {
-      "tier": "기사 제목·미검증",
-      "ticker": "RL",
-      "date": "2026-12-03",
-      "title": "Can Slow and Steady Win the Race for Macy’s? - The Business of Fashion",
-      "context": "평균 판매단가·아시아 수요 · 공식 IR 교차 검증 전",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDJsMjAtTlpyVUswVGlHM0p2N1FUZ0hiQndnNFJYRVhUWkZ5MEV0eWljemU2empkUWl5NDA2b3Bqd09JR05ndk94ZkRaZjNjSldiQzU2UTFFYUs2VmRETVJrbDd2NUxkelM4UFNFLW12eFBXV0k5OTEzY213Mm1HYXRTVQ?oc=5",
-      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     }
   ],
-  "generatedAt": "2026-12-04T11:56:50.832839+00:00",
-  "periodStart": "2026-11-27",
-  "periodEnd": "2026-12-04",
+  "generatedAt": "2026-12-05T05:02:58.514577+00:00",
+  "periodStart": "2026-11-28",
+  "periodEnd": "2026-12-05",
   "classification": "공식 재무 사실 + 미검증 기사 제목/댓글 표본 + 투자 검증 질문",
   "summaryCounts": {
-    "newSECReports": 1,
+    "newSECReports": 4,
     "unverifiedHeadlines": 160,
     "commentVideosSampled": 0,
     "commentSamples": 0,
@@ -42,6 +42,71 @@
   "secStatus": "ok",
   "consumerStatus": "key_required",
   "companies": [
+    {
+      "ticker": "ANF",
+      "officialStatus": "quarter_verified",
+      "officialText": "SEC 10-Q 매출 USD 1.44B / 전년 대비 +11.2%",
+      "officialPeriod": "2026-08-02~2026-10-31",
+      "officialSource": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+      "latestReport": {
+        "form": "10-Q",
+        "filed": "2026-12-04",
+        "reportEnd": "2026-10-31",
+        "accession": "0001018840-26-000058",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm"
+      },
+      "newsTitleCount": 2,
+      "nextCheck": "Hollister 동일매장매출·영업이익률",
+      "riskToTest": "핵심 브랜드 성장 둔화",
+      "headline": {
+        "title": "Get up to 65% off during Abercrombie & Fitch’s Black Friday sale with this stackable promo code - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWt6RVlTMFdzb3FTWWMwUmVnRUdteWhkd19zeVhLVTQya2tJdG5jd040bktUSi10SUE3ei1LT19GdUt2V2JwRjdzdmpBOGRzdDlKSWZSekR1MmVlZm9fSWNMLTdURU9hM2pmOXVMT0l6bWdxZWpESXpwR0tTX0FWSV9NTFo2blpNYXBURVF1cXBHZkRvUVZLT1lVZUJhUQ?oc=5",
+        "date": "2026-11-30"
+      },
+      "consumerSampleCount": 0
+    },
+    {
+      "ticker": "AEO",
+      "officialStatus": "quarter_verified",
+      "officialText": "SEC 10-Q 매출 USD 1.43B / 전년 대비 +5.0%",
+      "officialPeriod": "2026-08-02~2026-10-31",
+      "officialSource": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm",
+      "latestReport": {
+        "form": "10-Q",
+        "filed": "2026-12-04",
+        "reportEnd": "2026-10-31",
+        "accession": "0001193125-26-488505",
+        "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm"
+      },
+      "newsTitleCount": 0,
+      "nextCheck": "Aerie 성장·연결 영업이익률",
+      "riskToTest": "성장 브랜드의 이익 기여 미흡",
+      "headline": null,
+      "consumerSampleCount": 0
+    },
+    {
+      "ticker": "PVH",
+      "officialStatus": "quarter_verified",
+      "officialText": "SEC 10-Q 매출 USD 2.27B / 전년 대비 -1.0%",
+      "officialPeriod": "2026-08-03~2026-11-01",
+      "officialSource": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm",
+      "latestReport": {
+        "form": "10-Q",
+        "filed": "2026-12-04",
+        "reportEnd": "2026-11-01",
+        "accession": "0000078239-26-000069",
+        "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm"
+      },
+      "newsTitleCount": 2,
+      "nextCheck": "Calvin Klein·Tommy 매출",
+      "riskToTest": "핵심 브랜드 매출 부진",
+      "headline": {
+        "title": "Calvin Klein names Cliff Alexander vice president of North America marketing - Fashion United",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMlQybldDbXBvb0FQeVJvajVIT1MzeDVHUmxNdEZVR1otMFl2Mjl1eEZqNFVEZURWcHhjanI4WE0xWGtUVzNLS2FMSm1tVzdsTEgyTFRPVGszb2E5eXUycVVfbkY1S3VhSEhNX29EQkZIUFdKal9WSWZZUm1RMEJTLTNqcjMteE1ZekpYdlRCam9SaWxpUUZjdERDUk1RM25RN0ZTOEZlTkp0azFrS3NGQzhGNW90LXRZWkNIUGRIeFJ6MFl6cng0?oc=5",
+        "date": "2026-12-04"
+      },
+      "consumerSampleCount": 0
+    },
     {
       "ticker": "VSXY",
       "officialStatus": "quarter_verified",
@@ -59,8 +124,8 @@
       "nextCheck": "PINK 성장·정가 판매",
       "riskToTest": "회복 기대 대비 판촉 확대",
       "headline": {
-        "title": "Why Victoria's Secret Stock Crashed Today - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9adVhqb2o3cjV1S0ozUURPLXRjaVJlcDIwV3JFTUM1ZGFLYzdFcEgxRTR3aV9XVExLd1BCNU52RFBHQ3ZLT203Y0ZIZ1FHU0lPeURDbUhoVjg5RFlmTWpIZ3F5MjhVNllVb0FOTUhoWjFLQmowUWtST3p0Yi0?oc=5",
+        "title": "Victoria’s Secret to Wind Down Plus-Size Business Adore Me - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUJoQzVDTnk2QW8xNEhRUDdjalctYlk1Z0x5bXZnUXBNcVRJLXdCeEdLOFQ1WXo0Tng3SnVtdWpxYkV6WkxyM2lKWVpUV3hMMTNZUzVidEh3YlRNbGV4UEY0MF9fXy0zZXhLRkgxYVd4NktlakQ2QmE4Qm5RSE8xb2lCczl3d2dQSnFhQmp5RGk4RUtiakhmLUNsRW9KRVJ0T0pWa3RBOVB6UzRLOTM1UkF3?oc=5",
         "date": "2026-12-03"
       },
       "consumerSampleCount": 0
@@ -124,7 +189,7 @@
         "accession": "0001628280-26-075650",
         "url": "https://www.sec.gov/Archives/edgar/data/39911/000162828026075650/gap-20261031.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 1,
       "nextCheck": "Old Navy 동일매장매출·Athleta",
       "riskToTest": "최대 브랜드 부진과 할인 확대",
       "headline": {
@@ -147,14 +212,10 @@
         "accession": "0001193125-26-386468",
         "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526386468/urbn-20260731.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 0,
       "nextCheck": "Free People 동일매장매출·Nuuly 마진",
       "riskToTest": "재고·물류 투자와 FCF 부담",
-      "headline": {
-        "title": "Urban Outfitters: Turnaround Has Paid, Shares Outperformed (NASDAQ:URBN) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hMcjU5eGpURkYxQTlGNnFhT0xBRktlZEN4d0RqX3Mwc0tPY2g5RXpUT0dMNmZhckNRUHlvczZ0bml6Q0FrX2tTejIwZXB6bTFBZ19fU3ZhMGVnVFF0V19xWkZuYXBUWDdqS19rY0k0a3NiMXRfaVF0WGQweWJkbHNxak5UTnY0Ty0zR1Z5V1djZExVRmVTeE85OGo?oc=5",
-        "date": "2026-11-27"
-      },
+      "headline": null,
       "consumerSampleCount": 0
     },
     {
@@ -170,7 +231,7 @@
         "accession": "0000094845-26-000047",
         "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000047/lvis-20260830.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 1,
       "nextCheck": "미국 직접판매 동일매장매출·재고",
       "riskToTest": "미국 직접판매 성장 정체",
       "headline": {
@@ -227,75 +288,6 @@
       "consumerSampleCount": 0
     },
     {
-      "ticker": "ANF",
-      "officialStatus": "quarter_verified",
-      "officialText": "SEC 10-Q 매출 USD 1.27B / 전년 대비 +4.8%",
-      "officialPeriod": "2026-05-03~2026-08-01",
-      "officialSource": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-      "latestReport": {
-        "form": "10-Q",
-        "filed": "2026-09-04",
-        "reportEnd": "2026-08-01",
-        "accession": "0001018840-26-000047",
-        "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm"
-      },
-      "newsTitleCount": 2,
-      "nextCheck": "Hollister 동일매장매출·영업이익률",
-      "riskToTest": "핵심 브랜드 성장 둔화",
-      "headline": {
-        "title": "Get up to 65% off during Abercrombie & Fitch’s Black Friday sale with this stackable promo code - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWt6RVlTMFdzb3FTWWMwUmVnRUdteWhkd19zeVhLVTQya2tJdG5jd040bktUSi10SUE3ei1LT19GdUt2V2JwRjdzdmpBOGRzdDlKSWZSekR1MmVlZm9fSWNMLTdURU9hM2pmOXVMT0l6bWdxZWpESXpwR0tTX0FWSV9NTFo2blpNYXBURVF1cXBHZkRvUVZLT1lVZUJhUQ?oc=5",
-        "date": "2026-11-30"
-      },
-      "consumerSampleCount": 0
-    },
-    {
-      "ticker": "AEO",
-      "officialStatus": "quarter_verified",
-      "officialText": "SEC 10-Q 매출 USD 1.38B / 전년 대비 +7.5%",
-      "officialPeriod": "2026-05-03~2026-08-01",
-      "officialSource": "https://www.sec.gov/Archives/edgar/data/919012/000119312526387856/aeo-20260801.htm",
-      "latestReport": {
-        "form": "10-Q",
-        "filed": "2026-09-10",
-        "reportEnd": "2026-08-01",
-        "accession": "0001193125-26-387856",
-        "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526387856/aeo-20260801.htm"
-      },
-      "newsTitleCount": 2,
-      "nextCheck": "Aerie 성장·연결 영업이익률",
-      "riskToTest": "성장 브랜드의 이익 기여 미흡",
-      "headline": {
-        "title": "American Eagle Outfitters (NYSE:AEO) Undervalued Growth Stock: Third Quarter Revenue, Aerie Growth and Fourth Quarter Outlook - kalkine.com",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTVlwNmVmT2N6enk2YnFXX1NSa051dE92RTh3TU9LLUJDYzJ6VTFXckd3X09JdnpOTkRETVhYX0RfWERFd2xfWUZpU29hZGk4WUhSUEJndTU4Zk56dDdTVXZBRS1fVXY2WnhuQWFLRFVtekQ4b19ZNlFBTkUtbUttZTNwN0RoRER6UHlrR3h3cWNpVWV0Q1hMUzBHWjRzTk01ZkxoMXJ3TU84dkNDUm5vVzRpMmNOWGdZN3d5TE1lMnlTcXlOY2dHZHZZdTFfZ2s1SkxXbXdCVDZlaGhHa3dacUpGeTlmMHc?oc=5",
-        "date": "2026-12-03"
-      },
-      "consumerSampleCount": 0
-    },
-    {
-      "ticker": "PVH",
-      "officialStatus": "quarter_verified",
-      "officialText": "SEC 10-Q 매출 USD 2.10B / 전년 대비 -3.2%",
-      "officialPeriod": "2026-05-04~2026-08-02",
-      "officialSource": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000056/pvh-20260802.htm",
-      "latestReport": {
-        "form": "10-Q",
-        "filed": "2026-09-02",
-        "reportEnd": "2026-08-02",
-        "accession": "0000078239-26-000056",
-        "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000056/pvh-20260802.htm"
-      },
-      "newsTitleCount": 2,
-      "nextCheck": "Calvin Klein·Tommy 매출",
-      "riskToTest": "핵심 브랜드 매출 부진",
-      "headline": {
-        "title": "Calvin Klein names Cliff Alexander vice president of North America marketing - Fashion United",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMlQybldDbXBvb0FQeVJvajVIT1MzeDVHUmxNdEZVR1otMFl2Mjl1eEZqNFVEZURWcHhjanI4WE0xWGtUVzNLS2FMSm1tVzdsTEgyTFRPVGszb2E5eXUycVVfbkY1S3VhSEhNX29EQkZIUFdKal9WSWZZUm1RMEJTLTNqcjMteE1ZekpYdlRCam9SaWxpUUZjdERDUk1RM25RN0ZTOEZlTkp0azFrS3NGQzhGNW90LXRZWkNIUGRIeFJ6MFl6cng0?oc=5",
-        "date": "2026-12-04"
-      },
-      "consumerSampleCount": 0
-    },
-    {
       "ticker": "CAL",
       "officialStatus": "quarter_verified",
       "officialText": "SEC 10-Q 매출 USD 695.5M / 전년 대비 +5.6%",
@@ -308,18 +300,32 @@
         "accession": "0000014707-26-000144",
         "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000144/cal-20260801x10q.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 0,
       "nextCheck": "Famous Footwear 동일매장매출",
       "riskToTest": "매장 부진과 차입 부담",
-      "headline": {
-        "title": "Caleres Cuts FY Outlook on Famous Footwear Weakness - SGB Media Online",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WOXgxcllJVEZ0dUw4Wl9qSEtrOFpzUUllTXVYRHJlUnRiVDdQM1BURmJRVXZrckVqcWJOSVRpVmtkOVotUXRYbk5mdUppcW9mYlVja2pmOTR5M2N2NnFHaEhtRHRCX1R0RTlFNFhxMGJTYkdNbWwzV0JNcUtpWVU?oc=5",
-        "date": "2026-12-03"
-      },
+      "headline": null,
       "consumerSampleCount": 0
     }
   ],
   "latestSEC": [
+    {
+      "ticker": "PVH",
+      "form": "10-Q",
+      "filed": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm"
+    },
+    {
+      "ticker": "ANF",
+      "form": "10-Q",
+      "filed": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm"
+    },
+    {
+      "ticker": "AEO",
+      "form": "10-Q",
+      "filed": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm"
+    },
     {
       "ticker": "VSXY",
       "form": "10-Q",
