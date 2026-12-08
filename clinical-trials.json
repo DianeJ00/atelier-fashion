@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:00:53.218318+00:00",
+  "generatedAt": "2026-12-08T08:55:57.868267+00:00",
   "source": "ClinicalTrials.gov API v2",
   "status": "ok",
   "assets": [
@@ -8,7 +8,7 @@
       "asset": "tirzepatide",
       "disease": "비만·대사",
       "modality": "GIP·GLP-1",
-      "verifiedTrialCountInSearchWindow": 72,
+      "verifiedTrialCountInSearchWindow": 73,
       "trials": [
         {
           "nctId": "NCT05433584",
@@ -497,38 +497,8 @@
       "asset": "pembrolizumab",
       "disease": "항암",
       "modality": "면역관문 치료",
-      "verifiedTrialCountInSearchWindow": 19,
+      "verifiedTrialCountInSearchWindow": 20,
       "trials": [
-        {
-          "nctId": "NCT03765918",
-          "title": "Study of Pembrolizumab Given Prior to Surgery and in Combination With Radiotherapy Given Post-surgery for Advanced Head and Neck Squamous Cell Carcinoma (MK-3475-689)",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "statusKr": "진행 중·모집 종료",
-          "phases": [
-            "PHASE3"
-          ],
-          "conditions": [
-            "Head and Neck Neoplasms"
-          ],
-          "sponsor": "Merck Sharp & Dohme LLC",
-          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
-          "start": {
-            "date": "2018-12-17",
-            "type": "ACTUAL"
-          },
-          "primaryCompletion": {
-            "date": "2024-07-25",
-            "type": "ACTUAL"
-          },
-          "completion": {
-            "date": "2027-05-25",
-            "type": "ESTIMATED"
-          },
-          "lastUpdatePost": null,
-          "primaryMeasure": "Event-free Survival (EFS)",
-          "hasResultsPosted": true,
-          "url": "https://clinicaltrials.gov/study/NCT03765918"
-        },
         {
           "nctId": "NCT05239728",
           "title": "A Study of Belzutifan (MK-6482) Plus Pembrolizumab (MK-3475) Versus Placebo Plus Pembrolizumab in Participants With Clear Cell Renal Cell Carcinoma Post Nephrectomy (MK-6482-022)",
@@ -651,6 +621,36 @@
           "primaryMeasure": "Progression-free Survival (PFS) as Assessed by Blinded Independent Central Review (BICR) per Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1",
           "hasResultsPosted": false,
           "url": "https://clinicaltrials.gov/study/NCT05382286"
+        },
+        {
+          "nctId": "NCT06170788",
+          "title": "Sacituzumab Tirumotecan (MK-2870) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Metastatic Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥ 5",
+          "status": "RECRUITING",
+          "statusKr": "모집 중",
+          "phases": [
+            "PHASE3"
+          ],
+          "conditions": [
+            "Non-small Cell Lung Cancer (NSCLC)"
+          ],
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
+          "start": {
+            "date": "2023-12-15",
+            "type": "ACTUAL"
+          },
+          "primaryCompletion": {
+            "date": "2028-01-25",
+            "type": "ESTIMATED"
+          },
+          "completion": {
+            "date": "2030-05-27",
+            "type": "ESTIMATED"
+          },
+          "lastUpdatePost": null,
+          "primaryMeasure": "Overall Survival (OS)",
+          "hasResultsPosted": false,
+          "url": "https://clinicaltrials.gov/study/NCT06170788"
         }
       ],
       "status": "registered_trials_found",
@@ -1960,9 +1960,19 @@
   ],
   "errors": [],
   "verifiedTrialCards": 59,
-  "comparisonTo": "2026-12-06T04:43:33.270087+00:00",
-  "changeCount": 0,
-  "changes": [],
+  "comparisonTo": "2026-12-07T05:00:53.218318+00:00",
+  "changeCount": 1,
+  "changes": [
+    {
+      "ticker": "MRK",
+      "asset": "pembrolizumab",
+      "nctId": "NCT06170788",
+      "url": "https://clinicaltrials.gov/study/NCT06170788",
+      "sourceLastUpdate": null,
+      "type": "표본에서 새로 포착",
+      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
+    }
+  ],
   "weeklyInterpretation": [
     {
       "type": "앞으로 확인할 임상 일정",
