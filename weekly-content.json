@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T08:56:10.340672+00:00",
-  "periodStart": "2026-11-28",
-  "periodEnd": "2026-12-08",
+  "generatedAt": "2026-12-09T08:24:22.579461+00:00",
+  "periodStart": "2026-11-29",
+  "periodEnd": "2026-12-09",
   "summaryPolicy": "원문 공개 부분을 대조한 편집 요약 우선. 제목/주가 기사 의견만으로 업황 확정 금지. 검증한 RSS는 원제목 대신 요약·검증 지표로 표시.",
   "items": [],
   "reviewedExtra": [],
@@ -9,6 +9,90 @@
   "reviewedSourceCount": 0,
   "autoItems": [],
   "pending": [
+    {
+      "id": "4ff20fc04427f80ad0",
+      "title": "Famous Footwear to close 50 stores by the end of the year",
+      "url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/",
+      "date": "2026-12-08",
+      "source": "Retail Dive",
+      "tickers": [
+        "CAL"
+      ],
+      "status": "AI_API_KEY_미설정",
+      "reason": "본문 자동 요약 전"
+    },
+    {
+      "id": "rss-a1157acb326708b",
+      "title": "Denim Tears Made A Timberland Boot 🥾",
+      "url": "https://www.youtube.com/watch?v=opt23NWdoTQ",
+      "date": "2026-12-08",
+      "source": "Fashion Roadman",
+      "status": "분석 대기",
+      "reason": "영상 자막·내용 미확보"
+    },
+    {
+      "id": "rss-cd328d2e069fb01",
+      "title": "Famous Footwear to close 50 stores by the end of the year - Retail Dive",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlBmZzM3UkRVYnJNVzRPbEM2Y1cwMkt0S1E3ZmU5X3RselBJSGN2dWIxUl9GYXI4NVc2dzZaSXA5MTE4RkUxVllqOHIxLUR0X2xwXzVXS29WZEM5dHp2cF82bWJ1bFc3LVYwU1VvM1FiaE16QkwtZmpPVWU3S25lWnlBRDhTUkw2V3RsVzVB?oc=5",
+      "date": "2026-12-08",
+      "source": "Retail Dive",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-2173b050d048c26",
+      "title": "I tried on long-sleeve shirts at Gap, Old Navy, and Banana Republic - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2dwOHY0SXVnbkFCU1RqTTJPUUNMRU5TQnExUklzTk9ETlhNQ1RVbkplVFpfS0k0SWlUOGlZYkFKOHpSR1RCdXNCWkMzVmNjdmpMRE1SWnk1RDF0ZV9mV0Nza1hMRmZhYXRPNURwLXNBSnRFdG5QWXNfQUVFa1VfN3dseXk5dGxJVmNQa1J6dElVR202dkYxWkRNdEJrbll0cHc?oc=5",
+      "date": "2026-12-08",
+      "source": "Business Insider",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-ba672730bf82605",
+      "title": "TJX Companies, Inc. (The) (TJX) Stock Price and Data - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GZy1QVG5yZjNpX3RCSEZSRjJGVmtxQUFqdE5CcG5TblExYmE3Tk5wN2tvaWpwamVjYW94V3R6YTNscUlQcGJMY25MV3VweXpPWEJmaWo1WUJ5U1hrMUEzVnZ1ZjBIeTQ?oc=5",
+      "date": "2026-12-08",
+      "source": "Business Insider",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-5c154aca0f23643",
+      "title": "Designer Brands Reaffirms FY26 EPS Outlook, While Trimming Sales Growth Outlook; Stock Up 7% - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWHBtUG90YUtDTWQwemp3ZklOMW9aMEVaVGtMX3k0aXVtUk5QeTZqekFvZjNQLUVkREJnUVJCaVotai1kUVhKckpjR1FIdGxkU0F4T0I5UzRvUVNORzdBek9iUnQzcm1rVjBwa2hZTFJtRTN4WGJFUXQ2RTUxelNhSVFSV2FnOHZRdG5mNlB5d3VjLS1obV9lWTQ0MjMzU2FMRmkwTll1djkzeGltY1p2NlFoOFhEUDlVUGc?oc=5",
+      "date": "2026-12-08",
+      "source": "Nasdaq",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-64246a76363e4c8",
+      "title": "What the FDA’s rejection letters reveal about drug development - The Pharma Letter",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZm9fMGw4Z2JwQ0w4T2RYY0xiZzJ3bUJIWW1SbzIzYjk4WlVFcjYycHNSSkJQNy1VeWljTlRrU0ZBb1FfS25TQ2Y2NC1iX1AwYjE2RDZiRUpRTGxxeHdvWmJFRzZOOVk3eFUyX085VUM5eHdHMDlpaTRISUw3ekhlN09OMFV3bzhkRFhiS2tBOEdLZ1Q2dElKOTVYd1hWeEZLRjZOZw?oc=5",
+      "date": "2026-12-08",
+      "source": "The Pharma Letter",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-f8be7df3d4bfe39",
+      "title": "Bundibugyo ebolavirus vaccine trial in DRC expands to include Moderna’s investigational candidate - CEPI",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFZaWmRuaVJrV01iN2Z0NjR2d3VTUUo2MHRBSE4zTnU0M3h2RjRYNkxBc0w1TnZyMDRJUm9say1sZWFyd2puX1ZiQUdFOGJDcHI4S2ppeXVhR3hCX29sNnNscU1DU3FXNXY1UXlrUklWaVpxLWR4LWUycS11WEhpbWhzTjd4Qjk3ekVDMVFhdGZ2d29HV0syTW5Oczd5NDJ2a2FzZE5DMnBrOUk?oc=5",
+      "date": "2026-12-08",
+      "source": "CEPI",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-92f711e434d1b83",
+      "title": "은행장 바꾼 이재근, 비은행도 쇄신할까…KB금융 CEO 9명 인사 촉각 - 오피니언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fU0w4ZFN3d1ROa1JudzhWQW11ZlJwbEtkNzNJVmdxNE5RN0Z2WXFNbG1LQkRIVjNHLW5uQ09qMEdDbW5Vd3huYWx5NGR5ZWx3NkVySHl4V1dXYlpCcnBOQTkyTnVDMDZPSnM5RE1wQ1UwZw?oc=5",
+      "date": "2026-12-08",
+      "source": "오피니언뉴스",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
     {
       "id": "rss-f6b994c26c5739d",
       "title": "Can Fashion Shed Its Reputation as a Stock-Market Loser? - The Business of Fashion",
@@ -35,92 +119,11 @@
       "source": "The Washington Post",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-121819ef49315e4",
-      "title": "[메디큐브] 에이피알, 메디큐브 美 뷰티 체인 ‘울타 뷰티’ 진출…현지 공략 가속화 - 에이피알 공식 블로그",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vU0NuLU91UDZ3NE1CckNoa0MxdE5ORlRfYkhUbW84YVlzdmtSeXJIMUZxZUI4MFZJWmk3dktPVWVfZmNQU3pUQUp2c0hTQQ?oc=5",
-      "date": "2026-12-08",
-      "source": "에이피알 공식 블로그",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-45689fd0db42b50",
-      "title": "Neurocrine Biosciences Inc (NBIX) Stock Down 5.3% -- Now Undervalued? GF Score: 95/100 - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMEtzWUdyTDFGZ3JtbTZILWN3RnFXNklZYlpXT3Z4UmxpWGYwYnVSSXNyMFJhSTZBVF9QekNHZ3VBVzZUZWxlTFV1N19MREJlQVctSUZUNmZsZm9WQkhHazFLOTVNXzQwbjdrYmFZTV9wcFZPUDlBbWR1QkJGVXA5TW16OUJLcGZrOUpTRHBPNUZoX2FoS2JqeTczSXVrSlpZaW9ydU05SHlwdC05YkhPRkNNNTF5UQ?oc=5",
-      "date": "2026-12-08",
-      "source": "GuruFocus",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-35a7c9ca9994ef1",
-      "title": "Eli Lilly says experimental weight-loss drug outperforms its own Zepbound - LiveNOW from FOX",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2V2dDc3dURRMFFneHhLbkh4Umt6a0VMclRlS0tRUGl2amhtT2F4TGNicDVlRmZUajdMNnpkd0FkNjlFa1lZT2FfSzl5ZERNNDQxNm5ya3plc2t1ejZZMm1UelhFaXYzLWx0RVE2bExPX0J1M1BfSEhFTHoxWFhkV0poZms3UWRCMUdmOHJUTm9Cd20xTFo1R3RBUVluZWFaY1BDZmdMZm3SAa4BQVVfeXFMTzVlR2lvc0p2bkNMRTR3aHZhdFpVRW5OWVpPS0hSdFNTQ3ZKQnNwd244NVNudld5bUZ6OE1oZXpWb3pYa2Vrc0EweURCSjV0dG5YTkJ2ekZObC1SZlFrSm5JVFlkaTk3bkhIaE1VSHlfUnJDNU1admFtM2lfMUloSjRIaW5rdk1TcUhMVFVzSm1fR0VFRzFheUIxajVrSGd4QjNnbDB4WlVSNWdyakxn?oc=5",
-      "date": "2026-12-07",
-      "source": "LiveNOW from FOX",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-d8cb8ffc1885a52",
-      "title": "Costco plans at least 7 new Florida stores. Are any opening in 2027? - Naples Daily News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPczdsNXd6ZHNiajc4X19MRGxyeU90OHpYamNJUjhxRUZqdnNFS3FCY3pGZEJzUGd0cENfRzdQVVNCVEVRcHpFcFlCS2p3aGhzSk5OQVkyb0s3R2lyeTR3Snl1RFVtMERzZDdSUElieXN6ZUdNU25DZXdxQ2hqOEU1WGtBTWpZSWdZVDlQRFgzUVVaOHpVZFRJbWphQlg5QU9ZbTRGdEFNbklXc2ZyQXZQZEJBVG5UQ0ZPdXF3eDZxWQ?oc=5",
-      "date": "2026-12-07",
-      "source": "Naples Daily News",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-5fbe908d226bd6d",
-      "title": "TJX Companies (NYSE:TJX) Delivers Broad-Based Growth Across Retail Divisions - Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkZVZzc4TkVkVW5lb3lYZkFtdDVua2x4LWFCWVpkUHg0X2ppLWNmbk4wck1hSF9BeWRta0I3TmRhOVFkVWcxVGlMQXNaeVBaWmFXZ2NOSHRlZ3gwWVdTa0NmVWZrdWR1UkVWYjhMczkxVFRhZXZxeTBkNDV3RzZOekRZaU5yREJWNGFpUDhmN1d1Ykd4QXdCdDhrZ0JocFVveWJWTmdqajZXak41aGE1Y1RBMk5IQQ?oc=5",
-      "date": "2026-12-07",
-      "source": "Kalkine Media",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-f9c132106fedd11",
-      "title": "CAVA Brings Its Mediterranean Menu to Las Vegas With First Nevada Restaurant - 102.7 Coyote Country",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeEZ5WmpqRjVOVDZHQUx2TTI2MVllLVMwTnFXak9aWHcyaEJEbzg3YVpmampYZVUwcmxTVVpVYlRoTmY0SEJURVRvZFQ3anRPbnNIVUM4M0NHb09ZalJfUVAxalhnZldRR3MyZkF3NDJ2aWxocm1vbEdzb0QxcGtKaFBtSkV5YVl1UHZZQV94TkszQ3VGTmIzSkZrelhrSHVUaTRiMVVCZmxCT0RPNHVqdERKMkt5UVk?oc=5",
-      "date": "2026-12-07",
-      "source": "102.7 Coyote Country",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-e94dbc7d031743c",
-      "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts - Retail Dive",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUw1M05qMFQ0YnVSZDFLX200MkNOdmQzQzNUQ0w1X19CTUNNLTQ0Tmp1dlotVXZIbzczTl9PVHdOQWlnXzFwNkxJRjFma1JoeVVJVDBFQ2dzTU90YWRybGNUZ2x1TGNjaURkOHJmR2MwWUxsLUlRUGFkcWM1X3pZcE5TR3hNU2dJT0FabG96d1hrd24yVnVuaFJDS0hRWEVFVkdjRDlsWWNnWm5Jd0FiRENKYw?oc=5",
-      "date": "2026-12-07",
-      "source": "Retail Dive",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-9c6731f53c5aaa0",
-      "title": "Why Shoppers Are Suddenly Flocking Back to Gap - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYldUM1J5TGhVZzh6N29NcmxlRmhvWTdxUEM2VUFZdE5nVTk2dGpyb3djblVDbVRBRTBSWDl0NV9TcmFxUWd5SXc3MGd5bWdJc1NXOC1jSUxtWm9WQ0hDNzVnOTNNRlNFSzYtSDBfRVBxT2ZEdGZ3SnVyN2pNaGtuT2hib3FSdFZWd2NIaEFrV0lhUklHd2c?oc=5",
-      "date": "2026-12-07",
-      "source": "WSJ",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-e6d410995e56c59",
-      "title": "The Estée Lauder Companies Inc. Enters Into Aircraft Time Sharing Agreement - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTRpWG5jbG1IWVF0R2g2UlkwRE9QcUtkSmhCYmw1MWhjTThNWXA0WEJDQkFVb1htVl9EZ0dPQVdTWFJXbU45TTZEZkdnMkF5SUZFMmFXRUUzNTJGa3prYUJQMkxvZmRCaVFYeFY2ME41bldHNmszWlR2UzJQTzRmUWVHd3JfWlhlNlVGQ2hfWmJNcUo3ME9wa1dVRFZUZw?oc=5",
-      "date": "2026-12-07",
-      "source": "Nasdaq",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
     }
   ],
-  "pendingCount": 159,
+  "pendingCount": 142,
   "sourceErrors": [],
-  "sourcesChecked": 0,
+  "sourcesChecked": 1,
   "aiStatus": "key_required",
   "editorialUpdatedAt": "2026-11-05"
 }

@@ -20,21 +20,21 @@
     },
     {
       "tier": "기사 제목·미검증",
-      "ticker": "RL",
+      "ticker": "CAL",
       "date": "2026-12-08",
-      "title": "Can Fashion Shed Its Reputation as a Stock-Market Loser? - The Business of Fashion",
-      "context": "평균 판매단가·아시아 수요 · 공식 IR 교차 검증 전",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRW0wOUpDa3FHWnE4T1NXREcwNUlHWDM1MU12dUJQRS1ELWVKck1SUEJQbXhmSmp6YUUwMkZpNkU2dllycVJIV2c1c3JmVlE1TzhGTFVTcFhXdFh2ZHpLbDVvQVhoX2xqRkllOU9INzhacDJoZWpXMWN4YmN1bmJCT1g5SUUxZ3dWWXU5QjRLM2tiSm9aNGxvdE5TXzJVTFpJV0tHVW9kMlIxT2dQVzl6azRjTjVyZWgwYnc?oc=5",
+      "title": "Famous Footwear to close 50 stores by the end of the year - Retail Dive",
+      "context": "Famous Footwear 동일매장매출 · 공식 IR 교차 검증 전",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlBmZzM3UkRVYnJNVzRPbEM2Y1cwMkt0S1E3ZmU5X3RselBJSGN2dWIxUl9GYXI4NVc2dzZaSXA5MTE4RkUxVllqOHIxLUR0X2xwXzVXS29WZEM5dHp2cF82bWJ1bFc3LVYwU1VvM1FiaE16QkwtZmpPVWU3S25lWnlBRDhTUkw2V3RsVzVB?oc=5",
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     }
   ],
-  "generatedAt": "2026-12-08T08:56:10.474183+00:00",
-  "periodStart": "2026-12-01",
-  "periodEnd": "2026-12-08",
+  "generatedAt": "2026-12-09T08:24:22.671962+00:00",
+  "periodStart": "2026-12-02",
+  "periodEnd": "2026-12-09",
   "classification": "공식 재무 사실 + 미검증 기사 제목/댓글 표본 + 투자 검증 질문",
   "summaryCounts": {
-    "newSECReports": 4,
-    "unverifiedHeadlines": 160,
+    "newSECReports": 5,
+    "unverifiedHeadlines": 142,
     "commentVideosSampled": 0,
     "commentSamples": 0,
     "verifiedQuarters": 12
@@ -55,10 +55,14 @@
         "accession": "0001018840-26-000058",
         "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm"
       },
-      "newsTitleCount": 0,
+      "newsTitleCount": 2,
       "nextCheck": "Hollister 동일매장매출·영업이익률",
       "riskToTest": "핵심 브랜드 성장 둔화",
-      "headline": null,
+      "headline": {
+        "title": "Mika Abdalla and Josh Heuston’s First Interview as a Couple Is Full of Sweet Holiday Details - Cosmopolitan",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHI2YTFpSFFMSzQwYzVsdW1TMkV6QWNTcEdBd1lBWDIwREt4aXdpdkJZZmN5cHVpYzllMHVaR3pYalluZFNILWt3b2dtYTB5VWhrRlpkQU11N3I1dWtrWTdCNlZ4emlNVkRxYVdWUEVLaU9zTGhLWWxIQmlqci05bzlrT3VFZXF0ZzV5c3o4bFQzZ0RseDVhc2FpbXcyVDl0ZEdBSV84eE1XRmM?oc=5",
+        "date": "2026-12-03"
+      },
       "consumerSampleCount": 0
     },
     {
@@ -124,9 +128,32 @@
       "nextCheck": "PINK 성장·정가 판매",
       "riskToTest": "회복 기대 대비 판촉 확대",
       "headline": {
-        "title": "Victoria’s Secret to Wind Down Plus-Size Business Adore Me - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUJoQzVDTnk2QW8xNEhRUDdjalctYlk1Z0x5bXZnUXBNcVRJLXdCeEdLOFQ1WXo0Tng3SnVtdWpxYkV6WkxyM2lKWVpUV3hMMTNZUzVidEh3YlRNbGV4UEY0MF9fXy0zZXhLRkgxYVd4NktlakQ2QmE4Qm5RSE8xb2lCczl3d2dQSnFhQmp5RGk4RUtiakhmLUNsRW9KRVJ0T0pWa3RBOVB6UzRLOTM1UkF3?oc=5",
+        "title": "Why Victoria's Secret Stock Crashed Today - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9adVhqb2o3cjV1S0ozUURPLXRjaVJlcDIwV3JFTUM1ZGFLYzdFcEgxRTR3aV9XVExLd1BCNU52RFBHQ3ZLT203Y0ZIZ1FHU0lPeURDbUhoVjg5RFlmTWpIZ3F5MjhVNllVb0FOTUhoWjFLQmowUWtST3p0Yi0?oc=5",
         "date": "2026-12-03"
+      },
+      "consumerSampleCount": 0
+    },
+    {
+      "ticker": "CAL",
+      "officialStatus": "quarter_verified",
+      "officialText": "SEC 10-Q 매출 USD 792.2M / 전년 대비 +0.3%",
+      "officialPeriod": "2026-08-02~2026-10-31",
+      "officialSource": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm",
+      "latestReport": {
+        "form": "10-Q",
+        "filed": "2026-12-08",
+        "reportEnd": "2026-10-31",
+        "accession": "0000014707-26-000178",
+        "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm"
+      },
+      "newsTitleCount": 2,
+      "nextCheck": "Famous Footwear 동일매장매출",
+      "riskToTest": "매장 부진과 차입 부담",
+      "headline": {
+        "title": "Famous Footwear to close 50 stores by the end of the year - Retail Dive",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlBmZzM3UkRVYnJNVzRPbEM2Y1cwMkt0S1E3ZmU5X3RselBJSGN2dWIxUl9GYXI4NVc2dzZaSXA5MTE4RkUxVllqOHIxLUR0X2xwXzVXS29WZEM5dHp2cF82bWJ1bFc3LVYwU1VvM1FiaE16QkwtZmpPVWU3S25lWnlBRDhTUkw2V3RsVzVB?oc=5",
+        "date": "2026-12-08"
       },
       "consumerSampleCount": 0
     },
@@ -143,7 +170,7 @@
         "accession": "0001116132-26-000031",
         "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm"
       },
-      "newsTitleCount": 1,
+      "newsTitleCount": 2,
       "nextCheck": "Coach 성장·Kate Spade 손익",
       "riskToTest": "Coach 성장 둔화와 Kate Spade 적자 지속",
       "headline": {
@@ -193,9 +220,9 @@
       "nextCheck": "Old Navy 동일매장매출·Athleta",
       "riskToTest": "최대 브랜드 부진과 할인 확대",
       "headline": {
-        "title": "Why Shoppers Are Suddenly Flocking Back to Gap - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYldUM1J5TGhVZzh6N29NcmxlRmhvWTdxUEM2VUFZdE5nVTk2dGpyb3djblVDbVRBRTBSWDl0NV9TcmFxUWd5SXc3MGd5bWdJc1NXOC1jSUxtWm9WQ0hDNzVnOTNNRlNFSzYtSDBfRVBxT2ZEdGZ3SnVyN2pNaGtuT2hib3FSdFZWd2NIaEFrV0lhUklHd2c?oc=5",
-        "date": "2026-12-07"
+        "title": "I tried on long-sleeve shirts at Gap, Old Navy, and Banana Republic - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2dwOHY0SXVnbkFCU1RqTTJPUUNMRU5TQnExUklzTk9ETlhNQ1RVbkplVFpfS0k0SWlUOGlZYkFKOHpSR1RCdXNCWkMzVmNjdmpMRE1SWnk1RDF0ZV9mV0Nza1hMRmZhYXRPNURwLXNBSnRFdG5QWXNfQUVFa1VfN3dseXk5dGxJVmNQa1J6dElVR202dkYxWkRNdEJrbll0cHc?oc=5",
+        "date": "2026-12-08"
       },
       "consumerSampleCount": 0
     },
@@ -235,7 +262,7 @@
         "accession": "0000094845-26-000047",
         "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000047/lvis-20260830.htm"
       },
-      "newsTitleCount": 1,
+      "newsTitleCount": 2,
       "nextCheck": "미국 직접판매 동일매장매출·재고",
       "riskToTest": "미국 직접판매 성장 정체",
       "headline": {
@@ -285,37 +312,20 @@
       "nextCheck": "Vans 매출·재고",
       "riskToTest": "상품 관심도 대비 전체 매출 부진",
       "headline": {
-        "title": "V.F. Corporation (VFC) Stock Forecasts - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0tFNGhlVDBUNVo0VVRKREM4MXBualZnZzhNMmZuM3BUMDVXV3hrTl9jYnJjQy1sTkh5ZExGTzI1MnNqY2Z6MHZGMWthckhXMGdMTjBaaDZkT0w4bjhzTzlsR01RVWtmUHl3M3A1VWwxdWNjV0dpQ2tXN2xBT2F3REg1N0ZLVFNEbW5taw?oc=5",
-        "date": "2026-12-01"
-      },
-      "consumerSampleCount": 0
-    },
-    {
-      "ticker": "CAL",
-      "officialStatus": "quarter_verified",
-      "officialText": "SEC 10-Q 매출 USD 695.5M / 전년 대비 +5.6%",
-      "officialPeriod": "2026-05-03~2026-08-01",
-      "officialSource": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000144/cal-20260801x10q.htm",
-      "latestReport": {
-        "form": "10-Q",
-        "filed": "2026-09-10",
-        "reportEnd": "2026-08-01",
-        "accession": "0000014707-26-000144",
-        "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000144/cal-20260801x10q.htm"
-      },
-      "newsTitleCount": 2,
-      "nextCheck": "Famous Footwear 동일매장매출",
-      "riskToTest": "매장 부진과 차입 부담",
-      "headline": {
-        "title": "Caleres Managed The Stuart Weitzman Transition, But Now It's Famous Footwear's Turn - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDROaURxb21nS2Y1YXJsUXdaUExDYUxVUHN3ZW0zSURpRXIwN2hhUVk5cFh2OTdvUy1wRWR4X0phd0FIRk10SWhIb1RpTnZCNmNQR1Y3TDRxNGdBN2RaRzlSQkwxRXAtYm9CWkozQzJBR0VsTmtuU1BULXZOVEZra3N6UEcya25oZU5zRkozSFhEeVFZdTNLbzF5eFk0VVpoeFNYNXlwSFJuQkYzVS1Na01pMmNraWJWbEJOVEVn?oc=5",
-        "date": "2026-12-05"
+        "title": "Vans Wants Its Cool Back After Four Years of Falling Sales and a Business Halved - Modaes",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHl2c09vWGZicWdaUVFBQXV0S0gyTElIQnVRODNoRVVFUDJZYUZMMUZOejNlbGpfOXF5bGtkQ1d6MnNMTnRyYkhfNlh4cmpsWG5DMTBUdTBrdXZZN1FnZUF6MDVrczR1QWp0ZGZJZUxjT2NWZ0RlU3RFcTBhODVmaFM4aTJwZy1pU3NLSEtXOGhOdGpDQkZsc2NOYTlXZnA5MTJrZWNyZWNBa3F1SmExTE44YVh0ZHJETDZ5Y0FkMA?oc=5",
+        "date": "2026-12-07"
       },
       "consumerSampleCount": 0
     }
   ],
   "latestSEC": [
+    {
+      "ticker": "CAL",
+      "form": "10-Q",
+      "filed": "2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm"
+    },
     {
       "ticker": "PVH",
       "form": "10-Q",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:55:43.241738+00:00",
+  "generatedAt": "2026-12-09T08:24:02.814953+00:00",
   "status": "ok",
   "source": "SEC US-GAAP companyfacts; 10-Q period matched",
   "companies": [
@@ -929,102 +929,102 @@
     {
       "ticker": "CAL",
       "companyName": "CALERES INC",
-      "periodStart": "2026-05-03",
-      "periodEnd": "2026-08-01",
-      "filed": "2026-09-10",
+      "periodStart": "2026-08-02",
+      "periodEnd": "2026-10-31",
+      "filed": "2026-12-08",
       "fiscalYear": 2026,
-      "fiscalPeriod": "Q2",
-      "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000144/cal-20260801x10q.htm",
+      "fiscalPeriod": "Q3",
+      "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm",
       "metrics": {
         "revenue": {
-          "value": 695454000,
+          "value": 792189000,
           "unit": "USD",
           "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
-          "start": "2026-05-03",
-          "end": "2026-08-01",
+          "start": "2026-08-02",
+          "end": "2026-10-31",
           "yoy": {
-            "percent": 5.6,
+            "percent": 0.3,
             "comparison": {
-              "value": 658519000,
-              "start": "2025-05-04",
-              "end": "2025-08-02",
+              "value": 790051000,
+              "start": "2025-08-03",
+              "end": "2025-11-01",
               "form": "10-Q",
-              "filed": "2026-09-10",
-              "accession": "0000014707-26-000144",
+              "filed": "2026-12-08",
+              "accession": "0000014707-26-000178",
               "usGaapTag": "RevenueFromContractWithCustomerIncludingAssessedTax"
             }
           },
           "qoq": {
-            "percent": 4.3,
+            "percent": 13.9,
             "comparison": {
-              "value": 666599000,
-              "start": "2026-02-01",
-              "end": "2026-05-02",
+              "value": 695454000,
+              "start": "2026-05-03",
+              "end": "2026-08-01",
               "form": "10-Q",
-              "filed": "2026-06-09",
-              "accession": "0000014707-26-000087",
+              "filed": "2026-09-10",
+              "accession": "0000014707-26-000144",
               "usGaapTag": "RevenueFromContractWithCustomerIncludingAssessedTax"
             }
           }
         },
         "operatingIncome": {
-          "value": 77614000,
+          "value": 23288000,
           "unit": "USD",
           "tag": "OperatingIncomeLoss",
-          "start": "2026-05-03",
-          "end": "2026-08-01",
+          "start": "2026-08-02",
+          "end": "2026-10-31",
           "yoy": {
-            "percent": 735.3,
+            "percent": 94.6,
             "comparison": {
-              "value": 9292000,
-              "start": "2025-05-04",
-              "end": "2025-08-02",
+              "value": 11968000,
+              "start": "2025-08-03",
+              "end": "2025-11-01",
               "form": "10-Q",
-              "filed": "2026-09-10",
-              "accession": "0000014707-26-000144",
+              "filed": "2026-12-08",
+              "accession": "0000014707-26-000178",
               "usGaapTag": "OperatingIncomeLoss"
             }
           },
           "qoq": {
-            "percent": 225.2,
+            "percent": -70.0,
             "comparison": {
-              "value": 23869000,
-              "start": "2026-02-01",
-              "end": "2026-05-02",
+              "value": 77614000,
+              "start": "2026-05-03",
+              "end": "2026-08-01",
               "form": "10-Q",
-              "filed": "2026-06-09",
-              "accession": "0000014707-26-000087",
+              "filed": "2026-09-10",
+              "accession": "0000014707-26-000144",
               "usGaapTag": "OperatingIncomeLoss"
             }
           }
         },
         "netIncome": {
-          "value": 58642000,
+          "value": 15440000,
           "unit": "USD",
           "tag": "NetIncomeLoss",
-          "start": "2026-05-03",
-          "end": "2026-08-01",
+          "start": "2026-08-02",
+          "end": "2026-10-31",
           "yoy": {
-            "percent": 773.6,
+            "percent": 547.1,
             "comparison": {
-              "value": 6713000,
-              "start": "2025-05-04",
-              "end": "2025-08-02",
+              "value": 2386000,
+              "start": "2025-08-03",
+              "end": "2025-11-01",
               "form": "10-Q",
-              "filed": "2026-09-10",
-              "accession": "0000014707-26-000144",
+              "filed": "2026-12-08",
+              "accession": "0000014707-26-000178",
               "usGaapTag": "NetIncomeLoss"
             }
           },
           "qoq": {
-            "percent": 310.7,
+            "percent": -73.7,
             "comparison": {
-              "value": 14277000,
-              "start": "2026-02-01",
-              "end": "2026-05-02",
+              "value": 58642000,
+              "start": "2026-05-03",
+              "end": "2026-08-01",
               "form": "10-Q",
-              "filed": "2026-06-09",
-              "accession": "0000014707-26-000087",
+              "filed": "2026-09-10",
+              "accession": "0000014707-26-000144",
               "usGaapTag": "NetIncomeLoss"
             }
           }
