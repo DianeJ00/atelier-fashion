@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastChecked": "2026-12-09T08:24:22.448350+00:00",
-  "registryCheckedAt": "2026-12-09T08:24:17.211843+00:00",
+  "lastChecked": "2026-12-10T11:56:35.200773+00:00",
+  "registryCheckedAt": "2026-12-10T11:56:23.052389+00:00",
   "status": "registry_compared",
   "observedStudies": 12,
   "records": [
@@ -23,7 +23,7 @@
         "Type 2 Diabetes"
       ],
       "trialStatus": "진행 중·모집 종료",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2025-10-21",
         "type": "ACTUAL"
@@ -49,7 +49,7 @@
         "Obesity Disease"
       ],
       "trialStatus": "진행 중·모집 종료",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2027-04-27",
         "type": "ESTIMATED"
@@ -75,7 +75,7 @@
         "Weight Loss"
       ],
       "trialStatus": "모집 중",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2028-10",
         "type": "ESTIMATED"
@@ -95,16 +95,17 @@
       "stage": "3상 등록시험 확인",
       "trialPhaseObserved": "PHASE3",
       "stageBasis": "동일 약물·후원기관으로 연결된 표본 중 단계가 가장 높은 등록시험 기준",
-      "clinicalTrialId": "NCT05239728",
-      "clinicalTrialURL": "https://clinicaltrials.gov/study/NCT05239728",
+      "clinicalTrialId": "NCT05382286",
+      "clinicalTrialURL": "https://clinicaltrials.gov/study/NCT05382286",
       "trialCondition": [
-        "Carcinoma, Renal Cell"
+        "Triple Negative Breast Cancer",
+        "PD-L1 Positive"
       ],
       "trialStatus": "진행 중·모집 종료",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
-        "date": "2025-08-23",
-        "type": "ACTUAL"
+        "date": "2027-02",
+        "type": "ESTIMATED"
       },
       "approval": null,
       "approvalBasis": "품목허가·상업화 상태는 등록시험 단계로 판단하지 않음. 기업 공식 공시·FDA/EMA 별도 대조 필요"
@@ -127,7 +128,7 @@
         "Locally Advanced or Metastatic Urothelial Carcinoma"
       ],
       "trialStatus": "진행 중·모집 종료",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2025-06-20",
         "type": "ACTUAL"
@@ -153,7 +154,7 @@
         "Crohn's Disease"
       ],
       "trialStatus": "진행 중·모집 종료",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2027-03",
         "type": "ESTIMATED"
@@ -179,7 +180,7 @@
         "Asthma"
       ],
       "trialStatus": "진행 중·모집 종료",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2027-04-26",
         "type": "ESTIMATED"
@@ -207,7 +208,7 @@
         "Alzheimers Disease, Familial"
       ],
       "trialStatus": "진행 중·모집 종료",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2028-04",
         "type": "ESTIMATED"
@@ -237,7 +238,7 @@
         "Hemoglobinopathies"
       ],
       "trialStatus": "진행 중·모집 종료",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2027-11-14",
         "type": "ESTIMATED"
@@ -264,7 +265,7 @@
         "hATTR-PN"
       ],
       "trialStatus": "모집 중",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2027-12-27",
         "type": "ESTIMATED"
@@ -294,7 +295,7 @@
         "Hemoglobinopathies"
       ],
       "trialStatus": "진행 중·모집 종료",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2027-11-14",
         "type": "ESTIMATED"
@@ -320,7 +321,7 @@
         "Duchenne Muscular Dystrophy"
       ],
       "trialStatus": "모집 중",
-      "stageVerifiedAt": "2026-12-09T08:24:17.211843+00:00",
+      "stageVerifiedAt": "2026-12-10T11:56:23.052389+00:00",
       "primaryCompletion": {
         "date": "2027-08-31",
         "type": "ESTIMATED"
