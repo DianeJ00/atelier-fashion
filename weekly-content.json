@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T11:56:35.395333+00:00",
-  "periodStart": "2026-11-30",
-  "periodEnd": "2026-12-10",
+  "generatedAt": "2026-12-11T12:41:16.319963+00:00",
+  "periodStart": "2026-12-01",
+  "periodEnd": "2026-12-11",
   "summaryPolicy": "원문 공개 부분을 대조한 편집 요약 우선. 제목/주가 기사 의견만으로 업황 확정 금지. 검증한 RSS는 원제목 대신 요약·검증 지표로 표시.",
   "items": [],
   "reviewedExtra": [],
@@ -10,120 +10,117 @@
   "autoItems": [],
   "pending": [
     {
-      "id": "4ff20fc04427f80ad0",
-      "title": "Famous Footwear to close 50 stores by the end of the year",
-      "url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/",
-      "date": "2026-12-08",
-      "source": "Retail Dive",
-      "tickers": [
-        "CAL"
-      ],
-      "status": "AI_API_KEY_미설정",
-      "reason": "본문 자동 요약 전"
-    },
-    {
-      "id": "rss-5eaa63a1593b7f6",
-      "title": "Abercrombie & Fitch brings back Ruehl, 17 years after closing it - Fashion United",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1QRFJ6d2xrdFFvY1lhUUY0bTIzY1FiMjRRaFRKMWo5SXFpREltMmJRS1BpdXVDam1ULXp3SnF1TGcyV0VnZnMwdW9la0ZORHptQjlPZml0anRrOVpvQTdoQ3FIbkZpVng5d2dsRk5tQXptWTBETUhQd3pzeTByanl5OUs4ZVctdlJvS3JPWXNUZFdZMWt3R18yUWlLVDdCS1p4c1dPNlVrYzJsQ3hYWDJyMlgtUQ?oc=5",
-      "date": "2026-12-10",
-      "source": "Fashion United",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-cd6e0eec0f66a6f",
-      "title": "Can Authentic Brands Group Be ‘LVMH for Everybody Else’? - The Business of Fashion",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU0pFR29kd0VJWXpDZTZ0Y1ZRMTNQb0gxbkw0NjFISGRxaFBhbXBHT1E4WFV5T1lGcThXWlVpVE92MXMzU0IwTHhPbzhTaFExYTFqODhuYktGa1htdEdRWTBRT0Y4a25JOUVWd25ZdGlKdHgzV1FkNEh1dmpoczJRT2N1LUdLZlA2a2RPZlQyNVFJME1VRlhiWGNfV19PZGQ4cGxyODM3RjBnMlp0enoxZENsX1FXT3VYSmRmWDBKTEN1NXcwbUMxRw?oc=5",
-      "date": "2026-12-10",
-      "source": "The Business of Fashion",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-7410f0421410f94",
-      "title": "V.F. Corporation (VFC) Stock Forecasts - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSGVoV1U1LTF2NmFoZkJ4TXljdlp4dHZvNndjaENIQ3hPdGRYbGFtWTg5d2FJT1UyUWNCXzFIQ3Q2VEdnTDRnOXRVX3RBWlh4X0RZUTJucHl2a1FvR1FlVW5jTy04cklxSDJaRW1tcm5HS3JrUko3bUVtZ1B0Ykt3UGtaWW5iN2pUbnVkdw?oc=5",
-      "date": "2026-12-10",
-      "source": "Yahoo Finance",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-121819ef49315e4",
-      "title": "[메디큐브] 에이피알, 메디큐브 美 뷰티 체인 ‘울타 뷰티’ 진출…현지 공략 가속화 - 에이피알 공식 블로그",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vU0NuLU91UDZ3NE1CckNoa0MxdE5ORlRfYkhUbW84YVlzdmtSeXJIMUZxZUI4MFZJWmk3dktPVWVfZmNQU3pUQUp2c0hTQQ?oc=5",
-      "date": "2026-12-10",
-      "source": "에이피알 공식 블로그",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-96c5d2d865f7a03",
-      "title": "Abercrombie & Fitch Revives ‘Ruehl’ Online - WWD",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeGZlWF9mUVl5bWhIZjFuY1pLZ0FadkZaa1lLNWh5TEJycUVGb2VjcXYtQUg3X0RzRFJLWHFTeTg5dHVJTzhoS2NyUGdrbXU2VWpQUW92VzBGQnprM3hMd3JEMDNnN2RrMndHNmMyMUJLT0pkQkxveWxCZFpSbnhkdm1hZS1ab00?oc=5",
-      "date": "2026-12-09",
-      "source": "WWD",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-906bbf06c5206db",
-      "title": "Levi Strauss Museum Showcases ‘A Life in Denim’ with Long John’s Wouter Munnichs - WWD",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdWtWcVc2dVhfMC0zRlE1NnF5WUdzSXhvMlpCUDNtR3hMbmF5dERVc3lua1BTdHpHeU5ldUI1Q2ROSkhPdDNOVlVYbmpkY1dnaTdWUlVBbVBDcDBYY2Y3TFhONWZXdGlrV1FTQ3Z2THNHdHA3RHFjWEpLSFY3SnJ2WjB1eW4zcmtQUndVcWtDcTdUWm83YWZkVHp1LWZhNnp5Vndhb3FLUkZYdm5ES0lsZjcxR210dw?oc=5",
-      "date": "2026-12-09",
-      "source": "WWD",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-7bff43ed4d39a72",
-      "title": "The Levi’s X Saint Laurent Jeans Don’t Make Sense",
-      "url": "https://www.youtube.com/watch?v=PCv2N-Qs1P8",
-      "date": "2026-12-09",
-      "source": "Fashion Roadman",
-      "status": "분석 대기",
-      "reason": "영상 자막·내용 미확보"
-    },
-    {
-      "id": "rss-1e22a5e1ce25272",
-      "title": "Nahmias Pre-Fall 2027 Menswear Collection - Vogue",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16N19fT1lEdEQ2YTN0T1Jka1hDZjhmOWF2c28xVF9HV21lZXp1bXZ3cUF3M0wtYjdhTXVGSWdHZ2ZxLXdqZDV1MU9CeW9MNVc0X05VeUpfVU1PRm5fa3NOODUzenQ1ZF9GR0RwRG8yVExpYVNV?oc=5",
-      "date": "2026-12-09",
-      "source": "Vogue",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-52059a4de73a984",
-      "title": "e.l.f. Beauty's Global Expansion: Could It Unlock More Growth? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbW16SXBubVNvVzJPMzJnTGI5ZWlKc2JMbDNHTXpTcE5RRVhVRkozX2Vlc21PVkV1ck55ZExXNXVzVVdvVENTeFhQUDNwVDBBZmRKdVdDaHU0bE9IWG90RjdqMW5Na2tTQlp4RnllbUU5R09tNHc3ZF93NjdoM3djX0VyeEpqVWtvTmUwc1V0eFlTLXhnN0NtakwyeVk0dl9ISHZ3UEVEZC1HbGM4WkJhVjJEVmIxQQ?oc=5",
-      "date": "2026-12-09",
+      "id": "rss-042fb97ead465bb",
+      "title": "RH Stock Sinks to 52-Week Low - Here's Why - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQajAxUGw0cFdqaGNJc2N0WFBBemJvd01NU0hnN0R3bXlNM3ZkY184a19ZMFBtaVRGQkVhbzhERGwxXzJyQUJ1ODNEeWhma3V4TmFXMk50UlRFeDE1bE14STFJOV82MFVWQjlhODhZU1VCRXAybGRxNDBENm1Rd0pyZ1dtMVhxeGRSanJMOVRWcjVzVk5NZDR2Q3RKYXV0WGZs?oc=5",
+      "date": "2026-12-11",
       "source": "TradingView",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-22481e267a52808",
-      "title": "Tapestry (TPR): Coach Is Strong, but Kate Spade Is Still Declining - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaUtxS2RvQjQxZmI0NHkwVVV5bDdkNXljdDBBYUpGVFRRZHoyTDRXcV9YdnVhLURLNTEwQWp5dVJGLUxNRGRxVERuX1RhaXAxR2tuTUZGbGwxQXBWc3JyRDc2NWEtcXJzR1VKLTNCNUJuZVdRcUp1STNQYS1zMUJ1VFJTY1RHSDZocWJnMUM0S1JVRGpXRlVDWXBadw?oc=5",
-      "date": "2026-12-09",
-      "source": "Yahoo Finance",
+      "id": "rss-fc30f5ea52e1663",
+      "title": "The Key to Winning Over Gen Z in 2027: ‘Little Luxuries’ - The Business of Fashion",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUI4UG4yV09sSG9paXlmaWU2RjhnUnJndTc3ay1DUkw0cWExNjFUNWx5WXNPY3QxNFhwdWgyY19wbnhfRVBZT1VibHZic0Z6WmhIdkp0a0JPR2lpT2RWZXdEMmI1RVJIV3pBZ295Yi1jYjAxVlpxRWxFdURhU05SZkw5X3VZQXFqeVE2eXZ2Q3dxX2prblllNVpMSmNTT1RXVEZsSWE5c1N4Y3FTVjNKb3dn?oc=5",
+      "date": "2026-12-11",
+      "source": "The Business of Fashion",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-885f0cd57c402aa",
-      "title": "Earnings Insights 3Q26, Week 6: Inditex and Ulta Extend Growth Momentum While Kroger Faces Pharmacy Headwinds - Coresight Research",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yQ3dLSjUyR0p5ODZ1SFZiZ3BkcEU1WG9OQWN0X1VySWtfNDd3WFNYYTBxRmhmY25OcWVjQms1NUJ2aUJ1XzJxWi1xNTc4Qi1CcXZnaUdzQUNTaFRFd2ZsWW84MDQ?oc=5",
-      "date": "2026-12-09",
-      "source": "Coresight Research",
+      "id": "rss-d226be21a94e6ff",
+      "title": "Gilead CAR T verdict looms over ASH as multiple myeloma showdown shapes up - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWhtbmxEZFhadl9WSDJZa3h0QWF3V3gzSjBEUXJvaHRGR0NqeElVNG93TnJfUTNrR2twNFdqOWNhQVhmZExKSThqUHJZYzNxVnBSelVtZlcxNjFSLXRNTzNMOVNmTUl6eW9GV3plUksxTExYTml6YUVYWDB5bE9mUDZ1Q1JKUzBGR0JybDZHMngwZ2djVGNZREllRFdJWXROc05XZ3BLdE1KZmMwNUZySWxoTUk3SWs?oc=5",
+      "date": "2026-12-11",
+      "source": "BioSpace",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-5498a8562206615",
+      "title": "Latent Labs to tailor AI drug design models for AbbVie - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51eko3N0hEXzFGb0k2SWNla2JyZWFTVXNHTWM3MHlsYm5iaHI5cnlYV3VkQlZHbkFCYmJaeDdHaGFlWkJzcV8wZUswamVIcWxkbGxF?oc=5",
+      "date": "2026-12-11",
+      "source": "FirstWord Pharma",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-6342a68e04d5935",
+      "title": "RH Stock Drops After Cutting Full-Year Guidance. CEO Blames 7% Mortgage Rates. - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2Y2WVZYTEljb29Xa3p2ZTRhRXItaFgzN2RRbm5PREFGMmd5UjFCbnQ1RzhuN185cE5YUEVkOWlsMjBjRkZzTkRid28yMkswZFlvODFmb2pCV1dMdllqQXJnYk1SWVg5VDNsMl9lYVNCS3owOUdRY3pHZUVMUFI2ajZGajJwb3ZfY19tallGUko?oc=5",
+      "date": "2026-12-10",
+      "source": "Barron's",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-250f566169a19d2",
+      "title": "AbbVie vs. Pfizer: Which Pharma Stock Is a Better Buy for 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX1NzT3pRTldJcHRoVlhoUHBTVXFvTlJoM09Od1FaZUVwN0kxV3YybDZYeHpXemtWRXV6alAwYmx6MXZEOHVWTjRwTWdHYmw3Qy1NZ3ZhZTFOMXN4elB1Z2htT1gwaVFLRlVGTDJBQlkxQnc2cjRXLXhjZXR5TFNXT1JjRy1pbklMNUhwX3JWYzgwWUxpb2hwaHdYczFpdVBlMEpLdlc2eVNDUFVuZW1PUUpMdHNUbGpjZ0xGcVpTU3hpZ1ByNTdQMUZEeGtvMVZLS2RzY1BuODk1LUlFWXFr?oc=5",
+      "date": "2026-12-10",
+      "source": "The Globe and Mail",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-2b9b167979e8603",
+      "title": "[보험 트렌드] 정종표 DB손해보험 대표, ‘사람 살리는 금융’ 릴레이 캠페인 동참 外 - 베이비뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIcWJ1NFIxQ1U3QXZ3N3ZoTTQ1VGVIWDV2MmJQNkxzd2FaOUVwYUs2NUVlTU0tMmk0UTVUZ1RVUFRQeDNNX2U1VGRoS0dEUFFaWU9FSElIYVo0OW83c2JxOXY1dDhBLWcta3F5ZQ?oc=5",
+      "date": "2026-12-10",
+      "source": "베이비뉴스",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-99e098a6064dc2f",
+      "title": "NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation - Rocket Lab",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa19iOTR0MTdxTTY4MkltUW41OXZQUjEwLWpMUEhkNW1tWGtfTDhCTEhldXQxTzNvNEtCeV9MaUNvTXB5aXg3dVJGVGUweUUtOW95b205dWNqTmFNZjE4S1N6QXV5SGQxU1U4SkhRaUVMd29TZXp3bGFfSGZhekNibnlNTHJzdDZUTmZUMmMwYXUxS25HWTdvOHgxV2RSaFMwSE5UV2thVXpwd1R6ZTc2OXZXRkVtcG1JdWg5RGRxbV9FeE1WWGF0S2RYamU3MDM5MmdEZ2djTUJFckRUQ3VVdDdMSjh5LVlHdjB3TkVR?oc=5",
+      "date": "2026-12-10",
+      "source": "Rocket Lab",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-968c5f7b1cc18fe",
+      "title": "Regeneron Pharmaceuticals Inc. stock outperforms competitors despite losses on the day - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObDhzcXk4SXpBX2RzX1FycHRCRXVqMlJkNThrWTJKaGdHMTVnbXBDMFZnS0hJazBrQ1ctV3daOTRueWtjaUxFeGoySWxqMHlIb1BsYmJMX0dyN1JQc2N2Ui1oak9fTTVrTW9aV20wb2hCMlpHb3daM1ZnNk92N0xZU1hmbzRRYi0wckxhTW1KbnlrVU5lQUg0MVo1dV91dElSQzBDdjFUUGlKUl9ZeXpwLThmcDE3Zkh4UW9pSmphTGEtRmtYLVRMX1lTZ3hRekw4YWpCS0R5NTFCSVFHdlBURXVjaC1rNnpuSzJiR0dqMDl1NGNyc2c?oc=5",
+      "date": "2026-12-10",
+      "source": "MarketWatch",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-bcd5353e1d4a195",
+      "title": "Bristol Myers Squibb Acquires Halia Therapeutics for $1.8 billion | PharmExec - PharmExec.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFkzenJmY3Bld1V1dlFLVENod244TWw0U2tsQ2VMWGF2ZjVsTWdCZjJlaHIzZVJsdWNnNW5XREh5d3h5LXBOSG15RGZpeUJJYzhDajc5VVRfRW8xcVpxQkVUWVdsSlVzUnh3SENHY3lRWFZZVzBmdWRVWE8xMGFQT0hwS3JCNEFnX1R0dGVZcnJjVmw0RlMzZEhlazBoVE0?oc=5",
+      "date": "2026-12-10",
+      "source": "PharmExec.com",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-9ae2dd4b12087d4",
+      "title": "Top Stock Reports for Pfizer, The TJX Companies & UBS - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CN0loZXRwY25XNlpzM2NadVF6LTQtWWtKdkJ1YUNXY081MzZsbWYwSlU0QTM2YTVLRGZQbkszVjFrdEFLUzc3c3U3LXc5eHhyTnVOV3V4V0p6ZUQyNFA3ekFTNkQwTEJGdzhyVGI0ekNubEVldVlpeU01WVVlMlk?oc=5",
+      "date": "2026-12-10",
+      "source": "Nasdaq",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-8579dea78fc9663",
+      "title": "Where does your taste actually come from?",
+      "url": "https://www.youtube.com/watch?v=12WUYPK_qG8",
+      "date": "2026-12-10",
+      "source": "Tim Dessaint",
+      "status": "분석 대기",
+      "reason": "영상 자막·내용 미확보"
     }
   ],
-  "pendingCount": 119,
+  "pendingCount": 159,
   "sourceErrors": [],
-  "sourcesChecked": 1,
+  "sourcesChecked": 0,
   "aiStatus": "key_required",
   "editorialUpdatedAt": "2026-11-05"
 }

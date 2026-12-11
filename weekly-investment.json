@@ -2,20 +2,20 @@
   "highlights": [
     {
       "tier": "공식 공시",
+      "ticker": "URBN",
+      "date": "2026-12-10",
+      "title": "SEC 10-Q 매출 USD 1.67B / 전년 대비 +8.9%",
+      "context": "Free People 동일매장매출·Nuuly 마진 · GAAP 법인 단위; 브랜드별 지표 별도 확인",
+      "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm",
+      "note": "공식 공시 사실, 세부 원문 확인 필요"
+    },
+    {
+      "tier": "공식 공시",
       "ticker": "ANF",
       "date": "2026-12-04",
       "title": "SEC 10-Q 매출 USD 1.44B / 전년 대비 +11.2%",
       "context": "Hollister 동일매장매출·영업이익률 · GAAP 법인 단위; 브랜드별 지표 별도 확인",
       "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
-      "note": "공식 공시 사실, 세부 원문 확인 필요"
-    },
-    {
-      "tier": "공식 공시",
-      "ticker": "AEO",
-      "date": "2026-12-04",
-      "title": "SEC 10-Q 매출 USD 1.43B / 전년 대비 +5.0%",
-      "context": "Aerie 성장·연결 영업이익률 · GAAP 법인 단위; 브랜드별 지표 별도 확인",
-      "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm",
       "note": "공식 공시 사실, 세부 원문 확인 필요"
     },
     {
@@ -28,13 +28,13 @@
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     }
   ],
-  "generatedAt": "2026-12-10T11:56:35.535513+00:00",
-  "periodStart": "2026-12-03",
-  "periodEnd": "2026-12-10",
+  "generatedAt": "2026-12-11T12:41:16.550638+00:00",
+  "periodStart": "2026-12-04",
+  "periodEnd": "2026-12-11",
   "classification": "공식 재무 사실 + 미검증 기사 제목/댓글 표본 + 투자 검증 질문",
   "summaryCounts": {
     "newSECReports": 5,
-    "unverifiedHeadlines": 120,
+    "unverifiedHeadlines": 160,
     "commentVideosSampled": 0,
     "commentSamples": 0,
     "verifiedQuarters": 12
@@ -42,6 +42,29 @@
   "secStatus": "ok",
   "consumerStatus": "key_required",
   "companies": [
+    {
+      "ticker": "URBN",
+      "officialStatus": "quarter_verified",
+      "officialText": "SEC 10-Q 매출 USD 1.67B / 전년 대비 +8.9%",
+      "officialPeriod": "2026-08-01~2026-10-31",
+      "officialSource": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm",
+      "latestReport": {
+        "form": "10-Q",
+        "filed": "2026-12-10",
+        "reportEnd": "2026-10-31",
+        "accession": "0001193125-26-493194",
+        "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
+      },
+      "newsTitleCount": 2,
+      "nextCheck": "Free People 동일매장매출·Nuuly 마진",
+      "riskToTest": "재고·물류 투자와 FCF 부담",
+      "headline": {
+        "title": "26 Unique Fashion Gifts For Your Impossibly Stylish Friend - Refinery29",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzUUdYeThMRjFCMXppODBoRDZBVm1CLVZmRExuV2c1bGk0Z3Q4MURXTW1Gck13OXpQX2w5S2FWd1VIdmdsMmdaRUNCek95MXVydXFQbU9RSTdLWTRRcnpIR1BYYVM5T1p3?oc=5",
+        "date": "2026-12-08"
+      },
+      "consumerSampleCount": 0
+    },
     {
       "ticker": "ANF",
       "officialStatus": "quarter_verified",
@@ -59,8 +82,8 @@
       "nextCheck": "Hollister 동일매장매출·영업이익률",
       "riskToTest": "핵심 브랜드 성장 둔화",
       "headline": {
-        "title": "Abercrombie & Fitch brings back Ruehl, 17 years after closing it - Fashion United",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1QRFJ6d2xrdFFvY1lhUUY0bTIzY1FiMjRRaFRKMWo5SXFpREltMmJRS1BpdXVDam1ULXp3SnF1TGcyV0VnZnMwdW9la0ZORHptQjlPZml0anRrOVpvQTdoQ3FIbkZpVng5d2dsRk5tQXptWTBETUhQd3pzeTByanl5OUs4ZVctdlJvS3JPWXNUZFdZMWt3R18yUWlLVDdCS1p4c1dPNlVrYzJsQ3hYWDJyMlgtUQ?oc=5",
+        "title": "Abercrombie & Fitch Revives RUEHL, Its Upscale Label, 17 Years After Closing It - Oui Speak Fashion (OSF)",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94c2FKVVgzTDB3cFdiQ05TVWZ1TUMxdWlBdDhoTlhkS0JGb1VNNlZCQ3FmZjl3RXIxbF9VckNNWUhVVFpsTHNCTGlvWE56SEdtWlh0ZlZub2IzUjVRTHBmUEw0VmdQa3lsd1h5RA?oc=5",
         "date": "2026-12-10"
       },
       "consumerSampleCount": 0
@@ -82,9 +105,9 @@
       "nextCheck": "Aerie 성장·연결 영업이익률",
       "riskToTest": "성장 브랜드의 이익 기여 미흡",
       "headline": {
-        "title": "American Eagle Outfitters reports 5% Q3 sales growth as Aerie surges - FashionNetwork - The World's Fashion Business News",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa25HeVhYZ0w5LUUtTzNHX3lMcUtQelg3d1JEb0JNUllOVk1aeWJGb0ZDajF1QUlLcThhTzNwOWJDQTJFMWdPUzVTMUl6UHhrTGMxNzdjVWlxRUxBWXNNZGJNVXZZX21aU2tsNDczb1FhUDdkb3dDTUZhbWxrM1p0YTBldG9ZQnBDQ1RaUUU3N1ltVEg0THo0U3RwVEthLVZQMzBfRkNoOFAzVk9Sc1hZWmp0ME92Zw?oc=5",
-        "date": "2026-12-03"
+        "title": "American Eagle Outfitters 4Q 2026: Revenue $1.43B, EPS $0.44 — 10-Q Summary - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGRZTnVaamdWdVczWUlBNXhuaEdxcnZvWUZvSVZWMnBBZ2kwM0phWEpfZ1pDaGhlNGZBTVdFeDJoaWg0M21vcjdkYjBfS3o1enhqcVlrSEFVV3E0UGl4UDYxeEp1TUxsVUcteVZBY2lOdEVQSTJoRHE3Q2pzTVRVaDBIZHpSaXhpME5PR09sOGtXRG9qVnJxTWZsUG5vNWpMYWF6MHE5QWdnbjdhX3dvY0luS2FQOHNZeTJPUlBURWtSdllBUnNNTWxnMA?oc=5",
+        "date": "2026-12-04"
       },
       "consumerSampleCount": 0
     },
@@ -101,37 +124,10 @@
         "accession": "0000078239-26-000069",
         "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 0,
       "nextCheck": "Calvin Klein·Tommy 매출",
       "riskToTest": "핵심 브랜드 매출 부진",
-      "headline": {
-        "title": "PVH Cuts Full-Year Revenue Outlook as Third-Quarter Sales Slip 1% - Oui Speak Fashion (OSF)",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LV1VfQW1PQ2ZUUllQNTZZMFJ4eTNUcC1Hb2Q4dzBYdXRiYW5NSVpoR1lCUXIzek9zRmlMU1R5SnpUc0dlWlVmVnNlanRrTUF3X0xIWE4xbXhnNVlSbGJZZDREZ0VSbkxoam9QMlpQQUVPYXdRRF8yQ210bw?oc=5",
-        "date": "2026-12-04"
-      },
-      "consumerSampleCount": 0
-    },
-    {
-      "ticker": "VSXY",
-      "officialStatus": "quarter_verified",
-      "officialText": "SEC 10-Q 매출 USD 1.64B / 전년 대비 +11.2%",
-      "officialPeriod": "2026-08-02~2026-10-31",
-      "officialSource": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000030/vsco-20261031.htm",
-      "latestReport": {
-        "form": "10-Q",
-        "filed": "2026-12-03",
-        "reportEnd": "2026-10-31",
-        "accession": "0001856437-26-000030",
-        "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000030/vsco-20261031.htm"
-      },
-      "newsTitleCount": 2,
-      "nextCheck": "PINK 성장·정가 판매",
-      "riskToTest": "회복 기대 대비 판촉 확대",
-      "headline": {
-        "title": "Why Victoria's Secret Stock Crashed Today - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9adVhqb2o3cjV1S0ozUURPLXRjaVJlcDIwV3JFTUM1ZGFLYzdFcEgxRTR3aV9XVExLd1BCNU52RFBHQ3ZLT203Y0ZIZ1FHU0lPeURDbUhoVjg5RFlmTWpIZ3F5MjhVNllVb0FOTUhoWjFLQmowUWtST3p0Yi0?oc=5",
-        "date": "2026-12-03"
-      },
+      "headline": null,
       "consumerSampleCount": 0
     },
     {
@@ -197,9 +193,9 @@
       "nextCheck": "평균 판매단가·아시아 수요",
       "riskToTest": "가격 인상 이후 수요 둔화",
       "headline": {
-        "title": "Can Fashion Shed Its Reputation as a Stock-Market Loser? - The Business of Fashion",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRW0wOUpDa3FHWnE4T1NXREcwNUlHWDM1MU12dUJQRS1ELWVKck1SUEJQbXhmSmp6YUUwMkZpNkU2dllycVJIV2c1c3JmVlE1TzhGTFVTcFhXdFh2ZHpLbDVvQVhoX2xqRkllOU9INzhacDJoZWpXMWN4YmN1bmJCT1g5SUUxZ3dWWXU5QjRLM2tiSm9aNGxvdE5TXzJVTFpJV0tHVW9kMlIxT2dQVzl6azRjTjVyZWgwYnc?oc=5",
-        "date": "2026-12-08"
+        "title": "Lululemon CEO Heidi O’Neill Sets Course for the Future - WWD",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaG9kS1NHREVEWXRjWC1PT3lNUGJMSzBnN2M4TEFiSmpRLURZVTNzQjlnVnRNYlh6d21CS09HQV8tNU5NVGJuS3VDOGRLcUVxYkZLdzNBTUhOR05RQnRrVjc1dzIyUGlNWkpFckt6QVY0RHF1RVlYQkgzTmdWcWF3SndRejQwR0RjUjlhY1hEbw?oc=5",
+        "date": "2026-12-09"
       },
       "consumerSampleCount": 0
     },
@@ -227,29 +223,6 @@
       "consumerSampleCount": 0
     },
     {
-      "ticker": "URBN",
-      "officialStatus": "quarter_verified",
-      "officialText": "SEC 10-Q 매출 USD 1.66B / 전년 대비 +10.4%",
-      "officialPeriod": "2026-05-01~2026-07-31",
-      "officialSource": "https://www.sec.gov/Archives/edgar/data/912615/000119312526386468/urbn-20260731.htm",
-      "latestReport": {
-        "form": "10-Q",
-        "filed": "2026-09-09",
-        "reportEnd": "2026-07-31",
-        "accession": "0001193125-26-386468",
-        "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526386468/urbn-20260731.htm"
-      },
-      "newsTitleCount": 2,
-      "nextCheck": "Free People 동일매장매출·Nuuly 마진",
-      "riskToTest": "재고·물류 투자와 FCF 부담",
-      "headline": {
-        "title": "Governor Shapiro Secures Major New Investment from Urban Outfitters, Inc., Expanding Operations in Pennsylvania and Creating at Least 1,050 New Jobs in Philadelphia and Bucks County - PA Department of Community & Economic Developm",
-        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQOWpBQi1iM2wxOHVvRGpNM3FRRnpXT2pjRWRzWVo2Y2dCTWUxZWVtT2R2VlNyMUZ5amtyamp3X3R1SXZ2dkExVVZ2ejR1QmV2SlA5aFVxLTlyVjBsanVDZ0VYWjhEUnY3OWJMR2QwTGNma1JGWHhjQ2o2QVE2NUJFVVZnOUtob1R6U09TdFdQaGltemFoeXdMVXd5MnlqVm9DdjRFX0Nod3A2MjJpTHl3WjB4Uk0yZHN4ZnZycmVvVmQ2Z1VQSlNOZDlEaWthWEdDTWo5N0JfN2VaeGdpSGFIODBDRFRrQWRRbk0teEZoeFFNVDN3XzRJT040azdLZi1jd2JyQ2FOYVV6N2V2bTZaQTMycGFKeVZtYmtuZ0FMRVpUN3JaTGl3aEhFZXZEd0hQ?oc=5",
-        "date": "2026-12-04"
-      },
-      "consumerSampleCount": 0
-    },
-    {
       "ticker": "LEVI",
       "officialStatus": "quarter_verified",
       "officialText": "SEC 10-Q 매출 USD 1.61B / 전년 대비 +4.3%",
@@ -262,7 +235,7 @@
         "accession": "0000094845-26-000047",
         "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000047/lvis-20260830.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 1,
       "nextCheck": "미국 직접판매 동일매장매출·재고",
       "riskToTest": "미국 직접판매 성장 정체",
       "headline": {
@@ -317,9 +290,34 @@
         "date": "2026-12-10"
       },
       "consumerSampleCount": 0
+    },
+    {
+      "ticker": "VSXY",
+      "officialStatus": "quarter_verified",
+      "officialText": "SEC 10-Q 매출 USD 1.64B / 전년 대비 +11.2%",
+      "officialPeriod": "2026-08-02~2026-10-31",
+      "officialSource": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000030/vsco-20261031.htm",
+      "latestReport": {
+        "form": "10-Q",
+        "filed": "2026-12-03",
+        "reportEnd": "2026-10-31",
+        "accession": "0001856437-26-000030",
+        "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000030/vsco-20261031.htm"
+      },
+      "newsTitleCount": 0,
+      "nextCheck": "PINK 성장·정가 판매",
+      "riskToTest": "회복 기대 대비 판촉 확대",
+      "headline": null,
+      "consumerSampleCount": 0
     }
   ],
   "latestSEC": [
+    {
+      "ticker": "URBN",
+      "form": "10-Q",
+      "filed": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
+    },
     {
       "ticker": "CAL",
       "form": "10-Q",
@@ -343,12 +341,6 @@
       "form": "10-Q",
       "filed": "2026-12-04",
       "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm"
-    },
-    {
-      "ticker": "VSXY",
-      "form": "10-Q",
-      "filed": "2026-12-03",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000030/vsco-20261031.htm"
     }
   ],
   "rules": [

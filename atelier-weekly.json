@@ -1,27 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T11:56:35.574178+00:00",
-  "periodStart": "2026-12-03",
-  "periodEnd": "2026-12-10",
+  "generatedAt": "2026-12-11T12:41:16.595422+00:00",
+  "periodStart": "2026-12-04",
+  "periodEnd": "2026-12-11",
   "timezone": "UTC",
   "title": "이번 주 투자 논리를 점검할 변화",
   "items": [
     {
-      "id": "SEC:ULTA:2026-10-31",
+      "id": "SEC:RH:2026-10-31",
       "sector": "소비재·서비스",
-      "ticker": "ULTA",
-      "eventDate": "2026-12-03",
+      "ticker": "RH",
+      "eventDate": "2026-12-10",
       "eventType": "미국 SEC 분기 실적",
       "tier": "공식 공시 · GAAP",
-      "title": "ULTA · 매출 전년 대비 +7.8%",
-      "observation": "SEC 10-Q 분기 GAAP 매출 USD 3.08B, 전년 동기 대비 +7.8%, 직전 분기 대비 +1.5%",
+      "title": "RH · 매출 전년 대비 +2.9%",
+      "observation": "SEC 10-Q 분기 GAAP 매출 USD 0.91B, 전년 동기 대비 +2.9%, 직전 분기 대비 -1.4%",
       "period": "2026-08-02 ~ 2026-10-31",
-      "investment": "뷰티 방문객·브랜드 구성·점포 확장 시 마진 유지",
-      "nextCheck": "동일매장매출 성장률와 수익성·현금흐름을 동일 분기로 비교",
-      "caveat": "GAAP 회계 매출과 동일매장매출·총예약액 등의 기준은 다름. 매출 증가만으로 투자 가설의 방향성 확정 불가. 인수 효과를 기존 매장 성장과 혼동하지 않음",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134326/ulta-20261031x10q.htm",
+      "investment": "고가 가구 수요 반등과 관세 환급을 제외한 실질 마진",
+      "nextCheck": "GAAP 순매출와 수익성·현금흐름을 동일 분기로 비교",
+      "caveat": "GAAP 회계 매출과 동일매장매출·총예약액 등의 기준은 다름. 매출 증가만으로 투자 가설의 방향성 확정 불가. 관세 환급 약 $55.1M 효과로 조정 이익률과 정규화 이익률 차이가 큼",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136289/rh-20261031x10q.htm",
       "sourceLabel": "SEC 10-Q",
       "priority": 5
+    },
+    {
+      "id": "SEC:URBN:2026-10-31",
+      "sector": "패션",
+      "ticker": "URBN",
+      "eventDate": "2026-12-10",
+      "eventType": "미국 SEC 분기 실적",
+      "tier": "공식 공시 · GAAP",
+      "title": "URBN · 매출 전년 대비 +8.9%",
+      "observation": "SEC 10-Q 분기 GAAP 매출 USD 1.67B, 전년 동기 대비 +8.9%, 직전 분기 대비 +0.2%",
+      "period": "2026-08-01 ~ 2026-10-31",
+      "investment": "Nuuly 가입자/부문마진·FP comps·재고",
+      "nextCheck": "제품·사업별 성장과 영업이익·FCF를 동일 기간으로 확인",
+      "caveat": "GAAP 회계 매출과 동일매장매출·총예약액 등의 기준은 다름. 매출 증가만으로 투자 가설의 방향성 확정 불가. ",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm",
+      "sourceLabel": "SEC 10-Q",
+      "priority": 4
     },
     {
       "id": "SEC:CAL:2026-10-31",
@@ -73,23 +90,6 @@
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
       "sourceLabel": "SEC 10-Q",
       "priority": 4
-    },
-    {
-      "id": "SEC:AEO:2026-10-31",
-      "sector": "패션",
-      "ticker": "AEO",
-      "eventDate": "2026-12-04",
-      "eventType": "미국 SEC 분기 실적",
-      "tier": "공식 공시 · GAAP",
-      "title": "AEO · 매출 전년 대비 +5.0%",
-      "observation": "SEC 10-Q 분기 GAAP 매출 USD 1.43B, 전년 동기 대비 +5.0%, 직전 분기 대비 +3.7%",
-      "period": "2026-08-02 ~ 2026-10-31",
-      "investment": "Aerie comps·연결 정상화 영업마진·재고",
-      "nextCheck": "제품·사업별 성장과 영업이익·FCF를 동일 기간으로 확인",
-      "caveat": "GAAP 회계 매출과 동일매장매출·총예약액 등의 기준은 다름. 매출 증가만으로 투자 가설의 방향성 확정 불가. ",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm",
-      "sourceLabel": "SEC 10-Q",
-      "priority": 4
     }
   ],
   "itemCount": 5,
@@ -100,15 +100,27 @@
   },
   "reviewCandidates": [
     {
-      "companyId": "US:ULTA",
-      "ticker": "ULTA",
+      "companyId": "US:RH",
+      "ticker": "RH",
       "sector": "소비재·서비스",
-      "currentQuestion": "프리미엄·매스 브랜드 판매 구성",
-      "contradictionToCheck": "전문 유통 경쟁과 할인 압력",
+      "currentQuestion": "고가 주택·인테리어 소비 회복",
+      "contradictionToCheck": "주택 거래 부진·CAPEX 부담",
       "candidateState": "근거 검토 필요 · 방향 미판정",
-      "change": "ULTA · 매출 전년 대비 +7.8%",
-      "evidenceDate": "2026-12-03",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134326/ulta-20261031x10q.htm",
+      "change": "RH · 매출 전년 대비 +2.9%",
+      "evidenceDate": "2026-12-10",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136289/rh-20261031x10q.htm",
+      "note": "AI·자동 규칙은 가설 강화·약화 및 매매 의견을 확정하지 않음."
+    },
+    {
+      "companyId": "US:URBN",
+      "ticker": "URBN",
+      "sector": "패션",
+      "currentQuestion": "Nuuly 가입자/부문마진·FP comps·재고",
+      "contradictionToCheck": "할인율·브랜드별 성장 차이",
+      "candidateState": "근거 검토 필요 · 방향 미판정",
+      "change": "URBN · 매출 전년 대비 +8.9%",
+      "evidenceDate": "2026-12-10",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm",
       "note": "AI·자동 규칙은 가설 강화·약화 및 매매 의견을 확정하지 않음."
     },
     {
@@ -146,18 +158,6 @@
       "evidenceDate": "2026-12-04",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
       "note": "AI·자동 규칙은 가설 강화·약화 및 매매 의견을 확정하지 않음."
-    },
-    {
-      "companyId": "US:AEO",
-      "ticker": "AEO",
-      "sector": "패션",
-      "currentQuestion": "Aerie comps·연결 정상화 영업마진·재고",
-      "contradictionToCheck": "할인율·브랜드별 성장 차이",
-      "candidateState": "근거 검토 필요 · 방향 미판정",
-      "change": "AEO · 매출 전년 대비 +5.0%",
-      "evidenceDate": "2026-12-04",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm",
-      "note": "AI·자동 규칙은 가설 강화·약화 및 매매 의견을 확정하지 않음."
     }
   ],
   "upcomingClinical": [
@@ -178,20 +178,20 @@
       "url": "https://clinicaltrials.gov/study/NCT06858839"
     },
     {
-      "title": "MRK · 항암 치료제의 3상 시험 일정",
-      "date": "2027-02",
-      "observation": "pembrolizumab의 항암 관련 3상 시험은 진행 중·모집 종료. 공식 등록자료에는 해당 연구의 주요 평가를 마칠 시점이 2027년 2월로 예상되어 있음.",
-      "nextCheck": "MRK의 기업 발표에서 실제 시험 결과 발표 시점과 평가 기준·부작용 데이터를 확인",
-      "caveat": "시험의 '주요 평가 완료 예정일'일 뿐, 결과 발표일·임상 성공·허가 예정일이 아님. 예상 일정은 바뀔 수 있음.",
-      "url": "https://clinicaltrials.gov/study/NCT05382286"
-    },
-    {
       "title": "ABBV · 크론병(만성 장 염증질환) 치료제의 3상 시험 일정",
       "date": "2027-03",
       "observation": "risankizumab의 크론병(만성 장 염증질환) 관련 3상 시험은 진행 중·모집 종료. 공식 등록자료에는 해당 연구의 주요 평가를 마칠 시점이 2027년 3월로 예상되어 있음.",
       "nextCheck": "ABBV의 기업 발표에서 실제 시험 결과 발표 시점과 평가 기준·부작용 데이터를 확인",
       "caveat": "시험의 '주요 평가 완료 예정일'일 뿐, 결과 발표일·임상 성공·허가 예정일이 아님. 예상 일정은 바뀔 수 있음.",
       "url": "https://clinicaltrials.gov/study/NCT06063967"
+    },
+    {
+      "title": "SRPT · 희귀·유전 치료제의 3상 시험 일정",
+      "date": "2027-05-31",
+      "observation": "delandistrogene moxeparvovec의 희귀·유전 관련 3상 시험은 진행 중·모집 종료. 공식 등록자료에는 해당 연구의 주요 평가를 마칠 시점이 2027년 5월 31일로 예상되어 있음.",
+      "nextCheck": "SRPT의 기업 발표에서 실제 시험 결과 발표 시점과 평가 기준·부작용 데이터를 확인",
+      "caveat": "시험의 '주요 평가 완료 예정일'일 뿐, 결과 발표일·임상 성공·허가 예정일이 아님. 예상 일정은 바뀔 수 있음.",
+      "url": "https://clinicaltrials.gov/study/NCT05881408"
     }
   ],
   "staleConsumerKpi": [
@@ -224,7 +224,7 @@
     "sec": "ok",
     "consumer": "ok",
     "clinical": "ok",
-    "fashion": "2026-12-10T11:56:35.395333+00:00"
+    "fashion": "2026-12-11T12:41:16.319963+00:00"
   },
   "coverage": {
     "tracked": 52,

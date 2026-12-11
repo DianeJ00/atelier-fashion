@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:55:28.483848+00:00",
+  "generatedAt": "2026-12-11T12:40:13.623371+00:00",
   "source": "U.S. SEC EDGAR submissions + US-GAAP companyfacts",
   "method": "10-Q accession 일치 및 75~105일 수익·이익만 표기. GAAP 기준이며 조정 EPS·브랜드 성장률 아님.",
   "companies": [
@@ -86,7 +86,7 @@
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-11-05",
@@ -178,7 +178,7 @@
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-12-04",
@@ -260,7 +260,7 @@
           "netIncome": null
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-10-07",
@@ -352,7 +352,7 @@
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-12-04",
@@ -444,7 +444,7 @@
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-11-24",
@@ -536,7 +536,7 @@
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-12-04",
@@ -552,12 +552,19 @@
       "status": "quarter_verified",
       "latestReport": {
         "form": "10-Q",
-        "filed": "2026-09-09",
-        "reportEnd": "2026-07-31",
-        "accession": "0001193125-26-386468",
-        "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526386468/urbn-20260731.htm"
+        "filed": "2026-12-10",
+        "reportEnd": "2026-10-31",
+        "accession": "0001193125-26-493194",
+        "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
       },
       "recentReports": [
+        {
+          "form": "10-Q",
+          "filed": "2026-12-10",
+          "reportEnd": "2026-10-31",
+          "accession": "0001193125-26-493194",
+          "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
+        },
         {
           "form": "10-Q",
           "filed": "2026-09-09",
@@ -571,70 +578,63 @@
           "reportEnd": "2026-04-30",
           "accession": "0001193125-26-263929",
           "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526263929/urbn-20260430.htm"
-        },
-        {
-          "form": "10-K",
-          "filed": "2026-04-01",
-          "reportEnd": "2026-01-31",
-          "accession": "0001193125-26-137916",
-          "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526137916/urbn-20260131.htm"
         }
       ],
       "quarter": {
-        "periodStart": "2026-05-01",
-        "periodEnd": "2026-07-31",
+        "periodStart": "2026-08-01",
+        "periodEnd": "2026-10-31",
         "form": "10-Q",
-        "filed": "2026-09-09",
-        "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526386468/urbn-20260731.htm",
+        "filed": "2026-12-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm",
         "fiscalYear": 2026,
-        "fiscalPeriod": "Q2",
+        "fiscalPeriod": "Q3",
         "metrics": {
           "revenue": {
-            "value": 1661915000,
+            "value": 1665083000,
             "unit": "USD",
             "usGaapTag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-            "start": "2026-05-01",
-            "end": "2026-07-31",
+            "start": "2026-08-01",
+            "end": "2026-10-31",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "form": "10-Q",
-            "accession": "0001193125-26-386468",
-            "priorYearValue": 1504755000,
-            "priorYearStart": "2025-05-01",
-            "priorYearEnd": "2025-07-31",
-            "yoyPercent": 10.4
+            "accession": "0001193125-26-493194",
+            "priorYearValue": 1529350000,
+            "priorYearStart": "2025-08-01",
+            "priorYearEnd": "2025-10-31",
+            "yoyPercent": 8.9
           },
           "operatingIncome": {
-            "value": 288739000,
+            "value": 172079000,
             "unit": "USD",
             "usGaapTag": "OperatingIncomeLoss",
-            "start": "2026-05-01",
-            "end": "2026-07-31",
+            "start": "2026-08-01",
+            "end": "2026-10-31",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "form": "10-Q",
-            "accession": "0001193125-26-386468"
+            "accession": "0001193125-26-493194"
           },
           "netIncome": {
-            "value": 240651000,
+            "value": 134075000,
             "unit": "USD",
             "usGaapTag": "NetIncomeLoss",
-            "start": "2026-05-01",
-            "end": "2026-07-31",
+            "start": "2026-08-01",
+            "end": "2026-10-31",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "form": "10-Q",
-            "accession": "0001193125-26-386468"
+            "accession": "0001193125-26-493194"
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
-        "filed": "2026-09-09",
-        "reportEnd": "2026-07-31",
-        "accession": "0001193125-26-386468",
-        "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526386468/urbn-20260731.htm"
+        "filed": "2026-12-10",
+        "reportEnd": "2026-10-31",
+        "accession": "0001193125-26-493194",
+        "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
       }
     },
     {
@@ -720,7 +720,7 @@
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-10-28",
@@ -812,7 +812,7 @@
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-10-30",
@@ -904,7 +904,7 @@
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-12-08",
@@ -996,7 +996,7 @@
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-12-03",
@@ -1088,7 +1088,7 @@
           }
         }
       },
-      "verifiedAt": "2026-12-10T11:55:28.483848+00:00",
+      "verifiedAt": "2026-12-11T12:40:13.623371+00:00",
       "quarterFiling": {
         "form": "10-Q",
         "filed": "2026-11-05",
