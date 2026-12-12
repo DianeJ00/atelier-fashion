@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:41:05.425632+00:00",
+  "generatedAt": "2026-12-12T12:51:57.437056+00:00",
   "source": "ClinicalTrials.gov API v2",
   "status": "ok",
   "assets": [
@@ -497,38 +497,37 @@
       "asset": "pembrolizumab",
       "disease": "항암",
       "modality": "면역관문 치료",
-      "verifiedTrialCountInSearchWindow": 18,
+      "verifiedTrialCountInSearchWindow": 13,
       "trials": [
         {
-          "nctId": "NCT04042701",
-          "title": "DS8201a and Pembrolizumab in Participants With Locally Advanced/Metastatic Breast or Non-Small Cell Lung Cancer",
+          "nctId": "NCT03639948",
+          "title": "Neoadjuvant Phase II Study of Pembrolizumab And Carboplatin Plus Docetaxel in Triple Negative Breast Cancer",
           "status": "ACTIVE_NOT_RECRUITING",
           "statusKr": "진행 중·모집 종료",
           "phases": [
-            "PHASE1"
+            "PHASE2"
           ],
           "conditions": [
-            "Breast Cancer",
-            "Non-small Cell Lung Carcinoma"
+            "Triple-negative Breast Cancer"
           ],
-          "sponsor": "Daiichi Sankyo",
+          "sponsor": "University of Kansas Medical Center",
           "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
           "start": {
-            "date": "2020-02-10",
+            "date": "2018-09-04",
             "type": "ACTUAL"
           },
           "primaryCompletion": {
-            "date": "2025-07-21",
+            "date": "2022-01-27",
             "type": "ACTUAL"
           },
           "completion": {
-            "date": "2027-03-31",
+            "date": "2027-11",
             "type": "ESTIMATED"
           },
           "lastUpdatePost": null,
-          "primaryMeasure": "Dose-limiting toxicities (DLTs), Part 1",
-          "hasResultsPosted": false,
-          "url": "https://clinicaltrials.gov/study/NCT04042701"
+          "primaryMeasure": "Pathological Complete Response (pCR) Rate",
+          "hasResultsPosted": true,
+          "url": "https://clinicaltrials.gov/study/NCT03639948"
         },
         {
           "nctId": "NCT03179930",
@@ -1965,14 +1964,14 @@
   ],
   "errors": [],
   "verifiedTrialCards": 59,
-  "comparisonTo": "2026-12-10T11:56:23.052389+00:00",
+  "comparisonTo": "2026-12-11T12:41:05.425632+00:00",
   "changeCount": 1,
   "changes": [
     {
       "ticker": "MRK",
       "asset": "pembrolizumab",
-      "nctId": "NCT04585750",
-      "url": "https://clinicaltrials.gov/study/NCT04585750",
+      "nctId": "NCT03639948",
+      "url": "https://clinicaltrials.gov/study/NCT03639948",
       "sourceLastUpdate": null,
       "type": "표본에서 새로 포착",
       "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
