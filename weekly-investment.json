@@ -10,15 +10,6 @@
       "note": "공식 공시 사실, 세부 원문 확인 필요"
     },
     {
-      "tier": "공식 공시",
-      "ticker": "CAL",
-      "date": "2026-12-08",
-      "title": "SEC 10-Q 매출 USD 792.2M / 전년 대비 +0.3%",
-      "context": "Famous Footwear 동일매장매출 · GAAP 법인 단위; 브랜드별 지표 별도 확인",
-      "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm",
-      "note": "공식 공시 사실, 세부 원문 확인 필요"
-    },
-    {
       "tier": "기사 제목·미검증",
       "ticker": "ANF",
       "date": "2026-12-09",
@@ -26,15 +17,24 @@
       "context": "Hollister 동일매장매출·영업이익률 · 공식 IR 교차 검증 전",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeGZlWF9mUVl5bWhIZjFuY1pLZ0FadkZaa1lLNWh5TEJycUVGb2VjcXYtQUg3X0RzRFJLWHFTeTg5dHVJTzhoS2NyUGdrbXU2VWpQUW92VzBGQnprM3hMd3JEMDNnN2RrMndHNmMyMUJLT0pkQkxveWxCZFpSbnhkdm1hZS1ab00?oc=5",
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
+    },
+    {
+      "tier": "기사 제목·미검증",
+      "ticker": "LEVI",
+      "date": "2026-12-09",
+      "title": "Levi Strauss Museum Showcases ‘A Life in Denim’ with Long John’s Wouter Munnichs - WWD",
+      "context": "미국 직접판매 동일매장매출·재고 · 공식 IR 교차 검증 전",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdWtWcVc2dVhfMC0zRlE1NnF5WUdzSXhvMlpCUDNtR3hMbmF5dERVc3lua1BTdHpHeU5ldUI1Q2ROSkhPdDNOVlVYbmpkY1dnaTdWUlVBbVBDcDBYY2Y3TFhONWZXdGlrV1FTQ3Z2THNHdHA3RHFjWEpLSFY3SnJ2WjB1eW4zcmtQUndVcWtDcTdUWm83YWZkVHp1LWZhNnp5Vndhb3FLUkZYdm5ES0lsZjcxR210dw?oc=5",
+      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     }
   ],
-  "generatedAt": "2026-12-15T17:29:04.803787+00:00",
-  "periodStart": "2026-12-08",
-  "periodEnd": "2026-12-15",
+  "generatedAt": "2026-12-16T10:30:46.615138+00:00",
+  "periodStart": "2026-12-09",
+  "periodEnd": "2026-12-16",
   "classification": "공식 재무 사실 + 미검증 기사 제목/댓글 표본 + 투자 검증 질문",
   "summaryCounts": {
-    "newSECReports": 2,
-    "unverifiedHeadlines": 146,
+    "newSECReports": 1,
+    "unverifiedHeadlines": 160,
     "commentVideosSampled": 0,
     "commentSamples": 0,
     "verifiedQuarters": 12
@@ -62,29 +62,6 @@
         "title": "Urban Outfitters to relocate Free People's Rittenhouse Square store - The Business Journals",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnJwYTNFRTFPY1IzV2U5RFI0R0JrSGh4NDE0M0ItVy1hZ202NWVZaDFBSjVOM3lybmpBOWJjWjN0SGlyTGdLTkJHeHJZajlHU2NTOHU1Y1hrLUdOd0xicnVtMlVXNFd2dXlDd2lIblhMVkZGLXAtSzV4QTMyRFlqZEx3U2NfYVZ3d2h6dXdqQ1BlX044UnRrREhxY2xMOGw1WUZGbGRVMDJoaWYw?oc=5",
         "date": "2026-12-14"
-      },
-      "consumerSampleCount": 0
-    },
-    {
-      "ticker": "CAL",
-      "officialStatus": "quarter_verified",
-      "officialText": "SEC 10-Q 매출 USD 792.2M / 전년 대비 +0.3%",
-      "officialPeriod": "2026-08-02~2026-10-31",
-      "officialSource": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm",
-      "latestReport": {
-        "form": "10-Q",
-        "filed": "2026-12-08",
-        "reportEnd": "2026-10-31",
-        "accession": "0000014707-26-000178",
-        "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm"
-      },
-      "newsTitleCount": 2,
-      "nextCheck": "Famous Footwear 동일매장매출",
-      "riskToTest": "매장 부진과 차입 부담",
-      "headline": {
-        "title": "Famous Footwear to close 50 stores by the end of the year - Retail Dive",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlBmZzM3UkRVYnJNVzRPbEM2Y1cwMkt0S1E3ZmU5X3RselBJSGN2dWIxUl9GYXI4NVc2dzZaSXA5MTE4RkUxVllqOHIxLUR0X2xwXzVXS29WZEM5dHp2cF82bWJ1bFc3LVYwU1VvM1FiaE16QkwtZmpPVWU3S25lWnlBRDhTUkw2V3RsVzVB?oc=5",
-        "date": "2026-12-08"
       },
       "consumerSampleCount": 0
     },
@@ -147,13 +124,13 @@
         "accession": "0001628280-26-075650",
         "url": "https://www.sec.gov/Archives/edgar/data/39911/000162828026075650/gap-20261031.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 1,
       "nextCheck": "Old Navy 동일매장매출·Athleta",
       "riskToTest": "최대 브랜드 부진과 할인 확대",
       "headline": {
-        "title": "Gap Inc. Appoints Ashley Kechter as Brand President and CEO of Athleta - Gap Inc.",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHlDNGJPYmxuTEt6XzBxWVFrNkh3TVVaSEt0OHJLZXZvWlpBOHBXVFVJU2JpYWV2U2M1MW9qVlhjbFREUUJKNEtEWFBYUmo2SmVScFFCVzR0UkJ2djg0VnF3U0hSTDdIM0NvejQ5WlNSNHJKOHB1LXBrV2c1bVpwVnNrTENLUlJadFg0NjZwcVkzTUZxVlRUZ0cyb1g?oc=5",
-        "date": "2026-12-13"
+        "title": "Gap lays off more than a hundred at San Francisco headquarters, including senior staff - The Business Journals",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV2d0aXVqZFB3LVBReUgyOEtvbW1aeVRaOFQ4RUFyWHJRMUtfVnZKOFRlSURLZmJEMXRKcnk0TGQxZXdYOW0xRGNVZkhhSTVkMDhMbEp3Q2ZhdjJabklia0R0WVVYRzRWNmNBa0ZLQVRpUGpld3dySW40Z0t0aS1JZmhwQzlKMy1OaU44RmhYLVBzS181ZHRYODl5SWFMM0ZCem5MYWM0ZmhpRXowUmMxeA?oc=5",
+        "date": "2026-12-15"
       },
       "consumerSampleCount": 0
     },
@@ -266,9 +243,9 @@
       "nextCheck": "Aerie 성장·연결 영업이익률",
       "riskToTest": "성장 브랜드의 이익 기여 미흡",
       "headline": {
-        "title": "American Eagle opens new three-brand store at Perkins Rowe - WBRZ",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU0kwcWx2SWxwV3lIcFVfTWxnYWd6cDFmMTBTZ21pRE9vak5jTDJYeEFXeWNiRF9PX21vSFB3MUN5OXY2YTNtcEFNMWE3dS0ta3hidzZtektjczZJLVhGS1o0V2FmUlZVWUVDel91X0hwMHgtLW9oOXZLQTZFWUpaajB0STlPa3VlS2FwbXVn?oc=5",
-        "date": "2026-12-11"
+        "title": "Will Updated Earnings Guidance Change American Eagle Stock Narrative - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXdLTDY1aUQxQnQ5aWQzLW54QWI2MUg0M2tLSHc4cHFEaWFCWWxYaWJRT3g5N29Dall1TU9JeDZ4bTBTdHhzRjczNDJmS3dlMXFfVTEySTVCaDQ5cWtjeDF3bEtkZ2JlTHBNb3c4My1WSjVEbHhUaHkzVGEwUER6UHluZ1FybW5DdWtoNXVvVms1WWwzOXFGc2pvalVyaUJhNE5tSFozOUYxQQ?oc=5",
+        "date": "2026-12-16"
       },
       "consumerSampleCount": 0
     },
@@ -317,6 +294,29 @@
         "date": "2026-12-14"
       },
       "consumerSampleCount": 0
+    },
+    {
+      "ticker": "CAL",
+      "officialStatus": "quarter_verified",
+      "officialText": "SEC 10-Q 매출 USD 792.2M / 전년 대비 +0.3%",
+      "officialPeriod": "2026-08-02~2026-10-31",
+      "officialSource": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm",
+      "latestReport": {
+        "form": "10-Q",
+        "filed": "2026-12-08",
+        "reportEnd": "2026-10-31",
+        "accession": "0000014707-26-000178",
+        "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm"
+      },
+      "newsTitleCount": 1,
+      "nextCheck": "Famous Footwear 동일매장매출",
+      "riskToTest": "매장 부진과 차입 부담",
+      "headline": {
+        "title": "Popular shoe store chain to close 50 stores - KTLA",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSS0tdDBZYTJTUFdvZ2tVZ0hnb1JjSElMTW8xWHJDcldpNlYweEFhWWNNdF9WY2NyQVU0TzdlRm1CRlZVZnItb2FkNTJGWk5nNk1oXzdIMkFCLXFoaWVfVElrcXN1UHNQYVpZbVUxbWdWdkNURUtzNGhn0gF_QVVfeXFMTUJyRkdRbktIQ05xNFRGajktTjNDaFJxMmFkVklUel84VGdZRUtlQV9LcEh4RHMxWHJtRmdCZF9TenBaREpiVFhGSjBNbGFqNFdtMVg4THAxWS1LeE03b21veTJ5VGYwVVJXTmc4VmpFN19uSDM4NHNmSmRhLWtIYw?oc=5",
+        "date": "2026-12-15"
+      },
+      "consumerSampleCount": 0
     }
   ],
   "latestSEC": [
@@ -325,12 +325,6 @@
       "form": "10-Q",
       "filed": "2026-12-10",
       "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
-    },
-    {
-      "ticker": "CAL",
-      "form": "10-Q",
-      "filed": "2026-12-08",
-      "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm"
     }
   ],
   "rules": [
