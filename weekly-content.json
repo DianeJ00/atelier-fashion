@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T10:30:46.476019+00:00",
-  "periodStart": "2026-12-06",
-  "periodEnd": "2026-12-16",
+  "generatedAt": "2026-12-17T03:49:39.000514+00:00",
+  "periodStart": "2026-12-07",
+  "periodEnd": "2026-12-17",
   "summaryPolicy": "원문 공개 부분을 대조한 편집 요약 우선. 제목/주가 기사 의견만으로 업황 확정 금지. 검증한 RSS는 원제목 대신 요약·검증 지표로 표시.",
   "items": [],
   "reviewedExtra": [],
@@ -9,6 +9,18 @@
   "reviewedSourceCount": 0,
   "autoItems": [],
   "pending": [
+    {
+      "id": "bb88139b8deee503cb",
+      "title": "Abercrombie & Fitch brings back Ruehl",
+      "url": "https://www.retaildive.com/news/abercrombie-fitch-brings-back-ruehl-subbrand/886010/",
+      "date": "2026-12-16",
+      "source": "Retail Dive",
+      "tickers": [
+        "ANF"
+      ],
+      "status": "AI_API_KEY_미설정",
+      "reason": "본문 자동 요약 전"
+    },
     {
       "id": "5c382c2dbc8429d211",
       "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
@@ -22,108 +34,99 @@
       "reason": "본문 자동 요약 전"
     },
     {
-      "id": "rss-fa9c556a88d779e",
-      "title": "Will Updated Earnings Guidance Change American Eagle Stock Narrative - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXdLTDY1aUQxQnQ5aWQzLW54QWI2MUg0M2tLSHc4cHFEaWFCWWxYaWJRT3g5N29Dall1TU9JeDZ4bTBTdHhzRjczNDJmS3dlMXFfVTEySTVCaDQ5cWtjeDF3bEtkZ2JlTHBNb3c4My1WSjVEbHhUaHkzVGEwUER6UHluZ1FybW5DdWtoNXVvVms1WWwzOXFGc2pvalVyaUJhNE5tSFozOUYxQQ?oc=5",
+      "id": "rss-db316a4cf219700",
+      "title": "Why L’Oréal Is Spending $640 Million On Armani",
+      "url": "https://www.youtube.com/watch?v=M7w3hD1KUr0",
       "date": "2026-12-16",
-      "source": "Yahoo Finance",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-397370dead9e387",
-      "title": "CAVA Group (CAVA) Brings Back Seasonal Favorites And Opens Its First Nevada Restaurant - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSkRiT1JfWjJRYVZSSy01WTc0eHJVOGFMaG5YLUhhNm95bjZ2NzZ4WTF5dG11TVdTU2JVSUtvN2xid0RjMzdVOVFRZ05PSFFpaWpQWl9Qdl9HWjdsRUxoR0p5aTllRE11TlFMR2R3Uk5tNl9YRWs0X1ZPcGFrQUZRa21lY3JxU280NlJmWkdHSkFjajEzSWxz?oc=5",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-c424bfec9a921de",
-      "title": "Regeneron Pharmaceuticals Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQ2FvTkttUV92RzVEM3YyVzEwVnB2TUlMcTFaYkxVTm1CbGpmUEJFSDNBSFBoVHMyVjVXcXZEQzdBa2NqZGowbUE0Q3VPUm9obGJ3Mi13R2pBWlRXNWc4czMxQW12QVp1Q2hQZnhtTmh1bTJMMExMTldrbW1MaDQ1U2plNHJHbkQ5R2J6RV9MYlBZay1aa216cm9LRmJaZnJ3RmhETVg2YjlGV0ViMDhIdUd5V2ZxamNzWmN6QlVhaVgyQ21GeUtvSFdQdmJqYW8yVjFWd1VtSE1NZHloaW1DM3VOamY5WkRfMW8wT0ZOQ2dUb09NdkV3?oc=5",
-      "date": "2026-12-15",
-      "source": "MarketWatch",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-1bdac9e34c8b8e0",
-      "title": "Neurocrine Biosciences Highlights Proven R&D Execution and Multiple New Growth Opportunities at 2026 R&D Day - PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOFQzUTJuSVE3QTJsMWxNRF9wRmJJWUdzaVUxTGpRakdCbjB0bUdVWXFjWWhnYy14T2Y4Q3AxS1NJcmpfMDV2RzltTjV2c3FjaVcwWmNmY0QyMmxnSGctbjFkNUZQREppdHRlXzQ1MU10XzY4N21SSTlBRzRkYTFxMGNmQXIwWVZZd0NQSG5EOGJCcmprSzJOak1oX01wbGxVckZvQWV6RXNUOFpZbmNnTXh2TFNFb05WVHpxM2lkRVhZMGpkbkZseXRMMHZLT0hPQlpWTC1ocFVrODJ5T25LUEhBVVV2b3JvUkRGbGNReFE1STU1?oc=5",
-      "date": "2026-12-15",
-      "source": "PR Newswire",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-154c49d5ccfbf4c",
-      "title": "Gap lays off more than a hundred at San Francisco headquarters, including senior staff - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV2d0aXVqZFB3LVBReUgyOEtvbW1aeVRaOFQ4RUFyWHJRMUtfVnZKOFRlSURLZmJEMXRKcnk0TGQxZXdYOW0xRGNVZkhhSTVkMDhMbEp3Q2ZhdjJabklia0R0WVVYRzRWNmNBa0ZLQVRpUGpld3dySW40Z0t0aS1JZmhwQzlKMy1OaU44RmhYLVBzS181ZHRYODl5SWFMM0ZCem5MYWM0ZmhpRXowUmMxeA?oc=5",
-      "date": "2026-12-15",
-      "source": "The Business Journals",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-29fab4f15b18328",
-      "title": "Charlie Constantinou Designed Under Armour Outerwear 🔥",
-      "url": "https://www.youtube.com/watch?v=N_Bx3apNrOg",
-      "date": "2026-12-15",
       "source": "Fashion Roadman",
       "status": "분석 대기",
       "reason": "영상 자막·내용 미확보"
     },
     {
-      "id": "rss-339d936d1312009",
-      "title": "Merck & Co. adds maintenance win to Phase III TL1A success in ulcerative colitis - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XYmY3cGR3MlNpNFhKaVEyYjhjd09pNVFfZm95TEdVWExlSWx5djBUNHM4N0Z1eFAzdHB6djg1bDVGQXRoNDVUUFVGSGlLN0U0dHBz?oc=5",
-      "date": "2026-12-15",
-      "source": "FirstWord Pharma",
+      "id": "rss-d6af9bd8a4839af",
+      "title": "Balenciaga Made Horrible Timberland Boots…",
+      "url": "https://www.youtube.com/watch?v=7pYw5Fs-310",
+      "date": "2026-12-16",
+      "source": "Fashion Roadman",
+      "status": "분석 대기",
+      "reason": "영상 자막·내용 미확보"
+    },
+    {
+      "id": "rss-0eea63d4b449b25",
+      "title": "Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals - STAT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1lDSnlTVVhiVlo4QkpSUWV1N1A3XzJTOXRGcWJueTJuUkZiQ3JaQ0Y5UUtBc0NkYzd1dVJNZnFxYzFLNVdZOHZUdU5QcEwtRjBab00wY1FfaEo3SzJ4bmhldVNaaE1DRDJvNWhiUUtwUmRtMHlnSWw3RFdVQnNLNDlYRElmVHVXRjhVQmZ6bk5iWmFRcGhFcjRjLTFKRUNWdGNyZGM0TkcwRzh3ZG9jVS02VDZqZFVxeVNNaWZJbEZYLTlndlRiN0xR?oc=5",
+      "date": "2026-12-16",
+      "source": "STAT",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-233c67564260244",
-      "title": "Pfizer forecasts lower 2027 earnings as $5 billion patent cliff threatens blockbuster drug sales - The American Bazaar",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmN1YVl4aFp2MXlwSnVKbXFIdU9vZnFfeERTTnhPa21TWXMwRTR4aVk2VUk2cXVhRUY3VFNyTXB0dndEZ3l3WGNuTTFJaDh6b3hNVTYyaDhZSENwd3RQQ0ZXWFpBMk9LaUxQd3hROFFpR3Z2VmVwZnpkT1pvSHVSQ0RaZjVCNE1YR29LWGJEdDQ2OHJJSWdyYVFNVllLd1NZRFhva0lqSnNzTVlaTDVhbTd6TXBueWs?oc=5",
-      "date": "2026-12-15",
-      "source": "The American Bazaar",
+      "id": "rss-7e878ec79db7938",
+      "title": "Zara Owner Tops LVMH in Market Value for First Time Since 2017 - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2NYLUJ2aDQ1MlJ5U0RQSlN6QndBc21mYU83dmRkV08xLURDM2dmT0tMSDdiOFQ4TzFjalFTaFJQUGdrZ1dfWHNIcTJETlBDQmVOLXRDeGhQOVd0eWllNmJXMXk0MEZLQnNIek15THJ0S0N1YVdlbUNMSnpzenI2WmoxdDQ1MW94czdoU1hqOHpGbnM3cVQtVHBUS1ljd3lYVnIta3M1YUFORGVBZXRhQTE4OA?oc=5",
+      "date": "2026-12-16",
+      "source": "Bloomberg",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-3ae54b9cb4bc564",
-      "title": "Starbucks Stock Up 20% in a Year: Should Investors Buy, Hold or Sell? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVl4bHE5Unp0S0FzTEM1ZWVwbmNsT2VrYjMyR2trYkRJMlNfYTNPZzk0Z1BIQkZObVVKWENmWDR0Y21UbGxrUnVvZkxWYzVPeUhXS3htdmNUVWpyS0VBNzZza0Y5MXZVTkdySWRMRV9sTF9vNlVwYXdvSEdMQU9RYUxFRDIySkJXWW0yX00xcDZTRGc?oc=5",
-      "date": "2026-12-15",
-      "source": "Nasdaq",
+      "id": "rss-489930c514955c5",
+      "title": "Costco announces 6 new warehouse locations to open early next year - MyNorthwest.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rbmZMVWMwQzlQVVZ1ekVzRWhzS1AxQzRuZkE4ZVZVY3JaLXFfa1RJdkc3RGlJcTdQUjNsQ0ZpLWxFanM1TUY3YjYwLTlqVW9NakVFMGdNaXZJV2w4TEV5Ulp5ZllsWGEydWtn?oc=5",
+      "date": "2026-12-16",
+      "source": "MyNorthwest.com",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-96b36b1e9858473",
-      "title": "Top 3 Biopharma Quality Companies Measured on Return on Equity: Arbutus Biopharma (NASDAQ:ABUS), Halozyme Therapeutics (NASDAQ:HALO) and Alnylam Pharmaceuticals (NASDAQ:ALNY), Which Figure Holds Up Best? - Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOWmxSbUJZNnFpaElINWNDcXBVRFNBanBxMmhFNnpzTzFNVC1GbHNIU1dlV1NaanZtQm9XNmp6MTN4Wmd0MWoyZW5fa2JWd3dTaV9vbDNzTmRKRUtlcVFjTlJmNVV6N05NTFdLM3NmZ0RERjFWOEhYSUpLTVJ0MGVOd3UxRjBwMG9pUmxQaXJTb1N1ZWx3TWZqVXFDS2hxczNBSHNDMDFsb1VKUFRnQW1WZkRocFEzY2tCdldDTXZzSHdpZGZjcEFlM0RKcGRPSnFfa1A4QURYZDBtc3c3MmJicU5FeS1YaTE0ZWN0TF81T0Zyb0I1OWVSVDV6bmlzXzV2VVdtZUJlcm1wOTNyYWtZRzNXMkVzWlEyc3pnVmZ2b1p3b0xyamdELV9NSHFPMkJkblBWeWVmQnU3NHZoNFFIVFg0bkUyVGtEY2ZqWUZR?oc=5",
-      "date": "2026-12-15",
-      "source": "Kalkine",
+      "id": "rss-c0cda2b884a5fb8",
+      "title": "BNP Paribas Exane initiated coverage on Estee Lauder with a new price target - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDBvcW1VRHJURjdaVjhJRVQ4ZEVsRmtCb3dOQ21XSElCV2VLSU9fV045ZnZnbF93ZzBMMWR2UjFZZmU3TjFSRUZNN1RONDdkYXZIRHBMMmtDanZwT3N5LW1sY3lHT3lrMDFKc21wNzBYLWRZTl9ZWmNtc1FSSmZ4VUZfWTl0cUZaREY3bng3T3JxTEtEWkNfWVkyRUl4QlQ3dkpRbg?oc=5",
+      "date": "2026-12-16",
+      "source": "Quantisnow",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-80e6943c8fdeef6",
-      "title": "ASH: Pfizer oncology chief lays out Elrexfio’s path to challenge J&J’s multiple myeloma dominance - Fierce Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkpnZUNxVGVpQy1jOEVPS2N5VHRyME1MNkhpbnFiakpVN2w1dGI0aFRQQlFXaERKaE1EU3AtMktsTzJ2aDEtUFJjR19ndnQwRzA1cGVydE9qQzZ2RWNvRUV3ZUY2ZV9EOXE3cjVERDNLcUhpeGxuZzhidF96Q2QzM1lZcW1iTFhyUnhINXZZbG00Y0M0LWRYT2ZTV0tXNWRvcFFBclR5aXpTNEt5VFpFOEwxRWxqaEFyV1h3anBvUWI1Zw?oc=5",
-      "date": "2026-12-15",
-      "source": "Fierce Pharma",
+      "id": "rss-c4a40b354a2daa2",
+      "title": "How Biotech Startup RefinedScience Is Validating Its Moat - University of Colorado Anschutz",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3NnTFoyT3plZUoxNkFpMEZMUmZ5akpEZnBwZ05feUlQc0xQN1ZCVm5aSlR5bEpHbkpPblZVXzhuNzRJajVGMUN2SUNMakVDLTRQaUlnNl9lZDBxMkRxS21RUWVzR1BmMXFvWDJ4ZS1SY3Z6cGZDNEl4QXFUSnpfM3FtbkFMbjNrb0x2VmVFTWw5M2pFd2h6ZnhXRjZXMW9mU0HSAbIBQVVfeXFMT0NUb3BzWHNwRUkwNFg1UTlTV2RRSUExNHhLNEhUQnRMLWJmSzl0VU9HYkg2dndCdF9XM1FSZGVHZi1uWmpDVnppcUxfVHhma2hhMGgxaE91MUl6U0M5QnplemFDTVg1dHFiY0J5bHNOaUZ6LWZ2bk0tN3lQVnFJZmx6cXFlLUVtdXRoSFh5M3JTbUFtcjYySjB5MHJjYUZJTVUzaWJ5Q2xGOWFIYU1KbVRuQQ?oc=5",
+      "date": "2026-12-16",
+      "source": "University of Colorado Anschutz",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-2787bbe3a183b9e",
+      "title": "Bristol Myers Squibb vs. Vertex Pharmaceuticals: Which Healthcare Stock Is a Better Buy for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM0tSNXlCT3M5LTc1VVNXZmFUektXRUFlcmotaGJYVmd5YlhuUWN2bm80WXM2TEJ6SFVYVFhKOHhxemxZcmlYbEFLR3hWU3F0NzB5VkNTZzJwVE9IRVg1MU53TUNtWkkzMHJ1TDNoNlZ6cXJGY1dHMHJvVzZDUXYwendybXdsZHVycUx4Y0V5VHU2WG13SDJyOVREdDAxX1VWU0llRVNySlVXSk1TUDVNMUk4OGxJWUtCV2tyWW9hczFOWGVCcVduVVFOUUZIMy1TbkU3N1hoUGdRYW95VV9ibA?oc=5",
+      "date": "2026-12-16",
+      "source": "The Motley Fool",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-56ff3cb0f34319f",
+      "title": "Banner drops at Tommy Hilfiger and Calvin Klein's European HQ, with a message for animals - Animal Equality",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3JWVUNlb3RtUldMd1dLUGZBcU95MWh5ejlRMFo0c2NCSEpudzZqX2RkM0pkMTRMbmUyd01xZ3pfb0VZVnRqem9BVHFWZHJaSG5TTlY2TjFHNWNreGdTS2RUOGJydHZzQW5naU93LVI3TDRMTFpua2VhSGVrNFh4cmFsNkdZeno5b3lZR3Q4ZkJObXFuR3JfSVRiYUlJRkxscFdoM2R3WQ?oc=5",
+      "date": "2026-12-16",
+      "source": "Animal Equality",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-14a094db64784c4",
+      "title": "Glow Recipe debuts in 1,000 Ulta Beauty stores - Mass Market Retailers",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWkltbXB6R1FmaV9VbXN2TV9BMHB6RWZhLTJPTUJMUGMxd2JiZWxxdThuWFhxLWUtMjFYaVpod1Z5V1ppQ1k1ZVdKZ1g5MWlTWnQ3TGVfZWJCRXd2WmFESEYtV0J0YmotNzkxVWp3ZmFMNmV6bzFFQ2pjdHF1c1g3VWpaRHpkdw?oc=5",
+      "date": "2026-12-16",
+      "source": "Mass Market Retailers",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     }
   ],
-  "pendingCount": 160,
+  "pendingCount": 161,
   "sourceErrors": [],
-  "sourcesChecked": 1,
+  "sourcesChecked": 2,
   "aiStatus": "key_required",
   "editorialUpdatedAt": "2026-11-05"
 }
