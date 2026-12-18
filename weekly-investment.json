@@ -1,39 +1,21 @@
 {
   "highlights": [
     {
-      "tier": "공식 공시",
-      "ticker": "URBN",
-      "date": "2026-12-10",
-      "title": "SEC 10-Q 매출 USD 1.67B / 전년 대비 +8.9%",
-      "context": "Free People 동일매장매출·Nuuly 마진 · GAAP 법인 단위; 브랜드별 지표 별도 확인",
-      "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm",
-      "note": "공식 공시 사실, 세부 원문 확인 필요"
-    },
-    {
       "tier": "기사 제목·미검증",
-      "ticker": "ANF",
-      "date": "2026-12-09",
-      "title": "Abercrombie & Fitch Revives ‘Ruehl’ Online - WWD",
-      "context": "Hollister 동일매장매출·영업이익률 · 공식 IR 교차 검증 전",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeGZlWF9mUVl5bWhIZjFuY1pLZ0FadkZaa1lLNWh5TEJycUVGb2VjcXYtQUg3X0RzRFJLWHFTeTg5dHVJTzhoS2NyUGdrbXU2VWpQUW92VzBGQnprM3hMd3JEMDNnN2RrMndHNmMyMUJLT0pkQkxveWxCZFpSbnhkdm1hZS1ab00?oc=5",
-      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
-    },
-    {
-      "tier": "기사 제목·미검증",
-      "ticker": "CPRI",
+      "ticker": "TPR",
       "date": "2026-12-15",
       "title": "Tapestry Brands: The Complete Guide to Coach and Kate Spade New York (2026) - Oui Speak Fashion",
-      "context": "Michael Kors 매출·정가 판매 · 공식 IR 교차 검증 전",
+      "context": "Coach 성장·Kate Spade 손익 · 공식 IR 교차 검증 전",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15Uk4zUFhUbFlzZDBNWjg4MFN2MkxMM3BQLXpvTllOakZfTVQzZmRGTHZrTUl3a3hwbThjdWxRVElscnZ0S09za29SYkJSRHUyaXNKVFl3QzNBUVZhbDJJ?oc=5",
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     }
   ],
-  "generatedAt": "2026-12-17T03:49:39.134963+00:00",
-  "periodStart": "2026-12-10",
-  "periodEnd": "2026-12-17",
+  "generatedAt": "2026-12-18T03:03:01.894029+00:00",
+  "periodStart": "2026-12-11",
+  "periodEnd": "2026-12-18",
   "classification": "공식 재무 사실 + 미검증 기사 제목/댓글 표본 + 투자 검증 질문",
   "summaryCounts": {
-    "newSECReports": 1,
+    "newSECReports": 0,
     "unverifiedHeadlines": 160,
     "commentVideosSampled": 0,
     "commentSamples": 0,
@@ -42,29 +24,6 @@
   "secStatus": "ok",
   "consumerStatus": "key_required",
   "companies": [
-    {
-      "ticker": "URBN",
-      "officialStatus": "quarter_verified",
-      "officialText": "SEC 10-Q 매출 USD 1.67B / 전년 대비 +8.9%",
-      "officialPeriod": "2026-08-01~2026-10-31",
-      "officialSource": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm",
-      "latestReport": {
-        "form": "10-Q",
-        "filed": "2026-12-10",
-        "reportEnd": "2026-10-31",
-        "accession": "0001193125-26-493194",
-        "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
-      },
-      "newsTitleCount": 2,
-      "nextCheck": "Free People 동일매장매출·Nuuly 마진",
-      "riskToTest": "재고·물류 투자와 FCF 부담",
-      "headline": {
-        "title": "Urban Outfitters to relocate Free People's Rittenhouse Square store - The Business Journals",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnJwYTNFRTFPY1IzV2U5RFI0R0JrSGh4NDE0M0ItVy1hZ202NWVZaDFBSjVOM3lybmpBOWJjWjN0SGlyTGdLTkJHeHJZajlHU2NTOHU1Y1hrLUdOd0xicnVtMlVXNFd2dXlDd2lIblhMVkZGLXAtSzV4QTMyRFlqZEx3U2NfYVZ3d2h6dXdqQ1BlX044UnRrREhxY2xMOGw1WUZGbGRVMDJoaWYw?oc=5",
-        "date": "2026-12-14"
-      },
-      "consumerSampleCount": 0
-    },
     {
       "ticker": "TPR",
       "officialStatus": "quarter_verified",
@@ -78,13 +37,13 @@
         "accession": "0001116132-26-000031",
         "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm"
       },
-      "newsTitleCount": 1,
+      "newsTitleCount": 2,
       "nextCheck": "Coach 성장·Kate Spade 손익",
       "riskToTest": "Coach 성장 둔화와 Kate Spade 적자 지속",
       "headline": {
-        "title": "Tapestry Brands: The Complete Guide to Coach and Kate Spade New York (2026) - Oui Speak Fashion",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15Uk4zUFhUbFlzZDBNWjg4MFN2MkxMM3BQLXpvTllOakZfTVQzZmRGTHZrTUl3a3hwbThjdWxRVElscnZ0S09za29SYkJSRHUyaXNKVFl3QzNBUVZhbDJJ?oc=5",
-        "date": "2026-12-15"
+        "title": "Tapestry, Inc., Releases FY2026 Corporate Responsibility Report Tracking Progress Against 2030 Goals - Tapestry, Inc.",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUxIZndrZ1ZoVDdZQVZZenlwenlsOFJQLVhQN1M5TTZKV0xUOVhUSUxXQkxDR1k4QUctcXRveGlLVEJoZ0VNRGVmd3cwU2xfMjNleU1RNjdUSHpFM2VQZFFiUTdRd2NpcllzNlJxeUROX3hjRFZLM2R4UGQ5cklBSGlCSExUWWJkVlVBUUI5bjdfVmZ1V1o3Q2pMWHRCOHhWLUl5VDg1eHBFTkxwQ3M0YXRVNUZHZTkwRVByeV9tLTJpYUZQ?oc=5",
+        "date": "2026-12-16"
       },
       "consumerSampleCount": 0
     },
@@ -105,9 +64,9 @@
       "nextCheck": "평균 판매단가·아시아 수요",
       "riskToTest": "가격 인상 이후 수요 둔화",
       "headline": {
-        "title": "Former Ralph Lauren executive Paula Conhain appointed chief communications officer at Lululemon - Fashion United",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMGg0SDlDN2ZMbjc0UVZDLTZuT3NGN1Npcmk4NkFlaUhfeWFDdDJrRVFQUEhGbWRrQnhSR1EwMHZRY0tMRjJqU1FhS1Y4OW1ZYmRNMm5YRDVZVE9MTWlFZ2E5VDhZaUtrelRIN0VGN1MyWG5wNmRoRmFXTW82V21SRVJ4Ui1TOGNwZS1ya2ZTVU5hZmNkWGdkc1NBTW9Pd193eG1MR3p6LTVEcWx3Y1BkY3NNWXAzUTFUWFV1NmNmRVhxZ09fZmc5TElXVHNENVNsQVoyV3ZEYWR2V1BELW9Lag?oc=5",
-        "date": "2026-12-14"
+        "title": "Ralph Lauren vs. PVH Corp.: Which Stock is the Better Investment Bet? - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWFA0Rlp6SnFEc0x3X0hfcG51RkkwMHFoSjNTVU1HVVlsNkJxZ282eWxzRnJVQ0NiZkNjZFlqd2VKTi1jc0lqUzFONGxkNVpKVVpBYkNYaUFGd0gxQjlNeXQxR2FiX1duamJLbmt2Vy1sWG96ZlZZNmZweU50ZlhFclctQlpQTzRrcFQ0UW5xSzRuR095M3E4UmE2VlV6WWVVcGRVejZQMUxoQ0FNVVdueVllUWxsOTlPcm1kR2dn?oc=5",
+        "date": "2026-12-17"
       },
       "consumerSampleCount": 0
     },
@@ -124,14 +83,29 @@
         "accession": "0001628280-26-075650",
         "url": "https://www.sec.gov/Archives/edgar/data/39911/000162828026075650/gap-20261031.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 0,
       "nextCheck": "Old Navy 동일매장매출·Athleta",
       "riskToTest": "최대 브랜드 부진과 할인 확대",
-      "headline": {
-        "title": "Fashion giant slashes staggering number of top jobs at Bay Area HQ as sales slump - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY0pWTHdmU3lQWDFubGV2cU9YS0hLUHNWai1OZm1icGt0bDJOS2JBU1o3bk4wM3djZDJKSFE1WklWbUg4Y0VKU2dNVlZ2R3JUTFZZZEZiZTNxcjh2ODZwa1hlemtsSUZiMmFkZ0U0bmNJaFg4LVNkZVNYa1BsOXRkbHB0ZnJCZm42OHFGUzhaZHJsQjJMdm14czhVdjNlZWlkZWVBS3BSWQ?oc=5",
-        "date": "2026-12-16"
+      "headline": null,
+      "consumerSampleCount": 0
+    },
+    {
+      "ticker": "URBN",
+      "officialStatus": "quarter_verified",
+      "officialText": "SEC 10-Q 매출 USD 1.67B / 전년 대비 +8.9%",
+      "officialPeriod": "2026-08-01~2026-10-31",
+      "officialSource": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm",
+      "latestReport": {
+        "form": "10-Q",
+        "filed": "2026-12-10",
+        "reportEnd": "2026-10-31",
+        "accession": "0001193125-26-493194",
+        "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
       },
+      "newsTitleCount": 0,
+      "nextCheck": "Free People 동일매장매출·Nuuly 마진",
+      "riskToTest": "재고·물류 투자와 FCF 부담",
+      "headline": null,
       "consumerSampleCount": 0
     },
     {
@@ -147,13 +121,13 @@
         "accession": "0000094845-26-000047",
         "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000047/lvis-20260830.htm"
       },
-      "newsTitleCount": 1,
+      "newsTitleCount": 2,
       "nextCheck": "미국 직접판매 동일매장매출·재고",
       "riskToTest": "미국 직접판매 성장 정체",
       "headline": {
-        "title": "Former Levi’s CEO Chip Bergh settled the debate on how often you should wash your jeans - Upworthy",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjJsV3h3THZBaWpHdVBUbXE1cmV2U2lpZXNfWFNNWmFMaHF0YXpJWFVmUlZpZjNybWotSTFLc01lSXVrVTBuX2QycHJuZTFKdUNvZlpWRFF2Tk9KdXVDY0l5Ql9PWlptMGt0NEtCQndKMzNMZjZRZTBxVGFWYS1RRTBRQ08?oc=5",
-        "date": "2026-12-13"
+        "title": "Levi’s Top-Shelf Flagship Jeans are Selling Well Below Retail Right Now - Gear Patrol",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVkIyWnJtRFBoTFN3bDdPTnVsdFVFUzg3VVNGUW9weGx3VXhmTTZLWkdJYWFiV1RVVmtHajdQYnoycWFWV3F0UzhnOGEza2RGRzkzYlA2aTBQbkJYaXlwMW1tR28wcDVna0xMOXhubWNWd0dmTThCdm95VFVRNXlwZ1dVMkJxQQ?oc=5",
+        "date": "2026-12-17"
       },
       "consumerSampleCount": 0
     },
@@ -174,9 +148,9 @@
       "nextCheck": "Michael Kors 매출·정가 판매",
       "riskToTest": "브랜드 회복 지연",
       "headline": {
-        "title": "Capri Holdings (CPRI)'s True Worth: A Complete Analysis of Its Market Value - GuruFocus",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZGVzUGtYTzl2cHp1MzgxZ0RYX1NRNGcxdnpJdjZfYWxwT2tUYWpRVTZOaE1RdmFOU3RsanV0OHpxSTh2TWhJZ012VlVYSkVaQUU5OF9Eb3RRNzg3NF9jVFZQTURDaFJFa0diUFNUblo5ZGRtdm15V29jQlhRRGd1M293RUJMRVU3SlpodEhmRzgxQ2Y0ekt3TmNPa2tNSUxUODlvVVN1eDNiOE0xQWtF?oc=5",
-        "date": "2026-12-15"
+        "title": "Analysis: Leaner Capri pins Michael Kors revival on new CEO - FashionUnited UK",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGYzeFFsY0dLaVJhU2c4bDJCT3F1b2Y1OHhqNm1EaEd3WTFvRmJKNk1zUnRnUGIxeFVzbXVVNmtnVXdtbWVOb3J4X09XbWdUOGVWZ1ZHWi1NX3NMV19RTTNHLWkyZVc1NmFzRG5DdWJJQm9ES09acWUwTmpyLXVhLTh2a1RGSTFIT0g1Wk5meXEzU3M2NlA0ZWF2RWUxTUpnam45YVBQT3NkLUo1UzUtVw?oc=5",
+        "date": "2026-12-17"
       },
       "consumerSampleCount": 0
     },
@@ -193,14 +167,10 @@
         "accession": "0000103379-26-000135",
         "url": "https://www.sec.gov/Archives/edgar/data/103379/000010337926000135/vfc-20260926.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 0,
       "nextCheck": "Vans 매출·재고",
       "riskToTest": "상품 관심도 대비 전체 매출 부진",
-      "headline": {
-        "title": "CMO of the Week: Vans’ Daniel Cherry III - Brand Innovators",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OZUo2WVJDek01YWZ0bHVHUW9kbk1KaVRaVjJBR2hJRkxJVXZURG80bzV0RXRVR01HODQ4Sk5ITDhwbGZWYU1VZXk1V05lRVZ4VVREM0c4NHpjY2xjMFhmUlhWVU9XS2xycW9Ibmk4RXlQd0h3MDJB?oc=5",
-        "date": "2026-12-14"
-      },
+      "headline": null,
       "consumerSampleCount": 0
     },
     {
@@ -216,14 +186,10 @@
         "accession": "0001018840-26-000058",
         "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 0,
       "nextCheck": "Hollister 동일매장매출·영업이익률",
       "riskToTest": "핵심 브랜드 성장 둔화",
-      "headline": {
-        "title": "Abercrombie & Fitch Revives RUEHL, Its Upscale Label, 17 Years After Closing It - Oui Speak Fashion",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94c2FKVVgzTDB3cFdiQ05TVWZ1TUMxdWlBdDhoTlhkS0JGb1VNNlZCQ3FmZjl3RXIxbF9VckNNWUhVVFpsTHNCTGlvWE56SEdtWlh0ZlZub2IzUjVRTHBmUEw0VmdQa3lsd1h5RA?oc=5",
-        "date": "2026-12-10"
-      },
+      "headline": null,
       "consumerSampleCount": 0
     },
     {
@@ -239,14 +205,10 @@
         "accession": "0001193125-26-488505",
         "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 0,
       "nextCheck": "Aerie 성장·연결 영업이익률",
       "riskToTest": "성장 브랜드의 이익 기여 미흡",
-      "headline": {
-        "title": "American Eagle Outfitters Inc (AEO) Stock Price, Quote, News & History - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aVVY5NXpYZm5Ib25vaWZ5MEdKY0YzM0tBems0RVl1d0hsVzB1RnlUbElhRmdWVklZZWNodjRHM2hRVkR2THBIUllB?oc=5",
-        "date": "2026-12-11"
-      },
+      "headline": null,
       "consumerSampleCount": 0
     },
     {
@@ -262,14 +224,10 @@
         "accession": "0000078239-26-000069",
         "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 0,
       "nextCheck": "Calvin Klein·Tommy 매출",
       "riskToTest": "핵심 브랜드 매출 부진",
-      "headline": {
-        "title": "Banner drops at Tommy Hilfiger and Calvin Klein's European HQ, with a message for animals - Animal Equality",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3JWVUNlb3RtUldMd1dLUGZBcU95MWh5ejlRMFo0c2NCSEpudzZqX2RkM0pkMTRMbmUyd01xZ3pfb0VZVnRqem9BVHFWZHJaSG5TTlY2TjFHNWNreGdTS2RUOGJydHZzQW5naU93LVI3TDRMTFpua2VhSGVrNFh4cmFsNkdZeno5b3lZR3Q4ZkJObXFuR3JfSVRiYUlJRkxscFdoM2R3WQ?oc=5",
-        "date": "2026-12-16"
-      },
+      "headline": null,
       "consumerSampleCount": 0
     },
     {
@@ -289,9 +247,9 @@
       "nextCheck": "PINK 성장·정가 판매",
       "riskToTest": "회복 기대 대비 판촉 확대",
       "headline": {
-        "title": "Say goodbye: $400M women’s retailer closing down for good by mid-2027 - AL.com",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdEFzLXN0cFV5SXVlTnRVdzdSZU1JeTNyUUpFd2RPaUJveGtTVk9lRV9Ld29LZVl1LXEyemJ5ODRnYlUtWDVCLUg5Q0dncFo1MHdwb1JncHBTV3dBTFBUeWJ3R3lkTi1DbTFkQ2FzQXBza1QtSE5kNHAyT09XVC0tZG9zalhJb1hwREFDTnhhVkxIWXRJZTU2aEZPQkxmYUU0clhrZGxB0gG6AUFVX3lxTE9IczQwYkZsODdjdnVIdDBNMzBwVkl5YThlZW4zb0p6dkhSUGRnR3lQSGdxUndWM0lvS29jMzVBOE5PMkhmOHQ4NWIzY21VM3AtWGdOc1FOeXpZaGdVNU5SN2NXZU1WYVVwdVVHYngwdlJ0VnUzQUlTMHZmbTZZcndOTS13NFdHWG9sdjc5cGE0YUN1VHhWTzBZbzktSVE5Rnd3SXJUdkVpYVhmSjNianRKMFMxVERGLUVNdw?oc=5",
-        "date": "2026-12-12"
+        "title": "Victoria's Secret (VSCO) Stock Trades Close To Fair Value Today - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ01aWjNhRk13WkN6OEZtbmoxREdSV2gzcnVJR0NTNVUwWTdFcklobW1ZX01sWXptYVVVX2pBLU8wTFg1dWhXcFYtMklVRElkSzh4dkFzRWMxMnlCVUxOdnFlQ0pOMXJrME5IelNtNUxQWl91WjJjMDhHU1o4UVhGblpncVhGLVk2YXJvV2hhRDljNEw5OVQycDRtVHQ5NVdN?oc=5",
+        "date": "2026-12-17"
       },
       "consumerSampleCount": 0
     },
@@ -308,25 +266,14 @@
         "accession": "0000014707-26-000178",
         "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 0,
       "nextCheck": "Famous Footwear 동일매장매출",
       "riskToTest": "매장 부진과 차입 부담",
-      "headline": {
-        "title": "Popular shoe store chain to close 50 stores - KTLA",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSS0tdDBZYTJTUFdvZ2tVZ0hnb1JjSElMTW8xWHJDcldpNlYweEFhWWNNdF9WY2NyQVU0TzdlRm1CRlZVZnItb2FkNTJGWk5nNk1oXzdIMkFCLXFoaWVfVElrcXN1UHNQYVpZbVUxbWdWdkNURUtzNGhn0gF_QVVfeXFMTUJyRkdRbktIQ05xNFRGajktTjNDaFJxMmFkVklUel84VGdZRUtlQV9LcEh4RHMxWHJtRmdCZF9TenBaREpiVFhGSjBNbGFqNFdtMVg4THAxWS1LeE03b21veTJ5VGYwVVJXTmc4VmpFN19uSDM4NHNmSmRhLWtIYw?oc=5",
-        "date": "2026-12-15"
-      },
+      "headline": null,
       "consumerSampleCount": 0
     }
   ],
-  "latestSEC": [
-    {
-      "ticker": "URBN",
-      "form": "10-Q",
-      "filed": "2026-12-10",
-      "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
-    }
-  ],
+  "latestSEC": [],
   "rules": [
     "10-Q 약 3개월 단위 US-GAAP 수치만 공식 실적 표시",
     "GAAP와 조정 실적, 다른 회계연도와 기간, 매출과 ARR 구분",

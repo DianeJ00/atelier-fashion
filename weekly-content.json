@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T03:49:39.000514+00:00",
-  "periodStart": "2026-12-07",
-  "periodEnd": "2026-12-17",
+  "generatedAt": "2026-12-18T03:03:01.712605+00:00",
+  "periodStart": "2026-12-08",
+  "periodEnd": "2026-12-18",
   "summaryPolicy": "원문 공개 부분을 대조한 편집 요약 우선. 제목/주가 기사 의견만으로 업황 확정 금지. 검증한 RSS는 원제목 대신 요약·검증 지표로 표시.",
   "items": [],
   "reviewedExtra": [],
@@ -9,6 +9,18 @@
   "reviewedSourceCount": 0,
   "autoItems": [],
   "pending": [
+    {
+      "id": "15672b5f28ec0d8abf",
+      "title": "Gap Inc. lays off 124 corporate employees",
+      "url": "https://www.retaildive.com/news/gap-layoffs-corporate-emplyoees/886168/",
+      "date": "2026-12-17",
+      "source": "Retail Dive",
+      "tickers": [
+        "GAP"
+      ],
+      "status": "AI_API_KEY_미설정",
+      "reason": "본문 자동 요약 전"
+    },
     {
       "id": "bb88139b8deee503cb",
       "title": "Abercrombie & Fitch brings back Ruehl",
@@ -22,50 +34,65 @@
       "reason": "본문 자동 요약 전"
     },
     {
-      "id": "5c382c2dbc8429d211",
-      "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
-      "url": "https://www.retaildive.com/news/victorias-secret-freight-costs-rise-q3/877201/",
-      "date": "2026-12-15",
-      "source": "Retail Dive",
-      "tickers": [
-        "VSXY"
-      ],
-      "status": "AI_API_KEY_미설정",
-      "reason": "본문 자동 요약 전"
-    },
-    {
-      "id": "rss-db316a4cf219700",
-      "title": "Why L’Oréal Is Spending $640 Million On Armani",
-      "url": "https://www.youtube.com/watch?v=M7w3hD1KUr0",
-      "date": "2026-12-16",
-      "source": "Fashion Roadman",
-      "status": "분석 대기",
-      "reason": "영상 자막·내용 미확보"
-    },
-    {
-      "id": "rss-d6af9bd8a4839af",
-      "title": "Balenciaga Made Horrible Timberland Boots…",
-      "url": "https://www.youtube.com/watch?v=7pYw5Fs-310",
-      "date": "2026-12-16",
-      "source": "Fashion Roadman",
-      "status": "분석 대기",
-      "reason": "영상 자막·내용 미확보"
-    },
-    {
-      "id": "rss-0eea63d4b449b25",
-      "title": "Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals - STAT",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1lDSnlTVVhiVlo4QkpSUWV1N1A3XzJTOXRGcWJueTJuUkZiQ3JaQ0Y5UUtBc0NkYzd1dVJNZnFxYzFLNVdZOHZUdU5QcEwtRjBab00wY1FfaEo3SzJ4bmhldVNaaE1DRDJvNWhiUUtwUmRtMHlnSWw3RFdVQnNLNDlYRElmVHVXRjhVQmZ6bk5iWmFRcGhFcjRjLTFKRUNWdGNyZGM0TkcwRzh3ZG9jVS02VDZqZFVxeVNNaWZJbEZYLTlndlRiN0xR?oc=5",
-      "date": "2026-12-16",
-      "source": "STAT",
+      "id": "rss-6800ee5b82bdc99",
+      "title": "에이피알 '메디큐브', 日 뷰티 가전 1위 꿰찼다 - 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2d0h0d1p0eU1lamtKd3pmcG95b211M3oxdmJBX2x2QmxmQlp4bTl5VVJwaEFQWWNzNHRMa2YxUFkxTXpub2FPemhqZExWOVgtM01ybVFZRTh1REllOTJzMFE5RQ?oc=5",
+      "date": "2026-12-17",
+      "source": "더구루",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-7e878ec79db7938",
-      "title": "Zara Owner Tops LVMH in Market Value for First Time Since 2017 - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2NYLUJ2aDQ1MlJ5U0RQSlN6QndBc21mYU83dmRkV08xLURDM2dmT0tMSDdiOFQ4TzFjalFTaFJQUGdrZ1dfWHNIcTJETlBDQmVOLXRDeGhQOVd0eWllNmJXMXk0MEZLQnNIek15THJ0S0N1YVdlbUNMSnpzenI2WmoxdDQ1MW94czdoU1hqOHpGbnM3cVQtVHBUS1ljd3lYVnIta3M1YUFORGVBZXRhQTE4OA?oc=5",
-      "date": "2026-12-16",
-      "source": "Bloomberg",
+      "id": "rss-e369387f733a885",
+      "title": "Victoria's Secret (VSCO) Stock Trades Close To Fair Value Today - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ01aWjNhRk13WkN6OEZtbmoxREdSV2gzcnVJR0NTNVUwWTdFcklobW1ZX01sWXptYVVVX2pBLU8wTFg1dWhXcFYtMklVRElkSzh4dkFzRWMxMnlCVUxOdnFlQ0pOMXJrME5IelNtNUxQWl91WjJjMDhHU1o4UVhGblpncVhGLVk2YXJvV2hhRDljNEw5OVQycDRtVHQ5NVdN?oc=5",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-9f45ba457f54b11",
+      "title": "Levi’s Top-Shelf Flagship Jeans are Selling Well Below Retail Right Now - Gear Patrol",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVkIyWnJtRFBoTFN3bDdPTnVsdFVFUzg3VVNGUW9weGx3VXhmTTZLWkdJYWFiV1RVVmtHajdQYnoycWFWV3F0UzhnOGEza2RGRzkzYlA2aTBQbkJYaXlwMW1tR28wcDVna0xMOXhubWNWd0dmTThCdm95VFVRNXlwZ1dVMkJxQQ?oc=5",
+      "date": "2026-12-17",
+      "source": "Gear Patrol",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-7728eb7e3bb7559",
+      "title": "Coco Rocha On The Rise Of Irish Fashion",
+      "url": "https://www.youtube.com/watch?v=F0AGtghlqyU",
+      "date": "2026-12-17",
+      "source": "Fashion Roadman",
+      "status": "분석 대기",
+      "reason": "영상 자막·내용 미확보"
+    },
+    {
+      "id": "rss-da9c4ad19709bfb",
+      "title": "Ralph Lauren vs. PVH Corp.: Which Stock is the Better Investment Bet? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWFA0Rlp6SnFEc0x3X0hfcG51RkkwMHFoSjNTVU1HVVlsNkJxZ282eWxzRnJVQ0NiZkNjZFlqd2VKTi1jc0lqUzFONGxkNVpKVVpBYkNYaUFGd0gxQjlNeXQxR2FiX1duamJLbmt2Vy1sWG96ZlZZNmZweU50ZlhFclctQlpQTzRrcFQ0UW5xSzRuR095M3E4UmE2VlV6WWVVcGRVejZQMUxoQ0FNVVdueVllUWxsOTlPcm1kR2dn?oc=5",
+      "date": "2026-12-17",
+      "source": "TradingView",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-74178c3a20e3fee",
+      "title": "Gilead Dumped $86 Million of Arcus Stock - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdnhlUFBiWjBFaU44cmw3cGJGUDg3S3pFb1hWcXU3d1BxQ2dyOEozN0tjTTkxelZNLWlUVXZjcGhvclNUUDlCaVVfc1U3bnpqNkFjenhjeVYwZzlqck1FOG5MVVREbHhrWHRpR0dsTnZXTnNmM3Npb0FFZ1NPM3R6T2JLTlY1Ukd1NFUw?oc=5",
+      "date": "2026-12-17",
+      "source": "24/7 Wall St.",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-507c8f621bc5d9c",
+      "title": "Cava Group (NYSE:CAVA) Climbs This Month After Opening Its Milestone Restaurant - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0paTmRzaE9uWk0wcFVhQlJQSVBaT05rMXNsakdsalN5Mk5WaWhrb1otUDRaeUk5Z1VvUFgwOTVzV25rQVJ2ajExMjJFRWJ1MmZJMGVhc0k2cGxrUXJiUC1aYlhQdXZYRG5BeHVLcHhCUlB2a1pYdzJBSDdudjBTcU8tWkRwUk9kZHhRM091bVZEdGFnSkVDYXNTdlVZOW8tOUxRbjNpc3VFSTY4aFJkVjFPOEZoTXFwOUE?oc=5",
+      "date": "2026-12-17",
+      "source": "Kalkine Media",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
@@ -73,58 +100,31 @@
       "id": "rss-489930c514955c5",
       "title": "Costco announces 6 new warehouse locations to open early next year - MyNorthwest.com",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rbmZMVWMwQzlQVVZ1ekVzRWhzS1AxQzRuZkE4ZVZVY3JaLXFfa1RJdkc3RGlJcTdQUjNsQ0ZpLWxFanM1TUY3YjYwLTlqVW9NakVFMGdNaXZJV2w4TEV5Ulp5ZllsWGEydWtn?oc=5",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "MyNorthwest.com",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-c0cda2b884a5fb8",
-      "title": "BNP Paribas Exane initiated coverage on Estee Lauder with a new price target - Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDBvcW1VRHJURjdaVjhJRVQ4ZEVsRmtCb3dOQ21XSElCV2VLSU9fV045ZnZnbF93ZzBMMWR2UjFZZmU3TjFSRUZNN1RONDdkYXZIRHBMMmtDanZwT3N5LW1sY3lHT3lrMDFKc21wNzBYLWRZTl9ZWmNtc1FSSmZ4VUZfWTl0cUZaREY3bng3T3JxTEtEWkNfWVkyRUl4QlQ3dkpRbg?oc=5",
-      "date": "2026-12-16",
-      "source": "Quantisnow",
+      "id": "rss-fa544acda63aea1",
+      "title": "Should Investors Buy Victoria's Secret Stock Ahead of 2027? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWExhRHVGdXlhMFBocTVTclBIekhtb1hBQjAtTXhuQUQ0RzFHLUlOdjJ1LVhxZ21FSksySkRuRkVaQjUyOGFFSW9LSHlGUFR0Yjd0elhDT0NDTVJoZ2VqcFlxZnozZERSMDZtLXFnWUpqb2FOOF8tdTgyVlN6cV9ZQWhVLUNkdkhMOVVRSWs4Yw?oc=5",
+      "date": "2026-12-17",
+      "source": "Nasdaq",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
     {
-      "id": "rss-c4a40b354a2daa2",
-      "title": "How Biotech Startup RefinedScience Is Validating Its Moat - University of Colorado Anschutz",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3NnTFoyT3plZUoxNkFpMEZMUmZ5akpEZnBwZ05feUlQc0xQN1ZCVm5aSlR5bEpHbkpPblZVXzhuNzRJajVGMUN2SUNMakVDLTRQaUlnNl9lZDBxMkRxS21RUWVzR1BmMXFvWDJ4ZS1SY3Z6cGZDNEl4QXFUSnpfM3FtbkFMbjNrb0x2VmVFTWw5M2pFd2h6ZnhXRjZXMW9mU0HSAbIBQVVfeXFMT0NUb3BzWHNwRUkwNFg1UTlTV2RRSUExNHhLNEhUQnRMLWJmSzl0VU9HYkg2dndCdF9XM1FSZGVHZi1uWmpDVnppcUxfVHhma2hhMGgxaE91MUl6U0M5QnplemFDTVg1dHFiY0J5bHNOaUZ6LWZ2bk0tN3lQVnFJZmx6cXFlLUVtdXRoSFh5M3JTbUFtcjYySjB5MHJjYUZJTVUzaWJ5Q2xGOWFIYU1KbVRuQQ?oc=5",
-      "date": "2026-12-16",
-      "source": "University of Colorado Anschutz",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-2787bbe3a183b9e",
-      "title": "Bristol Myers Squibb vs. Vertex Pharmaceuticals: Which Healthcare Stock Is a Better Buy for 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM0tSNXlCT3M5LTc1VVNXZmFUektXRUFlcmotaGJYVmd5YlhuUWN2bm80WXM2TEJ6SFVYVFhKOHhxemxZcmlYbEFLR3hWU3F0NzB5VkNTZzJwVE9IRVg1MU53TUNtWkkzMHJ1TDNoNlZ6cXJGY1dHMHJvVzZDUXYwendybXdsZHVycUx4Y0V5VHU2WG13SDJyOVREdDAxX1VWU0llRVNySlVXSk1TUDVNMUk4OGxJWUtCV2tyWW9hczFOWGVCcVduVVFOUUZIMy1TbkU3N1hoUGdRYW95VV9ibA?oc=5",
-      "date": "2026-12-16",
-      "source": "The Motley Fool",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-56ff3cb0f34319f",
-      "title": "Banner drops at Tommy Hilfiger and Calvin Klein's European HQ, with a message for animals - Animal Equality",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3JWVUNlb3RtUldMd1dLUGZBcU95MWh5ejlRMFo0c2NCSEpudzZqX2RkM0pkMTRMbmUyd01xZ3pfb0VZVnRqem9BVHFWZHJaSG5TTlY2TjFHNWNreGdTS2RUOGJydHZzQW5naU93LVI3TDRMTFpua2VhSGVrNFh4cmFsNkdZeno5b3lZR3Q4ZkJObXFuR3JfSVRiYUlJRkxscFdoM2R3WQ?oc=5",
-      "date": "2026-12-16",
-      "source": "Animal Equality",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-14a094db64784c4",
-      "title": "Glow Recipe debuts in 1,000 Ulta Beauty stores - Mass Market Retailers",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWkltbXB6R1FmaV9VbXN2TV9BMHB6RWZhLTJPTUJMUGMxd2JiZWxxdThuWFhxLWUtMjFYaVpod1Z5V1ppQ1k1ZVdKZ1g5MWlTWnQ3TGVfZWJCRXd2WmFESEYtV0J0YmotNzkxVWp3ZmFMNmV6bzFFQ2pjdHF1c1g3VWpaRHpkdw?oc=5",
-      "date": "2026-12-16",
-      "source": "Mass Market Retailers",
+      "id": "rss-9eef52bcf5d33b6",
+      "title": "Analysis: Leaner Capri pins Michael Kors revival on new CEO - FashionUnited UK",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGYzeFFsY0dLaVJhU2c4bDJCT3F1b2Y1OHhqNm1EaEd3WTFvRmJKNk1zUnRnUGIxeFVzbXVVNmtnVXdtbWVOb3J4X09XbWdUOGVWZ1ZHWi1NX3NMV19RTTNHLWkyZVc1NmFzRG5DdWJJQm9ES09acWUwTmpyLXVhLTh2a1RGSTFIT0g1Wk5meXEzU3M2NlA0ZWF2RWUxTUpnam45YVBQT3NkLUo1UzUtVw?oc=5",
+      "date": "2026-12-17",
+      "source": "FashionUnited UK",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     }
   ],
-  "pendingCount": 161,
+  "pendingCount": 162,
   "sourceErrors": [],
   "sourcesChecked": 2,
   "aiStatus": "key_required",
