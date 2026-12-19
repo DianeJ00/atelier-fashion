@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:02:48.920234+00:00",
+  "generatedAt": "2026-12-19T02:58:53.827330+00:00",
   "source": "ClinicalTrials.gov API v2",
   "status": "ok",
   "assets": [
@@ -497,37 +497,37 @@
       "asset": "pembrolizumab",
       "disease": "항암",
       "modality": "면역관문 치료",
-      "verifiedTrialCountInSearchWindow": 22,
+      "verifiedTrialCountInSearchWindow": 20,
       "trials": [
         {
-          "nctId": "NCT02852655",
-          "title": "A Pilot Surgical Trial To Evaluate Early Immunologic Pharmacodynamic Parameters For The PD-1 Checkpoint Inhibitor, Pembrolizumab (MK-3475), In Patients With Surgically Accessible Recurrent/Progressive Glioblastoma",
+          "nctId": "NCT04223856",
+          "title": "Enfortumab Vedotin and Pembrolizumab vs. Chemotherapy Alone in Untreated Locally Advanced or Metastatic Urothelial Cancer",
           "status": "ACTIVE_NOT_RECRUITING",
           "statusKr": "진행 중·모집 종료",
           "phases": [
-            "PHASE1"
+            "PHASE3"
           ],
           "conditions": [
-            "Brain Cancer"
+            "Urothelial Cancer"
           ],
-          "sponsor": "Dana-Farber Cancer Institute",
+          "sponsor": "Astellas Pharma Global Development, Inc.",
           "association": "약물 + 시험 등록 후원·협력기관 교차 일치",
           "start": {
-            "date": "2016-09-21",
+            "date": "2020-03-30",
             "type": "ACTUAL"
           },
           "primaryCompletion": {
-            "date": "2022-06-02",
+            "date": "2023-08-08",
             "type": "ACTUAL"
           },
           "completion": {
-            "date": "2027-09-01",
+            "date": "2028-03-01",
             "type": "ESTIMATED"
           },
           "lastUpdatePost": null,
-          "primaryMeasure": "Tumor Infiltrating T Lymphocyte (TIL) Density",
+          "primaryMeasure": "Progression-Free Survival (PFS) Per Response Evaluation Criteria in Solid Tumors (RECIST) Version (v) 1.1 by Blinded Independent Central Review (BICR)",
           "hasResultsPosted": true,
-          "url": "https://clinicaltrials.gov/study/NCT02852655"
+          "url": "https://clinicaltrials.gov/study/NCT04223856"
         },
         {
           "nctId": "NCT06345729",
@@ -659,7 +659,7 @@
       "asset": "sacituzumab govitecan",
       "disease": "항암",
       "modality": "항체약물접합체",
-      "verifiedTrialCountInSearchWindow": 63,
+      "verifiedTrialCountInSearchWindow": 62,
       "trials": [
         {
           "nctId": "NCT04448886",
@@ -1958,9 +1958,19 @@
   ],
   "errors": [],
   "verifiedTrialCards": 59,
-  "comparisonTo": "2026-12-17T03:49:25.870671+00:00",
-  "changeCount": 0,
-  "changes": [],
+  "comparisonTo": "2026-12-18T03:02:48.920234+00:00",
+  "changeCount": 1,
+  "changes": [
+    {
+      "ticker": "MRK",
+      "asset": "pembrolizumab",
+      "nctId": "NCT04223856",
+      "url": "https://clinicaltrials.gov/study/NCT04223856",
+      "sourceLastUpdate": null,
+      "type": "표본에서 새로 포착",
+      "detail": "이전 상위 표본에 없던 등록시험. 새로운 시험이 개설됐다는 뜻은 아님"
+    }
+  ],
   "weeklyInterpretation": [
     {
       "type": "앞으로 확인할 임상 일정",

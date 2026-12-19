@@ -2,6 +2,24 @@
   "highlights": [
     {
       "tier": "기사 제목·미검증",
+      "ticker": "GAP",
+      "date": "2026-12-17",
+      "title": "Gap Inc. lays off 124 corporate employees - Retail Dive",
+      "context": "Old Navy 동일매장매출·Athleta · 공식 IR 교차 검증 전",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DYzFZa3owRFlzSXN4SmFzLWM1SUlINV9WRVdvRldYY3dOS0R6eDY1Nzg3SDM5cklFaElJd1BnX2d0cm5UUmNJc0hnbzJrcHZOU1JpMkVES1V4RjdvUkFEaW0yMC1CbmZMZjhTSWpWaG1Rcmllak5sZXpXUQ?oc=5",
+      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
+    },
+    {
+      "tier": "기사 제목·미검증",
+      "ticker": "PVH",
+      "date": "2026-12-17",
+      "title": "PVH Brands Guide: Calvin Klein, Tommy Hilfiger and the Group Behind Them [2026 Update] - Oui Speak Fashion",
+      "context": "Calvin Klein·Tommy 매출 · 공식 IR 교차 검증 전",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OMjVVRWk2Y1RmeVBteTZzc1FWbTZ2WFMxYmVzU3VwLVo2N0R1MjQxSkhyaWFwcHloSTkwOW9MSXlFSDN2WkdCTk91d2doVmF6ZlNhTnRuQXo?oc=5",
+      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
+    },
+    {
+      "tier": "기사 제목·미검증",
       "ticker": "TPR",
       "date": "2026-12-15",
       "title": "Tapestry Brands: The Complete Guide to Coach and Kate Spade New York (2026) - Oui Speak Fashion",
@@ -10,9 +28,9 @@
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     }
   ],
-  "generatedAt": "2026-12-18T03:03:01.894029+00:00",
-  "periodStart": "2026-12-11",
-  "periodEnd": "2026-12-18",
+  "generatedAt": "2026-12-19T02:58:59.921034+00:00",
+  "periodStart": "2026-12-12",
+  "periodEnd": "2026-12-19",
   "classification": "공식 재무 사실 + 미검증 기사 제목/댓글 표본 + 투자 검증 질문",
   "summaryCounts": {
     "newSECReports": 0,
@@ -41,9 +59,9 @@
       "nextCheck": "Coach 성장·Kate Spade 손익",
       "riskToTest": "Coach 성장 둔화와 Kate Spade 적자 지속",
       "headline": {
-        "title": "Tapestry, Inc., Releases FY2026 Corporate Responsibility Report Tracking Progress Against 2030 Goals - Tapestry, Inc.",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUxIZndrZ1ZoVDdZQVZZenlwenlsOFJQLVhQN1M5TTZKV0xUOVhUSUxXQkxDR1k4QUctcXRveGlLVEJoZ0VNRGVmd3cwU2xfMjNleU1RNjdUSHpFM2VQZFFiUTdRd2NpcllzNlJxeUROX3hjRFZLM2R4UGQ5cklBSGlCSExUWWJkVlVBUUI5bjdfVmZ1V1o3Q2pMWHRCOHhWLUl5VDg1eHBFTkxwQ3M0YXRVNUZHZTkwRVByeV9tLTJpYUZQ?oc=5",
-        "date": "2026-12-16"
+        "title": "How Tapestry Strengthened Its Retail and Corporate Workforce with Mental Health First Aid - Mental Health First Aid",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRDJCb0dpcldLR0lYMEg1XzFvSFBLWWF6YmdFYkZuc3J6WTZud1hGNkhMU0RzT1N0SldJRTlnVHd6MzM4YUJvYTE1TTR0bHdqd25UWHJpMmdnZmd2NDNaRHotcjlhR3ZMaEVESWVKSGJody1sU0FEc1hWUUt1TmEwR3hDUkdKZGk1MU5sOXVuWVlyN2xsWDNILTduYjM3UQ?oc=5",
+        "date": "2026-12-15"
       },
       "consumerSampleCount": 0
     },
@@ -83,10 +101,14 @@
         "accession": "0001628280-26-075650",
         "url": "https://www.sec.gov/Archives/edgar/data/39911/000162828026075650/gap-20261031.htm"
       },
-      "newsTitleCount": 0,
+      "newsTitleCount": 2,
       "nextCheck": "Old Navy 동일매장매출·Athleta",
       "riskToTest": "최대 브랜드 부진과 할인 확대",
-      "headline": null,
+      "headline": {
+        "title": "Gap Inc. lays off 124 corporate employees - Retail Dive",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DYzFZa3owRFlzSXN4SmFzLWM1SUlINV9WRVdvRldYY3dOS0R6eDY1Nzg3SDM5cklFaElJd1BnX2d0cm5UUmNJc0hnbzJrcHZOU1JpMkVES1V4RjdvUkFEaW0yMC1CbmZMZjhTSWpWaG1Rcmllak5sZXpXUQ?oc=5",
+        "date": "2026-12-17"
+      },
       "consumerSampleCount": 0
     },
     {
@@ -102,10 +124,14 @@
         "accession": "0001193125-26-493194",
         "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
       },
-      "newsTitleCount": 0,
+      "newsTitleCount": 2,
       "nextCheck": "Free People 동일매장매출·Nuuly 마진",
       "riskToTest": "재고·물류 투자와 FCF 부담",
-      "headline": null,
+      "headline": {
+        "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants - HR Dive",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0xOM3ZpbG1KSzVFUm9pX29mS0tzXzR4TklVMzdidFMwb3NuQ25xbFR1U0gtSGU2REp1NFpDRWxQOUVLaTlJQ1ExM3Bob1oxeFpxNWRKallPLVRpZ3NzSmVXT2JvZTBCQ0gtekkxaFdTaGRhQTRva1ZGU0pMTkxjaC1GZS1XTzgxSjFsblY2N00wOGVkanJmY0RDQ25OQ05KOWxOeTFvMjg?oc=5",
+        "date": "2026-12-15"
+      },
       "consumerSampleCount": 0
     },
     {
@@ -148,9 +174,9 @@
       "nextCheck": "Michael Kors 매출·정가 판매",
       "riskToTest": "브랜드 회복 지연",
       "headline": {
-        "title": "Analysis: Leaner Capri pins Michael Kors revival on new CEO - FashionUnited UK",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGYzeFFsY0dLaVJhU2c4bDJCT3F1b2Y1OHhqNm1EaEd3WTFvRmJKNk1zUnRnUGIxeFVzbXVVNmtnVXdtbWVOb3J4X09XbWdUOGVWZ1ZHWi1NX3NMV19RTTNHLWkyZVc1NmFzRG5DdWJJQm9ES09acWUwTmpyLXVhLTh2a1RGSTFIT0g1Wk5meXEzU3M2NlA0ZWF2RWUxTUpnam45YVBQT3NkLUo1UzUtVw?oc=5",
-        "date": "2026-12-17"
+        "title": "Jefferies reiterates Capri Holdings stock Hold rating amid selloff - Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbVY4eEpCekNzckhOVi1ja1g1WXZwTVl0THpCd2dGejgtdXUtQWtqQnVxSFM4SHVKbEZ6U1ZTeHJRaGNtVktGWUtzV2ZDLUxmanN2NkxYRGVGTkRmSEdyc0JIT29TaG5DMXh6eS1TYzBOcjM5MkZqM1E5ZHRqSFdGYlhYQ2dxUFhodjA4aFlTbkNnSjlUQVlMVXE4OUM1SkFiWnp5SndYMmtkSXNVRDFDUnFwejVISGtvRkxUZ1pUbWhVcElz?oc=5",
+        "date": "2026-12-18"
       },
       "consumerSampleCount": 0
     },
@@ -167,10 +193,14 @@
         "accession": "0000103379-26-000135",
         "url": "https://www.sec.gov/Archives/edgar/data/103379/000010337926000135/vfc-20260926.htm"
       },
-      "newsTitleCount": 0,
+      "newsTitleCount": 2,
       "nextCheck": "Vans 매출·재고",
       "riskToTest": "상품 관심도 대비 전체 매출 부진",
-      "headline": null,
+      "headline": {
+        "title": "CMO of the Week: Vans’ Daniel Cherry III - Brand Innovators",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OZUo2WVJDek01YWZ0bHVHUW9kbk1KaVRaVjJBR2hJRkxJVXZURG80bzV0RXRVR01HODQ4Sk5ITDhwbGZWYU1VZXk1V05lRVZ4VVREM0c4NHpjY2xjMFhmUlhWVU9XS2xycW9Ibmk4RXlQd0h3MDJB?oc=5",
+        "date": "2026-12-14"
+      },
       "consumerSampleCount": 0
     },
     {
@@ -205,10 +235,14 @@
         "accession": "0001193125-26-488505",
         "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm"
       },
-      "newsTitleCount": 0,
+      "newsTitleCount": 1,
       "nextCheck": "Aerie 성장·연결 영업이익률",
       "riskToTest": "성장 브랜드의 이익 기여 미흡",
-      "headline": null,
+      "headline": {
+        "title": "Aerie By American Eagle Outfitters To Open In Corte Madera - Whatnow",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY1ZtUk10ZnlxcUJqXzY1WGxUWU13TlRDdnBkTDRvZ3I0ZGVvQmJwYjhMeU91WFV5d2xpZXNJOVduYUZfR3N5aXI3Q0dFS0xEVC1NRDBSb3FQWVpjUlhGaEI3OGJWYWtIT1NsNDJVMUF6NlRuTHN6Ni1ETkRlWnUyWDhWUC1CYVkzM2lTZURaaEEtUlZTQXNhRVVkbk0yNmk2T1E?oc=5",
+        "date": "2026-12-18"
+      },
       "consumerSampleCount": 0
     },
     {
@@ -224,10 +258,14 @@
         "accession": "0000078239-26-000069",
         "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm"
       },
-      "newsTitleCount": 0,
+      "newsTitleCount": 2,
       "nextCheck": "Calvin Klein·Tommy 매출",
       "riskToTest": "핵심 브랜드 매출 부진",
-      "headline": null,
+      "headline": {
+        "title": "PVH Brands Guide: Calvin Klein, Tommy Hilfiger and the Group Behind Them [2026 Update] - Oui Speak Fashion",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OMjVVRWk2Y1RmeVBteTZzc1FWbTZ2WFMxYmVzU3VwLVo2N0R1MjQxSkhyaWFwcHloSTkwOW9MSXlFSDN2WkdCTk91d2doVmF6ZlNhTnRuQXo?oc=5",
+        "date": "2026-12-17"
+      },
       "consumerSampleCount": 0
     },
     {
@@ -266,10 +304,14 @@
         "accession": "0000014707-26-000178",
         "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm"
       },
-      "newsTitleCount": 0,
+      "newsTitleCount": 2,
       "nextCheck": "Famous Footwear 동일매장매출",
       "riskToTest": "매장 부진과 차입 부담",
-      "headline": null,
+      "headline": {
+        "title": "Popular shoe store chain to close 50 stores - KTLA",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSS0tdDBZYTJTUFdvZ2tVZ0hnb1JjSElMTW8xWHJDcldpNlYweEFhWWNNdF9WY2NyQVU0TzdlRm1CRlZVZnItb2FkNTJGWk5nNk1oXzdIMkFCLXFoaWVfVElrcXN1UHNQYVpZbVUxbWdWdkNURUtzNGhn0gF_QVVfeXFMTUJyRkdRbktIQ05xNFRGajktTjNDaFJxMmFkVklUel84VGdZRUtlQV9LcEh4RHMxWHJtRmdCZF9TenBaREpiVFhGSjBNbGFqNFdtMVg4THAxWS1LeE03b21veTJ5VGYwVVJXTmc4VmpFN19uSDM4NHNmSmRhLWtIYw?oc=5",
+        "date": "2026-12-15"
+      },
       "consumerSampleCount": 0
     }
   ],
