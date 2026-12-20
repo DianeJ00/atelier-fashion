@@ -11,26 +11,26 @@
     },
     {
       "tier": "기사 제목·미검증",
+      "ticker": "VSXY",
+      "date": "2026-12-15",
+      "title": "Victoria’s Secret freight costs rise as some logistics go in-house - Retail Dive",
+      "context": "PINK 성장·정가 판매 · 공식 IR 교차 검증 전",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzdQeVlPZFU0WldSTlU4ZHZZbG90bmR0THR4N0VpM3dER081VF9zdWx6SFZSVlpGX0dFSVBiSGI3ZXZzaDR6V1h5UDlmVnQwY2k0REZ6T3dNNnhBYm5OLUZDeDBaa0VpSDBwSXNpRXdaN1NuQnh3MjB2Z2QyRXROZVI5UlU?oc=5",
+      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
+    },
+    {
+      "tier": "기사 제목·미검증",
       "ticker": "PVH",
       "date": "2026-12-17",
       "title": "PVH Brands Guide: Calvin Klein, Tommy Hilfiger and the Group Behind Them [2026 Update] - Oui Speak Fashion",
       "context": "Calvin Klein·Tommy 매출 · 공식 IR 교차 검증 전",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OMjVVRWk2Y1RmeVBteTZzc1FWbTZ2WFMxYmVzU3VwLVo2N0R1MjQxSkhyaWFwcHloSTkwOW9MSXlFSDN2WkdCTk91d2doVmF6ZlNhTnRuQXo?oc=5",
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
-    },
-    {
-      "tier": "기사 제목·미검증",
-      "ticker": "TPR",
-      "date": "2026-12-15",
-      "title": "Tapestry Brands: The Complete Guide to Coach and Kate Spade New York (2026) - Oui Speak Fashion",
-      "context": "Coach 성장·Kate Spade 손익 · 공식 IR 교차 검증 전",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15Uk4zUFhUbFlzZDBNWjg4MFN2MkxMM3BQLXpvTllOakZfTVQzZmRGTHZrTUl3a3hwbThjdWxRVElscnZ0S09za29SYkJSRHUyaXNKVFl3QzNBUVZhbDJJ?oc=5",
-      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     }
   ],
-  "generatedAt": "2026-12-19T02:58:59.921034+00:00",
-  "periodStart": "2026-12-12",
-  "periodEnd": "2026-12-19",
+  "generatedAt": "2026-12-20T02:44:05.804204+00:00",
+  "periodStart": "2026-12-13",
+  "periodEnd": "2026-12-20",
   "classification": "공식 재무 사실 + 미검증 기사 제목/댓글 표본 + 투자 검증 질문",
   "summaryCounts": {
     "newSECReports": 0,
@@ -174,9 +174,9 @@
       "nextCheck": "Michael Kors 매출·정가 판매",
       "riskToTest": "브랜드 회복 지연",
       "headline": {
-        "title": "Jefferies reiterates Capri Holdings stock Hold rating amid selloff - Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbVY4eEpCekNzckhOVi1ja1g1WXZwTVl0THpCd2dGejgtdXUtQWtqQnVxSFM4SHVKbEZ6U1ZTeHJRaGNtVktGWUtzV2ZDLUxmanN2NkxYRGVGTkRmSEdyc0JIT29TaG5DMXh6eS1TYzBOcjM5MkZqM1E5ZHRqSFdGYlhYQ2dxUFhodjA4aFlTbkNnSjlUQVlMVXE4OUM1SkFiWnp5SndYMmtkSXNVRDFDUnFwejVISGtvRkxUZ1pUbWhVcElz?oc=5",
-        "date": "2026-12-18"
+        "title": "CEO Change Could Be A Game Changer For Capri Holdings Stock (CPRI) - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDBEN3JZU2Q1XzFOMndoTzd4b1d2ZE1RcnRBR3ZONkl3VnFYYVcxNHNBbk14eU1XTzBmRzRzYWthcnMxNGlCVURPNVB2R1JIcGdNSW5oenVxanRnOURlMVFiNHFKajZWTGVpUXM3MVhOMHVYT2pDOVYySXZ4Z2gwTHhyNC1GcFBUUDNCMG5yMXJldnRrNE9fNkV3?oc=5",
+        "date": "2026-12-19"
       },
       "consumerSampleCount": 0
     },
@@ -216,10 +216,14 @@
         "accession": "0001018840-26-000058",
         "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm"
       },
-      "newsTitleCount": 0,
+      "newsTitleCount": 1,
       "nextCheck": "Hollister 동일매장매출·영업이익률",
       "riskToTest": "핵심 브랜드 성장 둔화",
-      "headline": null,
+      "headline": {
+        "title": "Abercrombie Launches £465 Cashmere Collection Under Forgotten 2000s Brand Ruehl, but Is It Worth It? - Fashion Times UK",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM0hiZzZwbjRYcUVOOVRtNW9XTFg4X0JLR0p1LXBJRy0tcndaQ29RcTJKemQ1dEFhc0dLVElJNWYzM1RwblVyVGRUV21Nc2hrNHl3dkpfMk5aemthRUszdGhIMTdVZmNWWWtxbHp6WWkxYXZvRHdNVktFb3pGNlY0LVdlRzVWNkdBTmdPc1JoZ042TEU?oc=5",
+        "date": "2026-12-15"
+      },
       "consumerSampleCount": 0
     },
     {
@@ -235,7 +239,7 @@
         "accession": "0001193125-26-488505",
         "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm"
       },
-      "newsTitleCount": 1,
+      "newsTitleCount": 2,
       "nextCheck": "Aerie 성장·연결 영업이익률",
       "riskToTest": "성장 브랜드의 이익 기여 미흡",
       "headline": {
@@ -304,7 +308,7 @@
         "accession": "0000014707-26-000178",
         "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 1,
       "nextCheck": "Famous Footwear 동일매장매출",
       "riskToTest": "매장 부진과 차입 부담",
       "headline": {
