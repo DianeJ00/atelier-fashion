@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "releaseId": "97b66f21925e0432a78a",
-  "contentSha256": "97b66f21925e0432a78a3a231a94438a5daabb8596999a07f9c5754ed3fe6aa9",
-  "builtAt": "2026-12-20T02:44:06.024782+00:00",
+  "releaseId": "a6f000bac4f919e6132b",
+  "contentSha256": "a6f000bac4f919e6132b89dce0109c610e9f415d84d74cda073ef4c8bc8e1255",
+  "builtAt": "2026-12-20T09:55:21.799824+00:00",
   "dataFiles": {
     "research-universe.json": {
       "sha256": "3732bad63165856d6707f40816759f84178395574f099b2bca5eced78f569255",
@@ -89,10 +89,10 @@
       "status": null
     },
     "weekly-research.json": {
-      "sha256": "9309bce54c49bd7ec672aeeb101c657fb9459287fc474cbb24288ed7c150fca3",
-      "bytes": 141782,
+      "sha256": "b916b51f5cd7ee81230602bba7dae3a152381b9de15fc955b707bc02aa3ca51a",
+      "bytes": 196770,
       "asOf": null,
-      "generatedAt": "2026-12-20T02:42:55.204391Z",
+      "generatedAt": "2026-12-20T09:55:14.464036Z",
       "status": null
     },
     "official-financials.json": {
