@@ -2,6 +2,15 @@
   "highlights": [
     {
       "tier": "기사 제목·미검증",
+      "ticker": "TPR",
+      "date": "2026-12-18",
+      "title": "Tapestry Reports Mixed Progress on 2030 Goals - WWD",
+      "context": "Coach 성장·Kate Spade 손익 · 공식 IR 교차 검증 전",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaE9GZXhpcUxKcDZvZlhqUzJoc1FHQl9VOW1ONlZwbGE2cnh1Qnpxc05xcUhXZHY4b18xOGlMcmQ0NWdWNTlvbkkydWVTMVAwQjloaktiWDltWUstcngxZmRlWUVUYzNxeVczQW1wSm55X2sxYWNSZWVELWpXLURfR1hrRk9GbTZOeVZ3c0xzdEhHOFFGRG1wWEJ4TWtlQzVQQjZoeU9vSQ?oc=5",
+      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
+    },
+    {
+      "tier": "기사 제목·미검증",
       "ticker": "AEO",
       "date": "2026-12-17",
       "title": "Former Ulta CEO David Kimbell Joins American Eagle Outfitter’s Board - WWD",
@@ -17,20 +26,11 @@
       "context": "Old Navy 동일매장매출·Athleta · 공식 IR 교차 검증 전",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DYzFZa3owRFlzSXN4SmFzLWM1SUlINV9WRVdvRldYY3dOS0R6eDY1Nzg3SDM5cklFaElJd1BnX2d0cm5UUmNJc0hnbzJrcHZOU1JpMkVES1V4RjdvUkFEaW0yMC1CbmZMZjhTSWpWaG1Rcmllak5sZXpXUQ?oc=5",
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
-    },
-    {
-      "tier": "기사 제목·미검증",
-      "ticker": "ANF",
-      "date": "2026-12-22",
-      "title": "Only a Few Days Left! Cozy Sweaters, ’90s-Inspired Jeans and More Are up to 30% Off at This Iconic Mall Brand - Us Weekly",
-      "context": "Hollister 동일매장매출·영업이익률 · 공식 IR 교차 검증 전",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMm9CdjhvSkU0MnN5RFgxQy1pamdfQk1HWjNkT2hMOXpGNjRQSTAxRUExQ0R2eC1MUGpnSmZucXJld0diMFJjTW1PYkRuNTlieHlfVE52eFhqX1hiNkt4MjJfOURHb0lqUXBRSU8xY3RpeFY3YVVzRFRNV0d6XzJIMW5VWWNqT3FfRWVIeWJ3?oc=5",
-      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     }
   ],
-  "generatedAt": "2026-12-23T03:56:47.128034+00:00",
-  "periodStart": "2026-12-16",
-  "periodEnd": "2026-12-23",
+  "generatedAt": "2026-12-24T03:59:23.713626+00:00",
+  "periodStart": "2026-12-17",
+  "periodEnd": "2026-12-24",
   "classification": "공식 재무 사실 + 미검증 기사 제목/댓글 표본 + 투자 검증 질문",
   "summaryCounts": {
     "newSECReports": 0,
@@ -55,10 +55,14 @@
         "accession": "0001116132-26-000031",
         "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm"
       },
-      "newsTitleCount": 0,
+      "newsTitleCount": 2,
       "nextCheck": "Coach 성장·Kate Spade 손익",
       "riskToTest": "Coach 성장 둔화와 Kate Spade 적자 지속",
-      "headline": null,
+      "headline": {
+        "title": "Tapestry Reports Mixed Progress on 2030 Goals - WWD",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaE9GZXhpcUxKcDZvZlhqUzJoc1FHQl9VOW1ONlZwbGE2cnh1Qnpxc05xcUhXZHY4b18xOGlMcmQ0NWdWNTlvbkkydWVTMVAwQjloaktiWDltWUstcngxZmRlWUVUYzNxeVczQW1wSm55X2sxYWNSZWVELWpXLURfR1hrRk9GbTZOeVZ3c0xzdEhHOFFGRG1wWEJ4TWtlQzVQQjZoeU9vSQ?oc=5",
+        "date": "2026-12-18"
+      },
       "consumerSampleCount": 0
     },
     {
@@ -101,9 +105,9 @@
       "nextCheck": "Old Navy 동일매장매출·Athleta",
       "riskToTest": "최대 브랜드 부진과 할인 확대",
       "headline": {
-        "title": "Gap Inc. lays off 124 corporate employees - Retail Dive",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DYzFZa3owRFlzSXN4SmFzLWM1SUlINV9WRVdvRldYY3dOS0R6eDY1Nzg3SDM5cklFaElJd1BnX2d0cm5UUmNJc0hnbzJrcHZOU1JpMkVES1V4RjdvUkFEaW0yMC1CbmZMZjhTSWpWaG1Rcmllak5sZXpXUQ?oc=5",
-        "date": "2026-12-17"
+        "title": "Who Owns Gap? The Public Company Behind Old Navy Too - Digital Boom",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wVzlYd2RRZWIzai1qbW5FRFVfMHgxR0R3QlNnT24zOFd4ek1zd3VWUTRtcDFQd2d6SkhuRFYwSWQ2LVM5N0dpcl83RFBZcFMxR2hQRW1HZUN5Unc?oc=5",
+        "date": "2026-12-23"
       },
       "consumerSampleCount": 0
     },
@@ -124,9 +128,9 @@
       "nextCheck": "Free People 동일매장매출·Nuuly 마진",
       "riskToTest": "재고·물류 투자와 FCF 부담",
       "headline": {
-        "title": "Governor Shapiro Secures Major New Investment from Urban Outfitters, Inc., Expanding Operations in Pennsylvania and Creating at Least 1,050 New Jobs in Philadelphia and Bucks County - PA Department of Community & Economic Developm",
-        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQOWpBQi1iM2wxOHVvRGpNM3FRRnpXT2pjRWRzWVo2Y2dCTWUxZWVtT2R2VlNyMUZ5amtyamp3X3R1SXZ2dkExVVZ2ejR1QmV2SlA5aFVxLTlyVjBsanVDZ0VYWjhEUnY3OWJMR2QwTGNma1JGWHhjQ2o2QVE2NUJFVVZnOUtob1R6U09TdFdQaGltemFoeXdMVXd5MnlqVm9DdjRFX0Nod3A2MjJpTHl3WjB4Uk0yZHN4ZnZycmVvVmQ2Z1VQSlNOZDlEaWthWEdDTWo5N0JfN2VaeGdpSGFIODBDRFRrQWRRbk0teEZoeFFNVDN3XzRJT040azdLZi1jd2JyQ2FOYVV6N2V2bTZaQTMycGFKeVZtYmtuZ0FMRVpUN3JaTGl3aEhFZXZEd0hQ?oc=5",
-        "date": "2026-12-17"
+        "title": "Urban Outfitters: Strong Comps And Wholesale Margin Leverage (NASDAQ:URBN) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1lpZW4tdkJBNXhyMmRQSVhfV3N5TGlaSmlHaWlNVWNMeE9jSWllQ2JydDY3VDdldlQ0YWhuNGJHckc1QmpvRVk3R280LTF4MTE2bklnRTNSNjlrUUdUT01JWk9KTGRZTGQ0eEZ2UkMxRzgya0hxQ2ZPa3B4bFB6OVZSVkZvb28xNHQzcnBmbllyY2FmbjNEOXR0UDhGMUNOdnc?oc=5",
+        "date": "2026-12-18"
       },
       "consumerSampleCount": 0
     },
@@ -147,9 +151,9 @@
       "nextCheck": "미국 직접판매 동일매장매출·재고",
       "riskToTest": "미국 직접판매 성장 정체",
       "headline": {
-        "title": "Levi’s Made Jeans for Women on Western Ranches in 1934. A Year Later, They Were in Vogue - graziamagazine.com",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0dRNWY3MkhTbElnd3lRQzNoa1RKaG9sNWI1c3h0aWpNLWdJbHVxRjVNeEhfaHhYbU5DajdBckloVzNtX0N3THgtcWZ1TlJ1S0FtdnFkUjBZQzBGUEFvMTh5c2ZxSnQ3bzg2dFowa2Zyc1BRNFV5cHF3ZUZ0UDRKSUtoZ1dtY09lelRrdVByLXF6QmNnOTBXbnNiNlAxdGF6aS1ESDdBMWlwcTZ0cFh3STRhQTNMdWpsTXk5cVZiS282QVU?oc=5",
-        "date": "2026-12-20"
+        "title": "Levi’s Top-Shelf Flagship Jeans are Selling Well Below Retail Right Now - Gear Patrol",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVkIyWnJtRFBoTFN3bDdPTnVsdFVFUzg3VVNGUW9weGx3VXhmTTZLWkdJYWFiV1RVVmtHajdQYnoycWFWV3F0UzhnOGEza2RGRzkzYlA2aTBQbkJYaXlwMW1tR28wcDVna0xMOXhubWNWd0dmTThCdm95VFVRNXlwZ1dVMkJxQQ?oc=5",
+        "date": "2026-12-17"
       },
       "consumerSampleCount": 0
     },
@@ -193,9 +197,9 @@
       "nextCheck": "Vans 매출·재고",
       "riskToTest": "상품 관심도 대비 전체 매출 부진",
       "headline": {
-        "title": "Paul & Shark opens dedicated womenswear space at KaDeWe - FashionUnited UK",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSi1EdDIwVTZ6ZmxWTzBJZDJBYTR3bW1OUVViQWo4VVlZTHJOTG5oQktaOHpqRmhyYVVNWDI3Vm84aEY2cVlKanhpbnlZdlZzNDQ0LVZRZzdaaU11YTBBYzRqRUpjVVh5WVF1VVBhZmVCa2k0eW5ZWUh1RHZTRENQcHZWOXhKcjFNSnZJd3FWdlVVSUJ1ODU4a1IteDZTN0pVbFdWYXhmOA?oc=5",
-        "date": "2026-12-21"
+        "title": "Who Owns Vans? VF, the Company Behind The North Face - Digital Boom",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkekdTRzcwTFFFS0tIMXVYaGhzMjBHNDFUNUYyZ1lQRVVvc3BmQjVwMGFIQy05OGZ4MVBLY3hBLTFiUDM5YzV5WHFqdVFJT1pJcVN4WFhYY0l4U29Z?oc=5",
+        "date": "2026-12-23"
       },
       "consumerSampleCount": 0
     },
@@ -212,13 +216,13 @@
         "accession": "0001018840-26-000058",
         "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm"
       },
-      "newsTitleCount": 1,
+      "newsTitleCount": 2,
       "nextCheck": "Hollister 동일매장매출·영업이익률",
       "riskToTest": "핵심 브랜드 성장 둔화",
       "headline": {
-        "title": "Only a Few Days Left! Cozy Sweaters, ’90s-Inspired Jeans and More Are up to 30% Off at This Iconic Mall Brand - Us Weekly",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMm9CdjhvSkU0MnN5RFgxQy1pamdfQk1HWjNkT2hMOXpGNjRQSTAxRUExQ0R2eC1MUGpnSmZucXJld0diMFJjTW1PYkRuNTlieHlfVE52eFhqX1hiNkt4MjJfOURHb0lqUXBRSU8xY3RpeFY3YVVzRFRNV0d6XzJIMW5VWWNqT3FfRWVIeWJ3?oc=5",
-        "date": "2026-12-22"
+        "title": "Abercrombie & Fitch is reviving the Ruehl brand in an upmarket push (ANF) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0N1emVTUkp0WVZlNTY0NlZNTGx4VjViX2t6MEtCb3YyZlJoTmNST3hfN0hYU2VBUG53S3pIUTl1eS1kc3Y4ZmNCbGRUdUFKbkdQMWtPY3F1ZFpvY2tkTEV4RGQ0TlhFa0EwZkR3VDVGUThZZmZ4dEt2Zlp3OHRwN2o0WTBtV3dFN2R3eGg5VmJ6YU1Gbm5QU3dTZEd1bmtPRlhBNVpB?oc=5",
+        "date": "2026-12-23"
       },
       "consumerSampleCount": 0
     },
@@ -285,9 +289,9 @@
       "nextCheck": "PINK 성장·정가 판매",
       "riskToTest": "회복 기대 대비 판촉 확대",
       "headline": {
-        "title": "Should Investors Buy Victoria's Secret Stock Ahead of 2027? - NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNektDRkMxd0RBeTB6SkRpeU5wU3p3SkhyQThIdFpNdDRWQW1HYkJfRzZUYXBjdzlpUENTaXJ6emxuVWhwWFJaME1PYTRTNUwtenJtaWR6c0R1T0lSTG1TcktnOVI2UzQ0bHRVREM3Z0tyLWNyVlBNNFB5RUM0WkVJZXJrMXlzbVMxQmFxTXpqQzE1RFUzdlVtMEllcXotS3J6ejFDd2s5YTJyb0pLNVBUS2hkX0oxajhacmotTFRPOVl4VElPR2xhQl92YmhxblU?oc=5",
-        "date": "2026-12-18"
+        "title": "Victoria’s Secret Profits - FourWeekMBA",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LNV9WWk0zdzZ3Q2xadVVlWExEZFF0T1JNOUEwbGhQclFTblQxaE5aSGh6U1BJTXNlUl9oWEg4b2dwRWt4Mm1pSUFpa2ZNc243WmQ1TE8zUUdlVGIyOEE?oc=5",
+        "date": "2026-12-21"
       },
       "consumerSampleCount": 0
     },
@@ -308,9 +312,9 @@
       "nextCheck": "Famous Footwear 동일매장매출",
       "riskToTest": "매장 부진과 차입 부담",
       "headline": {
-        "title": "Major Footwear Chain To Close Dozens Of Stores By Year-End: What To Know In MA - Patch",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVUZKSWFLNmRnTXN3NHFsYzF2RXZCQndYek1nRHpPRzk0bl93UTBpOWJFTVZ2SGdCRE9HazVsMlBrTzItSDljcS1ycGx3RUExQllIbWJtVGtmZlVlT3VTNEYyWnBQelVWMUZkallYSGlpbld6WmpfbzhBSjQ2YVh6ZWFMUFZ3bjNPTUVzWEhnSFB6RjI5a2FPVnlmazdla3Njam1qMS1Zc9IBzAFBVV95cUxPWEJRYlJpZkZuQTExc0psaEJOc05fT0ZUZ2hLMW9WUGhYS3dySnNRTThKdFhIRDZLUWw5Q2NtSWJRcGtHZ1hLcldKU1hDRVhYbWxNZmZQTW1pcXRlX0w1UGgzNDFKVGJRWHVBY3VjYVRRNFNuMUpIMUtWUTNSVnI5c19PNGx1bTgyOThDVUhhNlJYUUhORlowSFJTMnR1ZW1SUVhTYmJIeURjMmxBZnR0QXlPMGRYMWhxR29CbkVrWTJCblFDRm9fdlpGQjA?oc=5",
-        "date": "2026-12-18"
+        "title": "Famous Footwear plans to close 50 stores by the end of 2026 - News 12 - Hudson Valley",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2VEeWFUVEhnQ3h6MHhKVFF4ZGxlZU41REY0WUNubU9vb1hEUnRXc0c0NUd5WEVnLVZwTnEzc3JEcmRaUENTYkFScXlRcGMtaXcwcW1VMHRBWTVzUlB4b2FJWXpLWWtvdkxyQ1EwT2xGbVRGb1BieUFmQWNGSG5rOE1uV25aNTY0OEplQlJhZ25Xam9rVXBLVDZlaUl4VkdieUFtU0c2NjI0VWZCSlhXVXR0THB0X2Rjd19ZN1liMlRRTEU?oc=5",
+        "date": "2026-12-23"
       },
       "consumerSampleCount": 0
     }

@@ -1,49 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T03:56:47.161557+00:00",
-  "periodStart": "2026-12-16",
-  "periodEnd": "2026-12-23",
+  "generatedAt": "2026-12-24T03:59:23.743702+00:00",
+  "periodStart": "2026-12-17",
+  "periodEnd": "2026-12-24",
   "timezone": "UTC",
   "title": "이번 주 투자 논리를 점검할 변화",
-  "items": [
-    {
-      "id": "SEC:COST:2026-11-22",
-      "sector": "소비재·서비스",
-      "ticker": "COST",
-      "eventDate": "2026-12-16",
-      "eventType": "미국 SEC 분기 실적",
-      "tier": "공식 공시 · GAAP",
-      "title": "COST · 매출 전년 대비 +12.6%",
-      "observation": "SEC 10-Q 분기 GAAP 매출 USD 75.77B, 전년 동기 대비 +12.6%",
-      "period": "2026-08-31 ~ 2026-11-22",
-      "investment": "회원제 충성도와 연료·환율 제외 실질 판매량",
-      "nextCheck": "미국 동일매장매출와 수익성·현금흐름을 동일 분기로 비교",
-      "caveat": "GAAP 회계 매출과 동일매장매출·총예약액 등의 기준은 다름. 매출 증가만으로 투자 가설의 방향성 확정 불가. 분기가 16주여서 일반 13주 분기와 단순 비교 금지",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
-      "sourceLabel": "SEC 10-Q",
-      "priority": 5
-    }
-  ],
-  "itemCount": 1,
+  "items": [],
+  "itemCount": 0,
   "bySector": {
-    "소비재·서비스": 1,
+    "소비재·서비스": 0,
     "바이오·제약": 0,
     "패션": 0
   },
-  "reviewCandidates": [
-    {
-      "companyId": "US:COST",
-      "ticker": "COST",
-      "sector": "소비재·서비스",
-      "currentQuestion": "회원제와 가격 우위의 지속성",
-      "contradictionToCheck": "상품 마진 압력·회원 성장 둔화",
-      "candidateState": "근거 검토 필요 · 방향 미판정",
-      "change": "COST · 매출 전년 대비 +12.6%",
-      "evidenceDate": "2026-12-16",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
-      "note": "AI·자동 규칙은 가설 강화·약화 및 매매 의견을 확정하지 않음."
-    }
-  ],
+  "reviewCandidates": [],
   "upcomingClinical": [
     {
       "title": "BIIB · 초기 알츠하이머병 치료제의 3상 시험 일정",
@@ -116,7 +85,7 @@
     "sec": "ok",
     "consumer": "ok",
     "clinical": "ok",
-    "fashion": "2026-12-23T03:56:47.019647+00:00"
+    "fashion": "2026-12-24T03:59:23.592990+00:00"
   },
   "coverage": {
     "tracked": 52,
