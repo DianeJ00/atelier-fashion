@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T03:59:23.592990+00:00",
-  "periodStart": "2026-12-14",
-  "periodEnd": "2026-12-24",
+  "generatedAt": "2026-12-25T03:45:53.638376+00:00",
+  "periodStart": "2026-12-15",
+  "periodEnd": "2026-12-25",
   "summaryPolicy": "원문 공개 부분을 대조한 편집 요약 우선. 제목/주가 기사 의견만으로 업황 확정 금지. 검증한 RSS는 원제목 대신 요약·검증 지표로 표시.",
   "items": [],
   "reviewedExtra": [],
@@ -10,20 +10,83 @@
   "autoItems": [],
   "pending": [
     {
+      "id": "rss-18477db7b69e8ba",
+      "title": "e.l.f. Beauty’s Change the Board Game Expands Access to Board Leadership Opportunities - e.l.f. Beauty",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDV2ZTZJSlFJSWhOQnZRWVBkTlVwd1Iyb1U5UlZrSUhnWVNFWkxRb1luNDJTcVh4X29sUUVQRmdfWklyOVFoNTc4UV9zWUtyXzFzcFBsTWpKaEVTd2RxSTcwNC0wS25tdVF5VlN2OGFhRmhNa3FOSEQwU2thNFVCSV9kNjlBdHRmS2ozTkJndy0yd2ZhSDNyQ3l5X2I5Y05rX2xaOEZ5cFZ1WUp1Z0lfV015b1h3UFJKc3RaWQ?oc=5",
+      "date": "2026-12-24",
+      "source": "e.l.f. Beauty",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-b058f622fb5b8d7",
+      "title": "The 7 biggest fashion and luxury business stories of 2026 - Glossy",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUxoMlpEQ0NUZXhhdXlfSWpDYzA4RV9mRnc4TjlIN3djYXZNYU1mZVI5TnlEN3pFR2h5bkZHTkZ4a2pZS3o1MnFrenh5UHY3bWt4eUNPWUpkSkwyZF8zWVQ3VGxLZkxHbXBoYWNsRHVSN1NGNnpSSU1jQWM5MjVOOXdyOVBCemU4TEE?oc=5",
+      "date": "2026-12-24",
+      "source": "Glossy",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-5e900e3c0c13e9e",
+      "title": "Romeo Gigli Spring 1996 Ready-to-Wear Collection - Vogue",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tWnY2cjAwbWViQjl6QTJxOWI0X292NHF0MjBIeThfeU5xVzVKbjNvYnphRzAwUWFORnlRQXJ1cUJ1cUZXeDBEdFNZblVSX2FIZ3NSMmkyemlDYmoxTXU1cDBHdVJyOTZnWDFYMWpqR05EQndFbkFLQWoxSkdmZw?oc=5",
+      "date": "2026-12-24",
+      "source": "Vogue",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-d1cb42fc41a1463",
+      "title": "AstraZeneca agrees to $374M payout following Ionis Wainua opt-out - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sVm9HUUxocEs4RGlBWDBQZHIxUkZXSmI3UmFGOUF1c1A2RXI1ckZlQjZVWmRudDZUVWNPT3NjR1o2VEN4WnlRVkd3cng0c2VWQWhv?oc=5",
+      "date": "2026-12-24",
+      "source": "FirstWord Pharma",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-40cccb85a5d2817",
+      "title": "Estée Lauder has a lot to win or lose with AI agent recommendations (EL) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1poZmFldnFZWTBmN0tJbEpFdGRkcXJzZ3dHMVRSTi1qQlZpQ3Bud0lhMnV4QUhYRVduU3hTbzFXYlNWbEtpaHUxS3V6SjhBZ2Z2cVVqU2ZiVUhUWlNLcW5lTGN6OVV4MW9yU0pqUmcxQ3lJX2QtS2Ixd0xlcGV5R1N3Q1BVdUFhaXV5NnNvUzhPaWJJQ1lPclFmTF9DSTV2T2NXN3VULUo?oc=5",
+      "date": "2026-12-24",
+      "source": "Seeking Alpha",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-d1204858151a5c8",
+      "title": "Neurocrine Biosciences: Strong Growth, But The Risks After 2032 Leave Little Room (NBIX) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ1lqWTNmc3lJbGVsTTFMNERLWHFEc2RJSXl0dGJyc21NM0xCZnBmaHlNRW9FdkpJMnZGZjJ4YVFxRDZmdnYwUkFYTVRLVmFsZmU4el9lemhKbkh1Y0xxVWZJMTUzSUo3S19CSzNxVkRtV0JwMkNTZDB2aEdGdGVJYUwtLW9ZcTJDNE9wdnpNQkZWVkVzM0U1azRmelNPVzRCU0ZOSGx6a0I5TW10T0w1djdpSVZLbGxyNkNzbQ?oc=5",
+      "date": "2026-12-24",
+      "source": "Seeking Alpha",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-d8f780a9c42cf74",
+      "title": "Alnylam Pharmaceuticals (ALNY) Faces A Fresh Test On Nasdaq 100 Exit And Pexamsiran Data - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaVlzUHBTeU5HVl9LRVlBZDdLU2hMUnNnUFhnWWdIS1FjNGk4SDdKOEdxOXFiYWM1ZVRkSWt5azNuVDE2UmRhUlRZS05VdURrVTlKdDljSjV5NjRkdlQzTnhVMjEzdVVWVFNwY25waU9IMC01ZFc5RkxKc3N3SjlHY2t4dHlwWTZzNjkzYmZGdUNDOWZEblN1dE1TSVlmN0ZvcVZYN3ppWnNYcUNEcEJQVnJuRmF5Z1U5UnptQWVyWDdBVFl0cTM4Uk9jZEo3NUxUQl8xa2FRU05EaGN3SnIxYjJYMVVVT2ljd0dTaFBB0gHzAUFVX3lxTE5objZBd1B1MkhyZl9vaUNRNFNVc0I2bmhSckRadzhocHBNX28tNDJGV1NGcW9kaHY1dTgxRUR2MnVOMGVUT0h4LTZ6cGJUbGNhN3c0Ym9aYmdNczRFZU9qNndObWdDa1pPS2pkMWhzR2EyRWI4cEJwdmRaRFhYMnYyVDFSMXU4bGtvNWp0VnBLYjNVVUZwb29kMzBxNzhReWNTZEo1RjAzSVE4Yi1SWTVRMkdwSFlMMWFHd0FfRVgzUWt6NVR4cEJKTm5fcHFyTTJhN204QVZFbjlFRFQwT0lTQ0EtbUhwX2xBdkpaTTNlZmc1OA?oc=5",
+      "date": "2026-12-24",
+      "source": "Simply Wall St",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
+      "id": "rss-846ae4bd45d7ddf",
+      "title": "K뷰티의 진화…에이피알, 첫 의료기기 '맥스트리'로 시장 출격 - 매경헬스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZXkwVGZSZENYVU5Dc2NwVldjc19Kem43RFkxOEZSWDVZZmRVZGkybkFYXzMwSFd4Smx6T3p0RENQSjdxdUNWRWpubkhrRlJwZFFsRENFZFBVTGNZOTUzSFRRZ0ItOXd5RTNzTw?oc=5",
+      "date": "2026-12-24",
+      "source": "매경헬스",
+      "status": "분석 대기",
+      "reason": "기사 본문 미확보 · RSS 제목만 수집"
+    },
+    {
       "id": "rss-23142998c52ba85",
       "title": "Bristol-Myers Squibb Stock Plunged on Stroke Drug Results. A High Dividend Yield Means You Should Look at BMY Anyways. - Barchart.com",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSGNKbUlsNE5SOFktSGY1a090eFdaOWw1bmRLZ1M4T1pzSElLVXBINm4tc1lHTDVkdVpCVlc3V2ZROTNYbVRITEtJNXpNa0taRHppS3lMZ1J2QXEzVXA4eHJtc1hPaEJ3aTVfcURxbDJBbVd6TGVMY2FLVWtDMFhrb01MZjF5b3FCemVLMFI5RXlTWTdhSDVZbDNzRDh2aUsyLWZ4bl92TFNsS09kVFl4R0RsRUVLTmZuR1BtUzJRTlROYmVaMnNJVTBGNHJpOTJqdGJuRUUxcHpjSi1LSzBZbHl2T0hPMlJVcnhmM3k3RnlTQQ?oc=5",
       "date": "2026-12-24",
       "source": "Barchart.com",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-b52b0b05161b437",
-      "title": "Famous Footwear plans to close 50 stores by the end of 2026 - News 12 - Hudson Valley",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2VEeWFUVEhnQ3h6MHhKVFF4ZGxlZU41REY0WUNubU9vb1hEUnRXc0c0NUd5WEVnLVZwTnEzc3JEcmRaUENTYkFScXlRcGMtaXcwcW1VMHRBWTVzUlB4b2FJWXpLWWtvdkxyQ1EwT2xGbVRGb1BieUFmQWNGSG5rOE1uV25aNTY0OEplQlJhZ25Xam9rVXBLVDZlaUl4VkdieUFtU0c2NjI0VWZCSlhXVXR0THB0X2Rjd19ZN1liMlRRTEU?oc=5",
-      "date": "2026-12-23",
-      "source": "News 12 - Hudson Valley",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
     },
@@ -53,72 +116,9 @@
       "source": "MarketWatch",
       "status": "분석 대기",
       "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-8d15aa73574d36f",
-      "title": "RH Is Planning Without a Housing Recovery. That Could Make the Stock a Buy. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd2h3a3dRdG43Rml5QkhiR18wd1NJc3liLU1iQ1hPX2JmT2ViUW1OaXhydld3cm5NdHlCSFlwWXVWbWRabkpKWnFMenplV1NGY1RaWHVJbDZXUFpHd2JZdTBvTFJXaTZ0eVpxTHk2MnV2azVQVFQ1aG96Uk00dm9XX1BnRFk3QjlzNDdCLUtzOTFFcUhkWFo4ZXI5SXJrVEV5ODV0eVY2LXFDVmZXRFNpajN2c0RGT1dlcDNsb1B1TVhrNE5waDkwa2ZtQTVXOXJwcmlxR2RrMlk2ckVvc2tKbzdpZEtsVVU?oc=5",
-      "date": "2026-12-23",
-      "source": "The Globe and Mail",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-4e7e7b74c7d8fe8",
-      "title": "AbbVie vs. Vertex Pharmaceuticals: Which Pharma Stock Is a Better Buy for 2027? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1JjNXpVbGVCTlRBQTc5MUNjSE5KdjRXVmdMRkVObDBjV3BvMVVmQ1FFTmNwRjAxbHlSd2YzdWxSSjZTam91VzlGaEZzdGlxRjY2cHh6UjF2em1wMTdmTXlhdnhzNjV3OVQxUTJ0TkljZGZCeXp6Tkp4Y0htWThibHNiTkVhU2JGSzdWdEpDVUp6Yk1Yc2xRbWRaMHpmMFQ4?oc=5",
-      "date": "2026-12-23",
-      "source": "Nasdaq",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-32da6df3f237d7b",
-      "title": "Amgen vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbXR0Z0V2UV9pdjJPU2p0TzM4bWwxai1XTkwxUzJSNTlINHM1ZUJPanJtN2d3bS1ZT0NUTm55aW1YZmlwSEkxLTBIUUtNZnU2V0R3ODJKdXVmWEh0Qy1qcVZOb1YwY2U3V0hPUjl0bDc1U0lCLUF5UmNlck1Cb1FVd0RySHk2UDYxeVpreVNKMTlyUDY0SXdwcHNQY3ZUXzhPbEdmc2J1LW1zY1FHczdNRTJ0RldHY09PbFFOYTlLbDA2VGdJVExHbQ?oc=5",
-      "date": "2026-12-23",
-      "source": "The Motley Fool",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-f22d79612ee8809",
-      "title": "Matieres Fecales Put A Pig In Their 1% Campaign To Represent Greed 🐷💴",
-      "url": "https://www.youtube.com/watch?v=8zk1061kWJs",
-      "date": "2026-12-23",
-      "source": "Fashion Roadman",
-      "status": "분석 대기",
-      "reason": "영상 자막·내용 미확보"
-    },
-    {
-      "id": "rss-6f84a6c851d46c0",
-      "title": "Cava Eyes New Restaurant Location On Rand - Journal & Topics",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTRjUkxTTktyTFM5T3IteFZOMnhkSGMxb2RiMmVVNjdXWlBsNjYtay1tLXFJSmJnSEJGSl9DUGQtZEo5d1pMdGhEZmlyT2M5T3BrX012aldia0VPUjdoNjlHUkM4NTItcTNDSThRUmREMFJUdU9Vd0dueHNDOW8zS28xRm9LMlI0Umc?oc=5",
-      "date": "2026-12-23",
-      "source": "Journal & Topics",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-93b77e1617283f9",
-      "title": "Italy antitrust finds Samsung Bioepis, Biogen, Genentech, Novartis breached EU competition rules - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaElRZUlpdy0ybGllREYyYzFaRHFnVGh4OTZWTzNDMUlPZ0dxMzVBWWtqMzk1RXhpdjFmRkNnVEZQMTZCWEJvellaOERZYlpIQnBfaFFLQmZHSEFQaWYtWDdudy1qTUVVcEt3eUlHdlBkOXI0YkZYc2NKYTI3a3BCNHlaanUyWktuYXAxUzJpNVMzSUotMGt2TENpeWhuRXBqa1poSXFsSzNpTjB5bGpYNmNxdEJILUFyY20wcHAwdjNVYzZqbGtj?oc=5",
-      "date": "2026-12-23",
-      "source": "Reuters",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
-    },
-    {
-      "id": "rss-5f9d5e7e3286882",
-      "title": "Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules - STAT",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbnpRVFRMVEZuQ1V4M0w0bGtzMkwxNzlad01JN0VhSjg4VVpQX0lhTTVwNV9SemNvWnJJeEdlSS1rS0JUbTkxR1JqeXdwT2d1X0FrR3JMZ3Rsci1KMDdNaXBNbFVEaVl2NDBfTnVvbnZzS1JVTE1tbEtsSjVvNlFHeXlpZDNUc0FJdjdpUVJNYnoxTjdCaVVwajBTMmR6MTB6WWpEVEpGVV82SXd3MzdUQjFnakUwU3NCVmljWHVTX3JjU2JaWXVQNQ?oc=5",
-      "date": "2026-12-23",
-      "source": "STAT",
-      "status": "분석 대기",
-      "reason": "기사 본문 미확보 · RSS 제목만 수집"
     }
   ],
-  "pendingCount": 159,
+  "pendingCount": 140,
   "sourceErrors": [],
   "sourcesChecked": 0,
   "aiStatus": "key_required",
