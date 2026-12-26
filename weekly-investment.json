@@ -2,6 +2,15 @@
   "highlights": [
     {
       "tier": "기사 제목·미검증",
+      "ticker": "PVH",
+      "date": "2026-12-21",
+      "title": "The Vogue Business People Moves Tracker - Vogue",
+      "context": "Calvin Klein·Tommy 매출 · 공식 IR 교차 검증 전",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBSEtEUEEzbEtJZ1NYRGEwalJJYlJmb0tTZFRtZk9HN2tvTGZyZmxfZU5wODlHRnk0Q0lGcVlJUk1PdjRDdlpPOElWRTAwVjVoZElabWZmU3kxcGJ1WEhZYWo2RUZuMTZ4UkVPZHVoV2txZXUxczRQQg?oc=5",
+      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
+    },
+    {
+      "tier": "기사 제목·미검증",
       "ticker": "TPR",
       "date": "2026-12-18",
       "title": "Tapestry Reports Mixed Progress on 2030 Goals - WWD",
@@ -11,30 +20,21 @@
     },
     {
       "tier": "기사 제목·미검증",
-      "ticker": "AEO",
-      "date": "2026-12-17",
-      "title": "Former Ulta CEO David Kimbell Joins American Eagle Outfitter’s Board - WWD",
-      "context": "Aerie 성장·연결 영업이익률 · 공식 IR 교차 검증 전",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkZwQWlVRHotZEtDWmlrdzczUnBrUnc1bWtyOXpXWGRpd0t6Y2hJODNqd2U0ZlIxbHh5dXJPdmtBSVVwdzBhcjRreVVSSGI1SnpBT0VMVkxONzBfLTlEMjlJRE9fZ0Y3OEduRDdyNHhmeVpXQXdxcFVFdFp0YVZWVkltRGdkZ3RMVHEwcXFYdVFzM0hRSEl5M21sRXdwWWJXdjNPaC1sdDhmMVhJ?oc=5",
-      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
-    },
-    {
-      "tier": "기사 제목·미검증",
-      "ticker": "GAP",
-      "date": "2026-12-17",
-      "title": "Gap Inc. lays off 124 corporate employees - Retail Dive",
-      "context": "Old Navy 동일매장매출·Athleta · 공식 IR 교차 검증 전",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DYzFZa3owRFlzSXN4SmFzLWM1SUlINV9WRVdvRldYY3dOS0R6eDY1Nzg3SDM5cklFaElJd1BnX2d0cm5UUmNJc0hnbzJrcHZOU1JpMkVES1V4RjdvUkFEaW0yMC1CbmZMZjhTSWpWaG1Rcmllak5sZXpXUQ?oc=5",
+      "ticker": "CAL",
+      "date": "2026-12-23",
+      "title": "Famous Footwear plans to close 50 stores by the end of 2026 - News 12 - Hudson Valley",
+      "context": "Famous Footwear 동일매장매출 · 공식 IR 교차 검증 전",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2VEeWFUVEhnQ3h6MHhKVFF4ZGxlZU41REY0WUNubU9vb1hEUnRXc0c0NUd5WEVnLVZwTnEzc3JEcmRaUENTYkFScXlRcGMtaXcwcW1VMHRBWTVzUlB4b2FJWXpLWWtvdkxyQ1EwT2xGbVRGb1BieUFmQWNGSG5rOE1uV25aNTY0OEplQlJhZ25Xam9rVXBLVDZlaUl4VkdieUFtU0c2NjI0VWZCSlhXVXR0THB0X2Rjd19ZN1liMlRRTEU?oc=5",
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     }
   ],
-  "generatedAt": "2026-12-25T03:45:53.774031+00:00",
-  "periodStart": "2026-12-18",
-  "periodEnd": "2026-12-25",
+  "generatedAt": "2026-12-26T03:43:53.141239+00:00",
+  "periodStart": "2026-12-19",
+  "periodEnd": "2026-12-26",
   "classification": "공식 재무 사실 + 미검증 기사 제목/댓글 표본 + 투자 검증 질문",
   "summaryCounts": {
     "newSECReports": 0,
-    "unverifiedHeadlines": 142,
+    "unverifiedHeadlines": 160,
     "commentVideosSampled": 0,
     "commentSamples": 0,
     "verifiedQuarters": 12
@@ -55,7 +55,7 @@
         "accession": "0001116132-26-000031",
         "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 1,
       "nextCheck": "Coach 성장·Kate Spade 손익",
       "riskToTest": "Coach 성장 둔화와 Kate Spade 적자 지속",
       "headline": {
@@ -124,14 +124,10 @@
         "accession": "0001193125-26-493194",
         "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 0,
       "nextCheck": "Free People 동일매장매출·Nuuly 마진",
       "riskToTest": "재고·물류 투자와 FCF 부담",
-      "headline": {
-        "title": "Urban Outfitters: Strong Comps And Wholesale Margin Leverage (NASDAQ:URBN) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1lpZW4tdkJBNXhyMmRQSVhfV3N5TGlaSmlHaWlNVWNMeE9jSWllQ2JydDY3VDdldlQ0YWhuNGJHckc1QmpvRVk3R280LTF4MTE2bklnRTNSNjlrUUdUT01JWk9KTGRZTGQ0eEZ2UkMxRzgya0hxQ2ZPa3B4bFB6OVZSVkZvb28xNHQzcnBmbllyY2FmbjNEOXR0UDhGMUNOdnc?oc=5",
-        "date": "2026-12-18"
-      },
+      "headline": null,
       "consumerSampleCount": 0
     },
     {
@@ -151,9 +147,9 @@
       "nextCheck": "미국 직접판매 동일매장매출·재고",
       "riskToTest": "미국 직접판매 성장 정체",
       "headline": {
-        "title": "Levi’s Made Jeans for Women on Western Ranches in 1934. A Year Later, They Were in Vogue - graziamagazine.com",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0dRNWY3MkhTbElnd3lRQzNoa1RKaG9sNWI1c3h0aWpNLWdJbHVxRjVNeEhfaHhYbU5DajdBckloVzNtX0N3THgtcWZ1TlJ1S0FtdnFkUjBZQzBGUEFvMTh5c2ZxSnQ3bzg2dFowa2Zyc1BRNFV5cHF3ZUZ0UDRKSUtoZ1dtY09lelRrdVByLXF6QmNnOTBXbnNiNlAxdGF6aS1ESDdBMWlwcTZ0cFh3STRhQTNMdWpsTXk5cVZiS282QVU?oc=5",
-        "date": "2026-12-20"
+        "title": "Denim Trends May Come and Go, But These 7 Styles Are Set to Shape 2027 - Who What Wear",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GTExXVHJpUnpva1oxNXB2SVNkT0QzWjdaZ1JLb2tDbERqdXV0dzRPWmRHbHhCeVNrZTctYzVGdnliRVlSSDNHTWhVd0Z0U1ZwUDV6bVU3aWdxcllHV2xXQm9ZQjVQRHVJN3JR?oc=5",
+        "date": "2026-12-23"
       },
       "consumerSampleCount": 0
     },
@@ -243,9 +239,9 @@
       "nextCheck": "Aerie 성장·연결 영업이익률",
       "riskToTest": "성장 브랜드의 이익 기여 미흡",
       "headline": {
-        "title": "Aerie By American Eagle Outfitters To Open In Corte Madera - Whatnow",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY1ZtUk10ZnlxcUJqXzY1WGxUWU13TlRDdnBkTDRvZ3I0ZGVvQmJwYjhMeU91WFV5d2xpZXNJOVduYUZfR3N5aXI3Q0dFS0xEVC1NRDBSb3FQWVpjUlhGaEI3OGJWYWtIT1NsNDJVMUF6NlRuTHN6Ni1ETkRlWnUyWDhWUC1CYVkzM2lTZURaaEEtUlZTQXNhRVVkbk0yNmk2T1E?oc=5",
-        "date": "2026-12-18"
+        "title": "AEO vs. GAP: Which Apparel Stock Appears a Solid Investment Bet? - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZjdVUXBTM1J2WkQ1Ymg0Uy1QODFWMy1QNkpfMnNHNDc1dzA5S2xDQzUxcEF1eTRyM0lZcWhIdmVaUTE2ci1XMHVtaGh3U2hnZlZUWVFJNkhXOURxY2ZjT3lic0pNLWVGMnBSMlRETTVrSmRWTElSbWl4VGtWYUp3ZEJMc0VCUDBZdEhMOG5LTVB4aWZ4T1diOUxQSTdlS1p4a2xiOERid0hJcHhoa2N1S3g5VzY5NmpO?oc=5",
+        "date": "2026-12-23"
       },
       "consumerSampleCount": 0
     },
@@ -266,9 +262,9 @@
       "nextCheck": "Calvin Klein·Tommy 매출",
       "riskToTest": "핵심 브랜드 매출 부진",
       "headline": {
-        "title": "PVH Brands Guide: Calvin Klein, Tommy Hilfiger and the Group Behind Them [2026 Update] - Oui Speak Fashion",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OMjVVRWk2Y1RmeVBteTZzc1FWbTZ2WFMxYmVzU3VwLVo2N0R1MjQxSkhyaWFwcHloSTkwOW9MSXlFSDN2WkdCTk91d2doVmF6ZlNhTnRuQXo?oc=5",
-        "date": "2026-12-17"
+        "title": "Melissa Price Named Head of Compensation and Mobility at PVH - https://hrtoday.in/",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUGM0bVMwQW5UckJiLVhDR25RdWxRRm8waGhzampQNVJuUDlxUzdtb2hLZmNxbEhJM2pFbzNiMEktaUZ1OHV3bHFZXy1XWjg2RTVNSWkxU0VBTmM0Z2JjSUxtNGdLQUxhTGR5QW5kdXlaYVNTNm43UXdQWFBzZTluR2R2M1U0TFk?oc=5",
+        "date": "2026-12-25"
       },
       "consumerSampleCount": 0
     },
@@ -289,9 +285,9 @@
       "nextCheck": "PINK 성장·정가 판매",
       "riskToTest": "회복 기대 대비 판촉 확대",
       "headline": {
-        "title": "Should Investors Buy Victoria's Secret Stock Ahead of 2027? - NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNektDRkMxd0RBeTB6SkRpeU5wU3p3SkhyQThIdFpNdDRWQW1HYkJfRzZUYXBjdzlpUENTaXJ6emxuVWhwWFJaME1PYTRTNUwtenJtaWR6c0R1T0lSTG1TcktnOVI2UzQ0bHRVREM3Z0tyLWNyVlBNNFB5RUM0WkVJZXJrMXlzbVMxQmFxTXpqQzE1RFUzdlVtMEllcXotS3J6ejFDd2s5YTJyb0pLNVBUS2hkX0oxajhacmotTFRPOVl4VElPR2xhQl92YmhxblU?oc=5",
-        "date": "2026-12-18"
+        "title": "Earnings Calendar for: - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRjdXSTl2eVVsUTN4YkFzbDF4cjMtcEIzVklPU2NXZjFMb0UtRk9wU25yX0VhRGcyR0RTc2xweTZMcU9JZjN6Tk5lTWV5dTViZVo3MmZaWnoyVVQ5Z1JmeVMwR3o1akF0WmtOeU5ScXNoSURzUW5tYlo4dm5tZWhYdTBjNTJVdnZmTkhoSzFZOFFtdw?oc=5",
+        "date": "2026-12-24"
       },
       "consumerSampleCount": 0
     },
@@ -308,12 +304,12 @@
         "accession": "0000014707-26-000178",
         "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000178/cal-20261031x10q.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 1,
       "nextCheck": "Famous Footwear 동일매장매출",
       "riskToTest": "매장 부진과 차입 부담",
       "headline": {
-        "title": "Famous Footwear Plans To Close 50 Stores By The End Of 2026 - News12 | Bronx",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUxqWVVJdGVPOUJjZXpHMXlLZUFGbmNLMHJ2bFJad080REp0MF9UWEw4WFh0aHVDTG9VTFAzdTFwNTFYMzBXV20tSzk4U2tQRi1KLWRad3k2ZFItQjBmVkh5QU10MHRfYzV6aGQyUzZlOFNTX0VBZ1VlYTdZRWJMR3BfM3hscHBBeG4xd2tOcGtsNUFpZHJ0Sk9mNEt5Skdpd3ZYSkxZcElxMGJtUmdfQ04yclppM1dTZVE?oc=5",
+        "title": "Famous Footwear plans to close 50 stores by the end of 2026 - News 12 - Hudson Valley",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2VEeWFUVEhnQ3h6MHhKVFF4ZGxlZU41REY0WUNubU9vb1hEUnRXc0c0NUd5WEVnLVZwTnEzc3JEcmRaUENTYkFScXlRcGMtaXcwcW1VMHRBWTVzUlB4b2FJWXpLWWtvdkxyQ1EwT2xGbVRGb1BieUFmQWNGSG5rOE1uV25aNTY0OEplQlJhZ25Xam9rVXBLVDZlaUl4VkdieUFtU0c2NjI0VWZCSlhXVXR0THB0X2Rjd19ZN1liMlRRTEU?oc=5",
         "date": "2026-12-23"
       },
       "consumerSampleCount": 0
