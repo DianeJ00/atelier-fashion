@@ -2,20 +2,11 @@
   "highlights": [
     {
       "tier": "기사 제목·미검증",
-      "ticker": "RL",
-      "date": "2026-12-21",
-      "title": "The Vogue Business People Moves Tracker - Vogue",
-      "context": "평균 판매단가·아시아 수요 · 공식 IR 교차 검증 전",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBSEtEUEEzbEtJZ1NYRGEwalJJYlJmb0tTZFRtZk9HN2tvTGZyZmxfZU5wODlHRnk0Q0lGcVlJUk1PdjRDdlpPOElWRTAwVjVoZElabWZmU3kxcGJ1WEhZYWo2RUZuMTZ4UkVPZHVoV2txZXUxczRQQg?oc=5",
-      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
-    },
-    {
-      "tier": "기사 제목·미검증",
-      "ticker": "PVH",
-      "date": "2026-12-21",
-      "title": "The Vogue Business People Moves Tracker - Vogue",
-      "context": "Calvin Klein·Tommy 매출 · 공식 IR 교차 검증 전",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBSEtEUEEzbEtJZ1NYRGEwalJJYlJmb0tTZFRtZk9HN2tvTGZyZmxfZU5wODlHRnk0Q0lGcVlJUk1PdjRDdlpPOElWRTAwVjVoZElabWZmU3kxcGJ1WEhZYWo2RUZuMTZ4UkVPZHVoV2txZXUxczRQQg?oc=5",
+      "ticker": "CPRI",
+      "date": "2026-12-29",
+      "title": "Capri Holdings Slips as Brand Turnaround Challenges Weigh - 재경일보",
+      "context": "Michael Kors 매출·정가 판매 · 공식 IR 교차 검증 전",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1La1JBQmk3MXE0UnpvVlMxd2tMak1zVE55Q29nMGkwcWtTT3lOZUVIbzl3UGs5MU5aaGNLVk02MUR4Q1J6aGdTRmpPMHhyYm15WkFDM0Z0TXRPS080TUVDeERR?oc=5",
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     },
     {
@@ -26,11 +17,20 @@
       "context": "PINK 성장·정가 판매 · 공식 IR 교차 검증 전",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzY2UDFKZVR2V2Y0TXBlRGhDRS11cEJuNjlfdjVETDItREtYTjNJS1J2MG1nVUtIay1xQUtldE1UZzJMQmszd0xmMHF4enpYbTdUSWZBRHRRVWl1MTNQVWp3UVl1eGlobTFDYmpOOTkwVEdrM0pfYnoxb0Zpc3VCSU5mbkRrOEdwZEJKSHNhVU4yRDdiamNoU05FVXNPcVE?oc=5",
       "note": "Google News RSS 발견 원문; 기사 본문 미검증"
+    },
+    {
+      "tier": "기사 제목·미검증",
+      "ticker": "PVH",
+      "date": "2026-12-26",
+      "title": "Tommy Hilfiger Taps Jang Wonyoung and Zhou Guanyu for Its New Year 2027 Capsule - Oui Speak Fashion",
+      "context": "Calvin Klein·Tommy 매출 · 공식 IR 교차 검증 전",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaV9xQ1NhUnEyWGZMaUk5eGZQNlFraXQ1WWNMc1dmanJpVnRFVWg1TTNFOW9Pdjhka19RUy1ueXJUNnBnYW1BZnN5ZWtsX0ZzdHZXSEVUb3UwVmpIZkZRWURNN21kY0tRekwxWlNTUnRyUmR5VHR4VTdOTEh0dXN2SjRLSjBQV1RqNEFPeFE5ZDU0ZzJVLXc?oc=5",
+      "note": "Google News RSS 발견 원문; 기사 본문 미검증"
     }
   ],
-  "generatedAt": "2026-12-29T05:12:34.057145+00:00",
-  "periodStart": "2026-12-22",
-  "periodEnd": "2026-12-29",
+  "generatedAt": "2026-12-30T04:01:07.503574+00:00",
+  "periodStart": "2026-12-23",
+  "periodEnd": "2026-12-30",
   "classification": "공식 재무 사실 + 미검증 기사 제목/댓글 표본 + 투자 검증 질문",
   "summaryCounts": {
     "newSECReports": 0,
@@ -55,7 +55,7 @@
         "accession": "0001116132-26-000031",
         "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm"
       },
-      "newsTitleCount": 1,
+      "newsTitleCount": 2,
       "nextCheck": "Coach 성장·Kate Spade 손익",
       "riskToTest": "Coach 성장 둔화와 Kate Spade 적자 지속",
       "headline": {
@@ -78,7 +78,7 @@
         "accession": "0001628280-26-070697",
         "url": "https://www.sec.gov/Archives/edgar/data/1037038/000162828026070697/rl-20260926.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 1,
       "nextCheck": "평균 판매단가·아시아 수요",
       "riskToTest": "가격 인상 이후 수요 둔화",
       "headline": {
@@ -124,13 +124,13 @@
         "accession": "0001193125-26-493194",
         "url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526493194/urbn-20261031.htm"
       },
-      "newsTitleCount": 1,
+      "newsTitleCount": 2,
       "nextCheck": "Free People 동일매장매출·Nuuly 마진",
       "riskToTest": "재고·물류 투자와 FCF 부담",
       "headline": {
-        "title": "The 34 Best Subscription Boxes for Teens in 2027 - PureWow",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sdGtyQ3lfTGZvblFKZDE2UG93QmozZEtxc2tPS2d6ek5VNTV6UVVDU1VEc284aDJWcXRkNjRFYThnekhmdkRUMXRqV2lNOE55alZkakxrcEVTUTd5RUpOSVhoTk55REk5OEM0?oc=5",
-        "date": "2026-12-22"
+        "title": "Reclectic is coming to Cobb - NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdDc2MG1uRzZPZEphc2hpY1liQlZqaThjRjA0bEthd3lUYUJPcVNnOFVXYVNuUHlBekQ2WnpJYjBFSUZ2TElfZWpxampCMGdYZGFkNUlsUmdtcHhfbmduRnlaTHUtR21Ick53YUdTMUMxQ2hLVU5xaW44Szc0OUQ4SDhTX09nZ3ZvWlRBazdSbV9SeDUxMEZ4elhWeFlndw?oc=5",
+        "date": "2026-12-29"
       },
       "consumerSampleCount": 0
     },
@@ -151,9 +151,9 @@
       "nextCheck": "미국 직접판매 동일매장매출·재고",
       "riskToTest": "미국 직접판매 성장 정체",
       "headline": {
-        "title": "21 Incredibly Cool Pairs of Levi's Jeans for 2027 - Who What Wear",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jWHNscWxJZ3o4bTNtTENTRlh5Wkx0aWQwY2xUZzNkYnJ1N3RidW1GNHRNdk1Oc3owQzRUamJFS1R2d2xZXzNkVk9YVEk0ZXVRZkJWdkkzVWhaNEUwaGZrQjk0X0xJazFLdHdwTnAzX3V6WTNhYXlSZ1RoVm1NQQ?oc=5",
-        "date": "2026-12-28"
+        "title": "Levi’s Recreated One of the Rarest, Oldest Pairs of Jeans in Its History - Gear Patrol",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZjVYMmFfMXI4cjhneHFYS2pQTC1nMTgxcVI0a3BhYmFuM0VUR2NzbDFRVTRmdndrdFN6clU1Z3BZbkdUVjk3QVBWR3pNVlpzckhFclpuODVqYXRvbExGU3RVYnA5enppUl9faFczVExwTnFLSHRvOGN6ZWxPQU9fLUJZbThPbHI2Rk1LOXJvYkoxdw?oc=5",
+        "date": "2026-12-27"
       },
       "consumerSampleCount": 0
     },
@@ -174,9 +174,9 @@
       "nextCheck": "Michael Kors 매출·정가 판매",
       "riskToTest": "브랜드 회복 지연",
       "headline": {
-        "title": "Michael Kors UK Posts Net Loss for FY2026 as Tax Charge Rises - Oui Speak Fashion",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ieEdpSHJUYVBQMFJwMmhYM0RfUUFWM0VPcDFwdjN5bi1pdEpuc25ndWNNWkFWT1ZwV1NEcHhMUndKeXNTN3FrcnljQ0dFakw3ajBVbV9mSEtDZ2daOUF1S1BlMnNHeWkyU3ZCWmZ4UjFYczVO?oc=5",
-        "date": "2026-12-22"
+        "title": "Capri Holdings Slips as Brand Turnaround Challenges Weigh - 재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1La1JBQmk3MXE0UnpvVlMxd2tMak1zVE55Q29nMGkwcWtTT3lOZUVIbzl3UGs5MU5aaGNLVk02MUR4Q1J6aGdTRmpPMHhyYm15WkFDM0Z0TXRPS080TUVDeERR?oc=5",
+        "date": "2026-12-29"
       },
       "consumerSampleCount": 0
     },
@@ -193,7 +193,7 @@
         "accession": "0000103379-26-000135",
         "url": "https://www.sec.gov/Archives/edgar/data/103379/000010337926000135/vfc-20260926.htm"
       },
-      "newsTitleCount": 1,
+      "newsTitleCount": 2,
       "nextCheck": "Vans 매출·재고",
       "riskToTest": "상품 관심도 대비 전체 매출 부진",
       "headline": {
@@ -216,7 +216,7 @@
         "accession": "0001018840-26-000058",
         "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm"
       },
-      "newsTitleCount": 2,
+      "newsTitleCount": 1,
       "nextCheck": "Hollister 동일매장매출·영업이익률",
       "riskToTest": "핵심 브랜드 성장 둔화",
       "headline": {
@@ -243,9 +243,9 @@
       "nextCheck": "Aerie 성장·연결 영업이익률",
       "riskToTest": "성장 브랜드의 이익 기여 미흡",
       "headline": {
-        "title": "American Eagle To Open at Southlake Town Square - Whatnow",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOG9rdzU3cXNqVklMeEEwcmYxakxkZUItZ20zVEZiRTRTeXFkN0hIMkE5U3pRbU1FYWZPS1FaVzRGOXBLcVdVMU9YNEhGdEJsODVlTU9wblZHc2xzYnAwck5NYWxveHRSYWxRQzg1QXJOZ08xbWpLVk9TRXI3X01zSTV3VlEwd01xTGc?oc=5",
-        "date": "2026-12-23"
+        "title": "Aerie by AEO - yespress.io",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92UnpnNXY2T2Njbmgxd1dmemxsUk9XUGR5SExXM1RMOWI2SDlDLXZsQ3pQN25BaGJxdFEyMUlNUHVrYWtqRnZV?oc=5",
+        "date": "2026-12-30"
       },
       "consumerSampleCount": 0
     },
@@ -266,9 +266,9 @@
       "nextCheck": "Calvin Klein·Tommy 매출",
       "riskToTest": "핵심 브랜드 매출 부진",
       "headline": {
-        "title": "G-III, Frasers, Authentic Brands and more: fashion acquisitions and divestments in 2026 - FashionNetwork France",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR2U1QnIydktXZmFOU2llT1NRUVUySkVGOHl4cU1Rek1jbDYwT2dsM0hYSkVqeWM0VUVQdmhpOWV1Y0RCZEpTZGtCSGlsU2MxTVFfcHVNQTVLTGxuSjlfM0tOZnhraFZ1cTByZzNHd0pudXluUVJsRXNtMElwWGtxNHdqcURYa3hQWDFiN3h5UnVtNW95SFN5ODBLdFJDRFVnRWw4bkxsbXZtN2JOV1pZck05amZNRGJfX2dDMFAyd0VFbUk5a0hsXzlJNHA?oc=5",
-        "date": "2026-12-21"
+        "title": "Lee - American denim and apparel - yespress.io",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HRGNYTXFPczBMcGIxUkwwbng4WGdNcVZzN3FVQkcxYUwwOFFUYTJFTnBxZUliYUVPczhV?oc=5",
+        "date": "2026-12-27"
       },
       "consumerSampleCount": 0
     },
@@ -285,13 +285,13 @@
         "accession": "0001856437-26-000030",
         "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000030/vsco-20261031.htm"
       },
-      "newsTitleCount": 1,
+      "newsTitleCount": 2,
       "nextCheck": "PINK 성장·정가 판매",
       "riskToTest": "회복 기대 대비 판촉 확대",
       "headline": {
-        "title": "Do Victoria's Secret's (NYSE:VSXY) Earnings Warrant Your Attention? - Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzY2UDFKZVR2V2Y0TXBlRGhDRS11cEJuNjlfdjVETDItREtYTjNJS1J2MG1nVUtIay1xQUtldE1UZzJMQmszd0xmMHF4enpYbTdUSWZBRHRRVWl1MTNQVWp3UVl1eGlobTFDYmpOOTkwVEdrM0pfYnoxb0Zpc3VCSU5mbkRrOEdwZEJKSHNhVU4yRDdiamNoU05FVXNPcVE?oc=5",
-        "date": "2026-12-26"
+        "title": "Shelf check: velvet by the yard - Quantisnow",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnZ4dHkwTnNOWEpkR0pQMzFYd3BjaG1OODRGVE56U3AwTmI4dEtBT2tqSTdhYm1IeTBNbEJTMmh5bFJoaTB1NktpclFLbEo2MzkzeEFpNFlwSHJCRmw0cXZ6c0M2dExQWEZlekVDTjFhUlZUU3c4Yno5NFhuajVyQkQ5RVBRYkZZdUwwTDd6NkYyekFvSVcycnFsNA?oc=5",
+        "date": "2026-12-29"
       },
       "consumerSampleCount": 0
     },
@@ -312,9 +312,9 @@
       "nextCheck": "Famous Footwear 동일매장매출",
       "riskToTest": "매장 부진과 차입 부담",
       "headline": {
-        "title": "Caleres Inc's Dividend Analysis - GuruFocus",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnc2NpRFQ0Tmd3V201eW1KUndNbmdMQ0lBTFZYcVZ2S3QwUC1LMDBBYnRTaVpYSEdhZnhjdDgwck5uUHM0ZzZvQ3lQSGZmNl84Z3FaYXhfblM3blFiaXdIWGFJLU5WZjJYWndyMmd2MFVPcE0xMHhCNQ?oc=5",
-        "date": "2026-12-24"
+        "title": "🛒 Conway, NH Retail Jobs with Multiple Openings & Solid Pay - NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVEFCeEthdkM4cTRGR1JYRFUyYTJoTEFKbGxLRTczcVQxRzNzMzVZZ1EzZXBMYlhZc1p4ZEdnOGxRLVFoNW1pSm9hcUEtQnZwanRLczAzUmpIZENlZXMzaUJLX095Q1NhOHFWcXVBbGNkWkZNbVQxcHh4N25vVy1ydGhuRElfbE4wbExwenhpd29fVnEzaTg4ZTExdFVNNE9rVU4zdHpDODNFU3lBTWttbkZZMXRDeWwyaS1QRG9IY3U3WGFF?oc=5",
+        "date": "2026-12-27"
       },
       "consumerSampleCount": 0
     }
